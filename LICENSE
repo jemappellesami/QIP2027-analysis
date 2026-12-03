@@ -1,0 +1,56 @@
+This repository contains three kinds of material under different terms.
+
+1. CODE (pipeline/, site/, Makefile, configuration and scripts)
+
+MIT License
+
+Copyright (c) 2026 The QIP2027-analysis contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+2. DERIVED DATA (the labels and tables produced by this project: fields,
+   finding types, AI levels, institution mapping, counts; in data/interim/,
+   data/overrides/, review/, site/public/data/ and the files exported by the
+   site's Data page)
+
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+You may share and adapt this data for any purpose, provided you give
+appropriate credit ("QIP2027-analysis", with a link to the repository) and
+indicate if changes were made. The data is provided as is, without warranty.
+Labels were assigned automatically and may contain errors; they are not
+statements of fact about any paper or author.
+
+3. THIRD-PARTY MATERIAL (not covered by the licences above)
+
+- Paper titles, author names, abstracts and sentences quoted from papers
+  belong to their authors. They are reproduced here as bibliographic
+  information and short quotations for the purpose of research and comment.
+- The saved conference pages in data/raw/ belong to the respective QIP
+  organisers.
+- arXiv metadata is made available by arXiv under CC0. The papers themselves
+  are not redistributed by this project; each remains under the licence its
+  authors chose on arXiv.
+- Institution records come from the Research Organization Registry (ROR), CC0.
+- Map shapes come from Natural Earth via world-atlas and us-atlas (public
+  domain); fonts are loaded from Google Fonts under their own open licences.
+
+This project is independent and is not affiliated with or endorsed by the QIP
+conference, its organisers, arXiv or any institution named in the data.

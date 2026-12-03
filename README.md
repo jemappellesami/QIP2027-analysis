@@ -126,3 +126,7 @@ cd site && node scripts/verify.mjs http://localhost:5173 private
 ```
 
 The script opens every page at laptop and phone size, uses the year switch, the talk filter, the globe and the search, saves screenshots under `screenshots/`, and fails on console errors, horizontal overflow or placeholder-looking text.
+
+## Licence
+
+See [LICENSE](LICENSE). In short: the code is under the MIT licence; the data this project derives (labels, tables, counts) is under CC BY 4.0; paper titles, abstracts and quoted sentences belong to their authors, and the papers themselves are not redistributed. The project is independent of the QIP conference.

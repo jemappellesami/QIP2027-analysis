@@ -8,7 +8,7 @@ const base = process.argv[2] || "http://localhost:5173/";
 const label = process.argv[3] || "private";
 const out = `../screenshots/${label}`;
 fs.mkdirSync(out, { recursive: true });
-const pages = ["", "geography", "ai", "fields", "findings", "cross", "compare", "papers", "data", "methodology"];
+const pages = ["", "overview", "geography", "ai", "fields", "findings", "cross", "compare", "papers", "data", "methodology"];
 const errors = [];
 const browser = await chromium.launch({ args: ["--use-gl=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] });
 
@@ -21,21 +21,21 @@ async function run(name, viewport, full) {
     await page.goto(`${base}#/${p}`);
     await page.waitForSelector("main h1", { timeout: 15000 });
     await page.waitForTimeout(p === "geography" ? 4500 : 700);
-    await page.screenshot({ path: `${out}/${name}-${p || "overview"}.png`, fullPage: full });
+    await page.screenshot({ path: `${out}/${name}-${p || "welcome"}.png`, fullPage: full });
     const text = await page.locator("main").innerText();
     const bad = text.match(/.{0,40}(\bundefined\b|\bNaN\b|\[object Object\]|lorem ipsum|\bnull\b).{0,40}/);
-    if (bad) errors.push(`[${name}] suspicious text on ${p || "overview"}: ${bad[0]}`);
+    if (bad) errors.push(`[${name}] suspicious text on ${p || "welcome"}: ${bad[0]}`);
     const sw = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
-    if (sw > 4) errors.push(`[${name}] horizontal overflow of ${sw}px on ${p || "overview"}`);
+    if (sw > 4) errors.push(`[${name}] horizontal overflow of ${sw}px on ${p || "welcome"}`);
   }
   if (name === "desktop") {
     // year switch + talk filter on each analysis page
     for (const y of ["QIP 2025", "QIP 2026", "QIP 2027"]) {
-      for (const p of ["", "geography", "ai", "fields", "findings", "papers"]) {
+      for (const p of ["overview", "geography", "ai", "fields", "findings", "papers"]) {
         await page.goto(`${base}#/${p}`); await page.waitForSelector("main h1");
         await page.getByRole("button", { name: y, exact: true }).click();
         await page.waitForTimeout(p === "geography" ? 2500 : 300);
-        if (p === "" || p === "geography") await page.screenshot({ path: `${out}/year-${y.slice(4)}-${p || "overview"}.png` });
+        if (p === "overview" || p === "geography") await page.screenshot({ path: `${out}/year-${y.slice(4)}-${p}.png` });
       }
     }
     await page.goto(`${base}#/ai`); await page.getByRole("button", { name: "QIP 2027", exact: true }).click();

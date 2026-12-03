@@ -12,9 +12,10 @@ import { Compare } from "./pages/Compare";
 import { Papers } from "./pages/Papers";
 import { Methodology } from "./pages/Methodology";
 import { Download } from "./pages/Download";
+import { Welcome } from "./pages/Welcome";
 
 const PAGES: [string, string, () => React.JSX.Element][] = [
-  ["", "Overview", Overview], ["geography", "Geography", Geography], ["ai", "AI usage", AiUsage], ["fields", "Fields", Fields],
+  ["", "Welcome", Welcome], ["overview", "Overview", Overview], ["geography", "Geography", Geography], ["ai", "AI usage", AiUsage], ["fields", "Fields", Fields],
   ["findings", "Findings", Findings], ["cross", "Cross-analysis", Cross], ["compare", "Compare years", Compare],
   ["papers", "All papers", Papers], ["data", "Data", Download], ["methodology", "Methodology", Methodology],
 ];
@@ -36,7 +37,7 @@ export default function App() {
   if (!d || !ctx) return <main><p className="muted">Loading…</p></main>;
   const Page = (PAGES.find((p) => p[0] === route) ?? PAGES[0])[2];
   const pending = YEARS.filter((y) => !d.meta.years[y]?.papers);
-  const yearless = route === "compare" || route === "methodology" || route === "data";
+  const yearless = route === "" || route === "compare" || route === "methodology" || route === "data";
   return (
     <AppCtx.Provider value={ctx}>
       <TipProvider>
@@ -49,7 +50,7 @@ export default function App() {
             <div className="controls">
               {!yearless && <YearSwitch value={year} onChange={setYear} pending={pending} />}
               {/* Talk-type filter: remove the next line to drop the filter from the whole site. */}
-              {route !== "methodology" && <TalkFilter value={talk} onChange={setTalk} />}
+              {route !== "methodology" && route !== "" && route !== "data" && <TalkFilter value={talk} onChange={setTalk} />}
               <span className={`modepill ${d.meta.mode}`} title="Set in config.json, then re-run the build">{d.meta.mode} mode</span>
             </div>
           </div>
@@ -67,6 +68,7 @@ export default function App() {
         <footer className="foot">
           Data generated {d.meta.generated} from the public accepted-paper listings of QIP 2025, 2026 and 2027 and from arXiv. Labels by {d.meta.label_model}; see <a href="#/methodology">methodology</a>.
           This is an independent analysis, not affiliated with the QIP organisers.
+          {d.meta.repo_url && <> Code under the MIT licence, derived data under CC BY 4.0; titles, abstracts and quotations belong to their authors (<a href={`${d.meta.repo_url}/blob/main/LICENSE`} target="_blank" rel="noreferrer">licence</a> · <a href={d.meta.repo_url} target="_blank" rel="noreferrer">source</a>).</>}
         </footer>
       </TipProvider>
     </AppCtx.Provider>

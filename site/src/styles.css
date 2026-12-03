@@ -174,3 +174,22 @@ footer.foot { max-width: 1280px; margin: 0 auto; padding: 18px 20px 40px; color:
 .card.idea p { color: var(--ink-2); }
 a.btn { display: inline-block; text-decoration: none; }
 a.btn.primary { color: #fff; }
+
+/* welcome page */
+.welcome .hero { padding: 30px 34px 32px; max-width: none; margin-bottom: 18px; }
+.welcome .hero h1 { max-width: 820px; }
+@media (max-width: 560px) { .welcome .hero { padding: 20px 18px 22px; } }
+.welcome .hero .kicker { font-size: 12px; text-transform: uppercase; letter-spacing: .1em; color: #a9f0e4; font-weight: 500; margin-bottom: 10px; }
+.welcome .hero h1 { font-size: clamp(28px, 4vw, 46px); }
+.hero-lead { font-size: 17px; color: #fff; margin: 16px 0 8px; max-width: 800px; }
+.hero-sub { color: #d3f1f0; margin: 0; max-width: 800px; }
+a.stat.link, a.card.qcard { display: block; text-decoration: none; color: inherit; transition: transform .12s ease, box-shadow .12s ease, border-color .12s ease; }
+a.stat.link:hover, a.card.qcard:hover, a.stat.link:focus-visible, a.card.qcard:focus-visible { transform: translateY(-2px); border-color: var(--cyan); box-shadow: 0 2px 4px rgba(7, 58, 72, .08), 0 12px 28px rgba(7, 58, 72, .12); }
+.stat .v.sm { font-size: 27px; white-space: nowrap; }
+.go { display: inline-block; margin-top: 10px; font-size: 13.5px; font-weight: 500; color: #0b7a99; }
+.qcard h3 { font-size: 17.5px; margin-bottom: 6px; }
+.qcard p { color: var(--ink-2); font-size: 14px; margin: 0; }
+.read { margin: 6px 0 0; padding-left: 18px; display: grid; gap: 8px; color: var(--ink-2); font-size: 14.5px; }
+.read b { color: var(--ink); }
+.welcome .card.idea { max-width: none; }
+@media (prefers-reduced-motion: reduce) { a.stat.link, a.card.qcard { transition: none; } a.stat.link:hover, a.card.qcard:hover { transform: none; } }

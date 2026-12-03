@@ -1,0 +1,436 @@
+[
+ {
+  "id": "2025-0760",
+  "qip_title": "Testing tree tensor network states",
+  "qip_authors": [
+   "Angus Lowe",
+   "Benjamin Lovitz"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2410.21417",
+   "title": "Nearly tight bounds for testing tree tensor network states",
+   "authors": [
+    "Benjamin Lovitz",
+    "Angus Lowe"
+   ]
+  }
+ },
+ {
+  "id": "2026-0003",
+  "qip_title": "Representations of f-Divergences and their role in Quantum Hypothesis Testing",
+  "qip_authors": [
+   "Salman Beigi",
+   "Hao-Chung Cheng",
+   "Christoph Hirche",
+   "Po-Chieh Liu",
+   "Marco Tomamichel"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2026-0004",
+  "qip_title": "Quantum channel coding with a few code lengths",
+  "qip_authors": [
+   "Hao-Chung Cheng",
+   "Po-Chieh Liu"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2026-0012",
+  "qip_title": "Single-Shot, Universal Protocols via Code Switching",
+  "qip_authors": [
+   "Michael Gullans",
+   "Yifan Hong",
+   "Min-Hsiu Hsieh",
+   "Ting-Chun Lin",
+   "Shi Jie Samuel Tan"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2510.08552",
+   "title": "Single-Shot Universality in Quantum LDPC Codes via Code-Switching",
+   "authors": [
+    "Shi Jie Samuel Tan",
+    "Yifan Hong",
+    "Ting-Chun Lin",
+    "Michael J. Gullans",
+    "Min-Hsiu Hsieh"
+   ]
+  }
+ },
+ {
+  "id": "2026-0024",
+  "qip_title": "Efficient and simple Gibbs sampling state preparation of the 2D toric code via duality to classical Ising chains",
+  "qip_authors": [
+   "Pablo Páez Velasco",
+   "Niclas Schilling",
+   "Samuel O. Scalet",
+   "Frank Verstraete",
+   "Ángela Capel"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2026-0027",
+  "qip_title": "Tile codes",
+  "qip_authors": [
+   "Vincent Steffan",
+   "Shin Ho Choe",
+   "Nikolas P. Breuckmann",
+   "Francisco Revson Fernandes Pereira",
+   "Jens Niklas Eberhardt",
+   "Zijian Liang",
+   "Yu-An Chen"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2026-0033",
+  "qip_title": "Symmetric localizable multiparty quantum measurements",
+  "qip_authors": [
+   "Jef Pauwels",
+   "Cyril Branciard",
+   "Alejandro Pozas-Kerstjens",
+   "Nicolas Gisin"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2026-0036",
+  "qip_title": "Sum of Squares Spectral Amplification",
+  "qip_authors": [
+   "Robbie King",
+   "Guang Hao Low",
+   "Dominic Berry",
+   "Qiushi Han",
+   "Eugene DePrince",
+   "Alec White",
+   "Ryan Babbush",
+   "Rolando Somma",
+   "Nick Rubin"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2026-0062",
+  "qip_title": "Efficient Learning Algorithms for Structured Bosonic and Fermionic Unitary Operators",
+  "qip_authors": [
+   "Marco Fanizza",
+   "Vishnu Iyer",
+   "Junseo Lee",
+   "Antonio A. Mele",
+   "Francesco A. Mele"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2510.05531",
+   "title": "Efficient learning of bosonic Gaussian unitaries",
+   "authors": [
+    "Marco Fanizza",
+    "Vishnu Iyer",
+    "Junseo Lee",
+    "Antonio A. Mele",
+    "Francesco A. Mele"
+   ]
+  }
+ },
+ {
+  "id": "2026-0063",
+  "qip_title": "Fast and Error-Correctable Quantum RAM",
+  "qip_authors": [
+   "Francesco Cesa",
+   "Hannes Pichler",
+   "Hannes Bernien"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2503.19172",
+   "title": "Resource-state Quantum RAM for Fast and Error-Correctable Queries",
+   "authors": [
+    "Francesco Cesa",
+    "Hannes Bernien",
+    "Hannes Pichler"
+   ]
+  }
+ },
+ {
+  "id": "2026-0066",
+  "qip_title": "Efficient implementation of sequential quantum processes with group symmetry",
+  "qip_authors": [
+   "Dmitry Grinko",
+   "Satoshi Yoshida",
+   "Mio Murao",
+   "Maris Ozols"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2510.07100",
+   "title": "Sequential quantum processes with group symmetries",
+   "authors": [
+    "Dmitry Grinko",
+    "Satoshi Yoshida",
+    "Mio Murao",
+    "Maris Ozols"
+   ]
+  }
+ },
+ {
+  "id": "2026-0071",
+  "qip_title": "A complete theory for the Clifford commutant and its applications",
+  "qip_authors": [
+   "Lennart Bittel",
+   "Jens Eisert",
+   "Lorenzo Leone",
+   "Antonio A. Mele",
+   "Salvatore F.E. Oliviero"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2504.12263",
+   "title": "A complete theory of the Clifford commutant",
+   "authors": [
+    "Lennart Bittel",
+    "Jens Eisert",
+    "Lorenzo Leone",
+    "Antonio A. Mele",
+    "Salvatore F. E. Oliviero"
+   ]
+  }
+ },
+ {
+  "id": "2026-0085",
+  "qip_title": "Evidence that the Quantum Approximate Optimization Algorithm Optimizes the Sherrington-Kirkpatrick Model Efficiently in the Average Case",
+  "qip_authors": [
+   "Sami Boulebnane",
+   "Abid A. Khan",
+   "Ruslan Shaydulin"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2026-0088",
+  "qip_title": "Composable logical gate error in approximate quantum error correction",
+  "qip_authors": [
+   "Lukas Brenner",
+   "Beatriz Dias",
+   "Robert König"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2026-0089",
+  "qip_title": "Quantum oracles, weak and strong",
+  "qip_authors": [
+   "Ewin Tang",
+   "John Wright",
+   "Mark Zhandry"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2026-0095",
+  "qip_title": "An Area Law for Metastable States",
+  "qip_authors": [
+   "Thiago Bergamaschi",
+   "Chi-Fang (Anthony) Chen",
+   "Umesh Vazirani"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2026-0096",
+  "qip_title": "An Algorithmic Polynomial Freiman-Ruzsa Theorem via Stabilizer Learning",
+  "qip_authors": [
+   "Srinivasan Arunachalam",
+   "Jop Briet",
+   "Davi Castro-Silva",
+   "Arkopal Dutt",
+   "Tom Gur"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2604.04547",
+   "title": "An algorithmic Polynomial Freiman-Ruzsa theorem",
+   "authors": [
+    "Davi Castro-Silva",
+    "Jop Briët",
+    "Srinivasan Arunachalam",
+    "Arkopal Dutt",
+    "Tom Gur"
+   ]
+  }
+ },
+ {
+  "id": "2026-0097",
+  "qip_title": "Quantum Spin Chains Thermalize at All Temperatures",
+  "qip_authors": [
+   "Thiago Bergamaschi",
+   "Chi-Fang (Anthony) Chen"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2510.08533",
+   "title": "Fast Mixing of Quantum Spin Chains at All Temperatures",
+   "authors": [
+    "Thiago Bergamaschi",
+    "Chi-Fang Chen"
+   ]
+  }
+ },
+ {
+  "id": "2026-0101",
+  "qip_title": "Better completeness for QMA",
+  "qip_authors": [
+   "Scott Aaronson",
+   "Stacey Jeffery",
+   "Freek Witteveen"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2026-0105",
+  "qip_title": "Pauli tomography at your fingertips",
+  "qip_authors": [
+   "Jayadev Acharya",
+   "Abhilash Dharmavarapu",
+   "Yuhan Liu",
+   "Nengkun Yu"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2026-0125",
+  "qip_title": "Free mutual information and ergodicity in operator space",
+  "qip_authors": [
+   "Shreya Vardhan",
+   "Jinzhao Wang"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2509.13406",
+   "title": "Free mutual information and higher-point OTOCs",
+   "authors": [
+    "Shreya Vardhan",
+    "Jinzhao Wang"
+   ]
+  }
+ },
+ {
+  "id": "2026-0126",
+  "qip_title": "Parallel Spooky Pebble Games and Regev's Factoring Algorithm",
+  "qip_authors": [
+   "Gregory D. Kahanamoku-Meyer",
+   "Seyoon Ragavan",
+   "Katherine Van Kirk"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2026-0131",
+  "qip_title": "Quantum Relative Entropy Decay Composition Yields Shallow, Unstructured k-Designs",
+  "qip_authors": [
+   "Nicholas Laracuente"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2510.08537",
+   "title": "Shallow Approximate Unitary Designs from Relative Entropy Decay of Unstructured Random Circuits",
+   "authors": [
+    "Nicholas Laracuente"
+   ]
+  }
+ },
+ {
+  "id": "2026-0132",
+  "qip_title": "Average-Case Hardness and Reducibility of Decoding Quantum Stabilizer Codes",
+  "qip_authors": [
+   "Andrey Khesin",
+   "Jonathan Lu",
+   "Alexander Poremba",
+   "Yihui Quek",
+   "Akshar Ramkumar",
+   "Peter Shor",
+   "Vinod Vaikuntanathan"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2026-0135",
+  "qip_title": "On the optimization of quantum divergences",
+  "qip_authors": [
+   "Gereon Kossmann",
+   "René Schwonnek",
+   "Mario Berta",
+   "Mark M. Wilde"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2026-0137",
+  "qip_title": "Gluing Random Unitaries with Inverses",
+  "qip_authors": [
+   "Prabhanjan Ananth",
+   "John Bostanci",
+   "Aditya Gulati",
+   "Yao-Ting Lin"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2510.04085",
+   "title": "Gluing Random Unitaries with Inverses and Applications to Strong Pseudorandom Unitaries",
+   "authors": [
+    "Prabhanjan Ananth",
+    "John Bostanci",
+    "Aditya Gulati",
+    "Yao-Ting Lin"
+   ]
+  }
+ },
+ {
+  "id": "2026-0139",
+  "qip_title": "When Quantum Nonlocality Does Not Play Dice & No Bound Randomness in Quantum Nonlocality",
+  "qip_authors": [
+   "Ravishankar Ramanathan",
+   "Yuan Liu",
+   "Yutian Wu",
+   "Stefano Pironio"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2509.08623",
+   "title": "No Bound Randomness in Quantum Nonlocality",
+   "authors": [
+    "Ravishankar Ramanathan",
+    "Yuan Liu",
+    "Yutian Wu",
+    "Stefano Pironio"
+   ]
+  }
+ },
+ {
+  "id": "2026-0028",
+  "qip_title": "Unfolded distillation: very low-cost magic state preparation for biased-noise qubits",
+  "qip_authors": [
+   "Diego Ruiz"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ }
+]

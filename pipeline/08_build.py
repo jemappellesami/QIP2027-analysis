@@ -92,7 +92,7 @@ def main():
         }
         if rec["match_confidence"] == "unmatched":
             dq["unmatched"].append(pid)
-        elif rec["match_confidence"] == "medium":
+        elif rec["match_confidence"] in ("medium", "manual-medium"):
             dq["match_medium"].append(pid)
         for t in txt.get(pid, {}).get("texts", []):
             if t["status"] != "ok":
@@ -260,7 +260,7 @@ def main():
     raw_files = sorted(f.name for f in RAW.glob("qip*.html"))
     meta = {
         "generated": datetime.date.today().isoformat(), "mode": mode, "report_url": cfg.get("report_url", ""),
-        "label_model": T.LABEL_MODEL, "years": years, "raw_files": raw_files,
+        "label_model": T.LABEL_MODEL, "task_models": [{"task": t, "model": m} for t, m in T.TASK_MODELS], "years": years, "raw_files": raw_files,
         "fields": [{"id": a, "name": b, "definition": c} for a, b, c in T.FIELDS],
         "finding_tags": [{"id": a, "name": b, "definition": c} for a, b, c in T.FINDING_TAGS],
         "ai_scale": [{"level": a, "name": b, "definition": c} for a, b, c in T.AI_SCALE],

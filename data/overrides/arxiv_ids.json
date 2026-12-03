@@ -1,1 +1,298 @@
-{}
+{
+ "2025-0026": {
+  "id": "2405.09613",
+  "note": "Same three authors; computable entanglement cost (under PPT operations) - current match confirmed."
+ },
+ "2025-0050": {
+  "id": "2410.23493",
+  "note": "Same two authors; abstract is about relational analyses generating loop invariants for quantum programs."
+ },
+ "2025-0075": "none",
+ "2025-0123": {
+  "id": "2404.11177",
+  "note": "Same sole author, near-identical title on compression of shallow-circuit states."
+ },
+ "2025-0176": {
+  "id": "2407.12403",
+  "extra": [
+   "2407.11118"
+  ],
+  "note": "Merged talk: Li-Yang 'Reliability function of classical-quantum channels' and Renes 'Tight lower bound on the error exponent'; two independent papers, main chosen by title."
+ },
+ "2025-0204": {
+  "id": "2408.16070",
+  "note": "Same three authors; exact results on highly entangled Motzkin spin-chain ground states, Aug 2024."
+ },
+ "2025-0208": {
+  "id": "2404.14639",
+  "extra": [
+   "2408.01516"
+  ],
+  "note": "Merged talk: Bergamaschi-Chen-Liu constant-temperature Gibbs sampling advantage plus Rajakumar-Watson follow-up; author union matches."
+ },
+ "2025-0280": {
+  "id": "2408.14385",
+  "confidence": "medium",
+  "note": "Watson-Watkins Trotter extrapolation with exponential precision improvement is the main work; Rendon-Watkins-Wiebe 2212.14144 is the likely merged companion (covers the remaining authors)."
+ },
+ "2025-0313": {
+  "id": "2407.18393",
+  "extra": [
+   "2410.02213"
+  ],
+  "note": "Merged talk: Cross-He-Rall-Yoder QLDPC surgery (main) plus Williamson-Yoder gauging logical operators; author union matches."
+ },
+ "2025-0325": {
+  "id": "2408.14463",
+  "confidence": "medium",
+  "note": "Same three authors; talk title is an umbrella covering both 2024 papers on symmetric circuits (designs, semi-universality); main kept as current match."
+ },
+ "2025-0333": {
+  "id": "2405.07625",
+  "note": "Same authors and same result (analytical query lower bounds for unknown unitary transformations) - current match confirmed."
+ },
+ "2025-0354": {
+  "id": "2405.03639",
+  "extra": [
+   "2409.18944"
+  ],
+  "note": "Merged talk: strong-to-weak SSB in mixed states (Lessa, Ma, Zhang, Bi, Cheng, Wang) plus Zhang-Xu-Xu open-system paper; author union matches exactly."
+ },
+ "2025-0415": {
+  "id": "2410.13572",
+  "note": "Same three authors; qudit Clifford shadow estimation and the power of magic gates."
+ },
+ "2025-0424": {
+  "id": "2410.15793",
+  "extra": [
+   "2410.16220"
+  ],
+  "note": "Merged talk: unitary (mixed) Schur sampling algorithm plus its tomography application paper; author union matches exactly."
+ },
+ "2025-0458": {
+  "id": "2408.06410",
+  "note": "Exact title and sole author match; previous match 2510.06340 was a later, different Lami paper."
+ },
+ "2025-0461": {
+  "id": "2408.00829",
+  "note": "Same four authors; QEC protocols with erasure qubits - current match confirmed."
+ },
+ "2025-0475": {
+  "id": "2409.17743",
+  "extra": [
+   "2408.00116"
+  ],
+  "note": "Merged talk: Singh-Datta (identical title) plus Fawzi-Rahaman-Taheri capacities of Markovian noise; author union matches."
+ },
+ "2025-0500": {
+  "id": "2409.15248",
+  "note": "Same authors and title - current match confirmed."
+ },
+ "2025-0514": {
+  "id": "2403.12691",
+  "confidence": "medium",
+  "note": "Same three authors; main match confirmed (thermalization + universal QC with Gibbs samplers); 'rapid mixing' part likely from follow-up 2411.04885 by the same authors."
+ },
+ "2025-0528": {
+  "id": "2409.17953",
+  "extra": [
+   "2402.18665"
+  ],
+  "confidence": "medium",
+  "note": "Merged talk: free-fermionic testing/tomography (Bittel, Mele, Eisert, Leone) plus Mele-Herasymenko learning of few-non-Gaussian-gate fermionic states; author union matches."
+ },
+ "2025-0553": {
+  "id": "2404.16751",
+  "extra": [
+   "2405.16026"
+  ],
+  "confidence": "medium",
+  "note": "Merged talk: pseudorandom unitaries/designs via polynomial method (Chen, Bouland, Brandao, Docter, Hayden, Xu) plus 'A new approach to strong convergence' (Chen, Garza-Vargas, Tropp, van Handel); author union matches, choice of main is arbitrary."
+ },
+ "2025-0582": {
+  "id": "2410.08140",
+  "extra": [
+   "2410.07051",
+   "2410.10770"
+  ],
+  "note": "Merged talk of three Oct 2024 channel-simulation papers (meta-converse optimality; two exponents papers); author union matches exactly."
+ },
+ "2025-0618": {
+  "id": "2410.16595",
+  "note": "Same three authors; abstract ends with the tight quantum space-time trade-off for one-round sponge inversion."
+ },
+ "2025-0642": {
+  "id": "2411.04010",
+  "confidence": "medium",
+  "note": "Same four authors on Laplace-transform eigenvalue transformation via LCHS; the linear-ODE part of the title matches An-Childs-Lin 2312.03916."
+ },
+ "2025-0653": {
+  "id": "2405.01431",
+  "extra": [
+   "2411.02368"
+  ],
+  "note": "Merged talk: 'Learning quantum states of continuous variable systems' plus 'Optimal estimates of trace distance between bosonic Gaussian states' (adds Tirone); author union matches."
+ },
+ "2025-0671": {
+  "id": "2402.16353",
+  "note": "Same three authors; optimal tradeoff between entanglement and copy complexity for state tomography."
+ },
+ "2025-0700": {
+  "id": "2411.05120",
+  "note": "Identical title and same four authors."
+ },
+ "2025-0736": {
+  "id": "2409.04433",
+  "note": "Same three authors, same main title (quantum generalizations of Vertex Cover) - current match confirmed."
+ },
+ "2025-0760": {
+  "id": "2410.21417",
+  "note": "Same two authors and same topic (testing tree tensor network states); posted Oct 2024."
+ },
+ "2025-X001": {
+  "id": "2411.11822",
+  "confidence": "medium",
+  "note": "Reichardt first author; fault-tolerant/logical computation on a neutral-atom processor, Nov 2024; QIP lists only the speaker and title differs."
+ },
+ "2026-0003": {
+  "id": "2507.07065",
+  "extra": [
+   "2501.03799"
+  ],
+  "confidence": "medium",
+  "note": "Talk appears to merge Liu-Hirche-Cheng layer-cake representations with Beigi-Hirche-Tomamichel f-divergence paper; author union equals QIP list exactly."
+ },
+ "2026-0004": {
+  "id": "2507.06232",
+  "confidence": "medium",
+  "note": "Same two authors; one-shot/error-exponent c-q channel coding result (July 2025), title differs from QIP title."
+ },
+ "2026-0012": {
+  "id": "2510.08552",
+  "note": "Same five authors, single-shot universality via code switching."
+ },
+ "2026-0024": {
+  "id": "2508.00126",
+  "note": "Near-identical title and same authors."
+ },
+ "2026-0027": {
+  "id": "2504.09171",
+  "extra": [
+   "2504.08887"
+  ],
+  "note": "Tile codes paper (Steffan et al.); talk merged with Liang-Eberhardt-Chen planar qLDPC with open boundaries, author union matches."
+ },
+ "2026-0028": {
+  "id": "2507.12511",
+  "note": "Exact title; QIP lists only first author Ruiz, arXiv has four authors."
+ },
+ "2026-0033": {
+  "id": "2509.01851",
+  "note": "Same four authors and near-identical title."
+ },
+ "2026-0036": {
+  "id": "2505.01528",
+  "extra": [
+   "2502.15882"
+  ],
+  "note": "SOSSA paper; merged with electronic-structure spectrum amplification paper, author union equals QIP list."
+ },
+ "2026-0062": {
+  "id": "2510.05531",
+  "extra": [
+   "2504.11318"
+  ],
+  "confidence": "medium",
+  "note": "Bosonic part is exact author match; fermionic part likely Iyer's single-author paper on fermionic unitaries (extra is inferred from the merged title)."
+ },
+ "2026-0063": {
+  "id": "2503.19172",
+  "note": "Same three authors, fast error-correctable QRAM."
+ },
+ "2026-0066": {
+  "id": "2510.07100",
+  "note": "Same four authors, near-identical title."
+ },
+ "2026-0071": {
+  "id": "2504.12263",
+  "note": "Same five authors, near-identical title."
+ },
+ "2026-0085": {
+  "id": "2505.07929",
+  "confidence": "medium",
+  "note": "Abstract gives exactly the titled result (numerical evidence QAOA reaches 1-eps on SK in average case), but arXiv has 7 authors vs 3 listed by QIP."
+ },
+ "2026-0088": {
+  "id": "2509.14658",
+  "note": "Same three authors, title begins identically."
+ },
+ "2026-0089": {
+  "id": "2510.07622",
+  "confidence": "medium",
+  "note": "Same three authors, only joint paper, on relative power of oracle access types (U, inverse, conjugate, transpose); title differs."
+ },
+ "2026-0095": {
+  "id": "2510.08538",
+  "note": "Same three authors, area laws for metastable states."
+ },
+ "2026-0096": {
+  "id": "2604.04547",
+  "extra": [
+   "2509.02338"
+  ],
+  "confidence": "medium",
+  "note": "Exact author/title match but posted Apr 2026; earlier 4-author version (no Briet) 2509.02338 from Sept 2025 with quantum algorithms listed as extra."
+ },
+ "2026-0097": {
+  "id": "2510.08533",
+  "note": "Same two authors, 1D spin chain Gibbs samplers gapped at all temperatures."
+ },
+ "2026-0101": {
+  "id": "2506.15551",
+  "extra": [
+   "2509.21131"
+  ],
+  "confidence": "medium",
+  "note": "Talk appears to merge Jeffery-Witteveen completeness amplification with Aaronson-Harris-Witteveen limits paper; no single 3-author preprint found."
+ },
+ "2026-0105": {
+  "id": "2502.18170",
+  "extra": [
+   "2507.22001"
+  ],
+  "confidence": "medium",
+  "note": "Same four authors; two Pauli-measurement tomography papers (upper and lower bounds) appear merged, QIP title not on arXiv."
+ },
+ "2026-0125": {
+  "id": "2509.13406",
+  "note": "Same two authors; FMI as measure of ergodicity/spreading in operator space."
+ },
+ "2026-0126": {
+  "id": "2510.08432",
+  "note": "Same three authors, parallel spooky pebbling for Regev factoring."
+ },
+ "2026-0131": {
+  "id": "2510.08537",
+  "note": "Same single author, shallow unstructured designs from relative entropy decay."
+ },
+ "2026-0132": {
+  "id": "2509.20697",
+  "extra": [
+   "2410.18953"
+  ],
+  "confidence": "medium",
+  "note": "Average-case stabilizer decoding paper (5 of 7 authors); Quek and Shor come from the related Learning Stabilizers with Noise paper, apparently merged."
+ },
+ "2026-0135": "none",
+ "2026-0137": {
+  "id": "2510.04085",
+  "note": "Same four authors, title is prefix."
+ },
+ "2026-0139": {
+  "id": "2509.08623",
+  "extra": [
+   "2408.03665"
+  ],
+  "note": "Merged talk of two papers with matching titles; second paper 2408.03665 lacks Yutian Wu."
+ }
+}

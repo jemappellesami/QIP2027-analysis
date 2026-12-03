@@ -1,0 +1,536 @@
+[
+ {
+  "id": "2026-0018",
+  "title": "Unified Framework for Quantum Code Embedding",
+  "abstract": "Given a Calderbank-Shor-Steane (CSS) code, it is sometimes necessary to modify the code by adding an arbitrary number of physical qubits and parity checks. Motivations may include concatenating codes, embedding low-density parity check (LDPC) codes into finite-dimensional Euclidean space, or reducing the weights of parity checks. During this embedding, it is essential that the modified code possesses an isomorphic set of logical qubits as the original code. However, despite numerous explicit constructions, the conditions of when such a property holds true is not known in general. Therefore, using the language of homological algebra, we provide a unified framework that guarantees a natural isomorphism between the output and input codes. In particular, we explicitly show how previous works fit into our framework.",
+  "arxiv_categories": [
+   "quant-ph",
+   "math-ph"
+  ]
+ },
+ {
+  "id": "2027-0970",
+  "title": "How to Classically Verify a Quantum Cat without Killing It",
+  "abstract": "QMA is the class of languages where a quantum verifier decides membership using a (single) quantum witness state. This witness may be arbitrary, and no requirement is placed on it beyond its acceptance probability. A protocol claiming to classically verify QMA should offer the same guarantee: any witness that would convince a quantum verifier should also suffice to convince a classical verifier. Unfortunately, existing classical verification of quantum computation (CVQC) protocols behave quite differently from the original QMA verifier: they require many copies of the witness and destroy every one, effectively demanding that the prover solve the hard problem of witness duplication before verification can begin. We build a protocol to classically verify QMA languages where the prover may use a single copy of (any) QMA witness state and gets the witness back; disturbed only by the collapse from the verifier's decision to accept or reject. If this state convinces the original QMA verifier, the CVQC prover can use it to convince the classical verifier too. In particular, our protocol has negligible completeness and soundness errors using any witness which would be accepted by the original QMA verifier with overwhelming probability, and preserves such witnesses for use in future computation. The soundness of our $\\mathsf{CVQC}$ is based on the post-quantum Learning With Errors (${\\sf LWE}$) assumption. As an intermediate step of independent interest, we introduce witness-preserving classical arguments for $\\NP$ which enable provers that start out with a superposition over $\\NP$ witnesses, to convince a verifier without disturbing their superposition.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2025-0047",
+  "title": "The Computational Advantage of MIP* Vanishes in the Presence of Noise",
+  "abstract": "Quantum multiprover interactive proof systems with entanglement MIP* are much more powerful than its classical counterpart MIP (Babai et al. '91, Ji et al. '20): while MIP = NEXP, the quantum class MIP* is equal to RE, a class including the halting problem. This is because the provers in MIP* can share unbounded quantum entanglement. However, recent works of Qin and Yao '21 and '23 have shown that this advantage is significantly reduced if the provers' shared state contains noise. This paper attempts to exactly characterize the effect of noise on the computational power of quantum multiprover interactive proof systems. We investigate the quantum two-prover one-round interactive system MIP*[poly, O(1)], where the verifier sends polynomially many bits to the provers and the provers send back constantly many bits. We show noise completely destroys the computational advantage given by shared entanglement in this model. Specifically, we show that if the provers are allowed to share arbitrarily many noisy EPR states, where each EPR state is affected by an arbitrarily small constant amount of noise, the resulting complexity class is equivalent to NEXP = MIP. This improves significantly on the previous best-known bound of NEEEXP (nondeterministic triply exponential time) by Qin and Yao '21. We also show that this collapse in power is due to the noise, rather than the O(1) answer size, by showing that allowing for noiseless EPR states gives the class the full power of RE = MIP*[poly, poly]. Along the way, we develop two technical tools of independent interest. First, we give a new, deterministic tester for the positivity of an exponentially large matrix, provided it has a low-degree Fourier decomposition in terms of Pauli matrices. Secondly, we develop a new invariance principle for smooth matrix functions having bounded third-order Fréchet derivatives or which are Lipschitz continous.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CC"
+  ]
+ },
+ {
+  "id": "2027-0660",
+  "title": "One-dimensional quantum Gibbs states in constant circuit depth",
+  "abstract": "We prove that the Gibbs state of any spin chain can be exactly decomposed into a mixture of product states over contiguous blocks of qubits with bounded length, at any constant temperature. As a consequence, any such Gibbs state can be prepared by local quantum circuits of constant depth, with efficient classical preprocessing. We place strong limits on the spatial structure of thermal entanglement: the Schmidt number (the most stringent measure of bipartite entanglement), the entanglement depth and entanglement width (measures of multiparticle entanglement) are all bounded by a constant, while the localizable entanglement (the bipartite entanglement that can be generated with the aid of local measurements and classical communication) vanishes exactly beyond a constant threshold distance. Our result also has implications for quantum thermalization: for any translation-invariant spin-chain Hamiltonian with nondegenerate spectral gaps, typical low-complexity pure states drawn from a maximally entropic ensemble with well-defined effective temperature become locally indistinguishable from the Gibbs state upon unitary evolution. Additionally, we obtain an analogous decomposition for fermionic systems: the Gibbs state of any 1D local fermionic Hamiltonian is exactly a mixture of constant-depth local fermionic circuits acting on Gaussian states.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cond-mat.stat-mech",
+   "math-ph"
+  ]
+ },
+ {
+  "id": "2025-0555",
+  "title": "Efficient self-consistent learning of gate set Pauli noise",
+  "abstract": "Understanding quantum noise is an essential step towards building practical quantum information processing systems. Pauli noise is a useful model that has been widely applied in quantum benchmarking, error mitigation, and error correction. Despite intensive study, most existing works focus on learning Pauli noise channels associated with some specific gates rather than treating the gate set as a whole. A learning algorithm that is self-consistent, complete, and efficient at the same time is yet to be established. In this work, we study the task of gate set Pauli noise learning, where a set of quantum gates, state preparation, and measurements all suffer from unknown Pauli noise channels with a customized noise ansatz. Using tools from algebraic graph theory, we analytically characterize the self-consistently learnable degrees of freedom for Pauli noise models with arbitrary linear ansatz, and design experiments to efficiently learn all the learnable information. Specifically, we show that all learnable information about the gate noise can be learned to relative precision, under mild assumptions on the noise ansatz. We then demonstrate the flexibility of our theory by applying it to concrete physically motivated ansatzs (such as spatially local or quasi-local noise) and experimentally relevant gate sets (such as parallel CZ gates). These results not only enhance the theoretical understanding of quantum noise learning, but also provide a feasible recipe for characterizing existing and near-future quantum information processing devices.",
+  "arxiv_categories": [
+   "quant-ph",
+   "math-ph"
+  ]
+ },
+ {
+  "id": "2027-0449",
+  "title": "Optimal tomography of bosonic and fermionic Gaussian states",
+  "abstract": "The sample complexity is the minimum number of copies required to learn an accurate classical description of a quantum state. Bosonic and fermionic Gaussian quantum states are families of quantum states that play a key role in quantum science and technology, from quantum optics and many-body physics to quantum chemistry, quantum computing, and quantum information theory. Despite their importance, their sample complexity had not been fully determined. We settle this open problem and show that both bosonic and fermionic Gaussian states can be learned using a number of copies that scales quadratically in the number of modes, regardless of whether the state is pure or mixed, and independently of any energy bound on the state. We derive these results by using the representation theory of Gaussian unitaries and by putting forth a generalization of the random purification channel to this setting and beyond.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cond-mat.other",
+   "math-ph"
+  ]
+ },
+ {
+  "id": "2025-0626",
+  "title": "A polynomial-time classical algorithm for noisy quantum circuits",
+  "abstract": "We provide a polynomial-time classical algorithm for noisy quantum circuits. The algorithm computes the expectation value of any observable for any circuit, with a small average error over input states drawn from an ensemble (e.g. the computational basis). Our approach is based upon the intuition that noise exponentially damps non-local correlations relative to local correlations. This enables one to classically simulate a noisy quantum circuit by only keeping track of the dynamics of local quantum information. Our algorithm also enables sampling from the output distribution of a circuit in quasi-polynomial time, so long as the distribution anti-concentrates. A number of practical implications are discussed, including a fundamental limit on the efficacy of noise mitigation strategies: for constant noise rates, any quantum circuit for which error mitigation is efficient on most input states, is also classically simulable on most input states.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CC",
+   "cs.IT",
+   "math-ph",
+   "physics.atom-ph"
+  ]
+ },
+ {
+  "id": "2027-0831",
+  "title": "Exponential separation in sensing continuous signals via squeezing",
+  "abstract": "Quantum sensing traditionally focuses on using quantum resources such as squeezing and entanglement to improve precision for sensing fixed signals. However, in many applications such as gravitational-wave detection and electromagnetic-field sensing, the signal evolves continuously and varies through time. Additionally, the learner is free to prepare, control, and measure the sensor at arbitrary times, possibly chosen adaptively. In this work, we establish exponential separation in sensing time for continuously evolving signals due to the available squeezing. The signals we study are characterized by a pattern size T, and we find that a sensor with squeezing at least ω((log T)¹ᐟ²) offers a poly(T) sensing time, whereas those with squeezing at most o((log T)¹ᐟ²) must use an exponential sensing time in T.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0694",
+  "title": "An Operator-Norm Approach to Security with Quantum Advice: Tight(er) Bounds for Decision Games and Salting",
+  "abstract": "Non-uniform security allows an adversary to receive bounded advice about an oracle before attempting a fresh challenge. This captures the most realistic attacks and has already been studied extensively in prior work. In this work, we introduce an operator-norm approach for the non-uniform security in the quantum random oracle and random permutation models. This new approach yields a unified reduction for both search success probability and distinguishing advantage. Previously, the reduction only worked with success probability even in the decision games, yielding a worse bound. Our framework enables tight bounds for Yao's box, both with and without salting, and improved bounds for pseudorandom generators. We also prove a optimal generic salting theorem for decision games. By defining a property of a game, which separates the contributions of the existing queries in the offline stage and subsequent online queries, we obtain stronger bounds for specific salted constructions. These include salted permutation inversion, tight up to logarithmic factors, and salted random-function inversion, tight up to logarithmic factors and the gap already present in classical function inversion.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2026-0014",
+  "title": "A Quantum Approach For Reducing Communications in Classical Secure Computations with Long Outputs",
+  "abstract": "How could quantum cryptography help us achieve what are not achievable in classical cryptography? In this work we study the classical cryptographic problem that two parties would like to perform secure computations with long outputs. As a basic primitive and example, we first consider the following problem which we call secure function sampling with long outputs: suppose $f:\\{0,1\\}^n\\rightarrow \\{0,1\\}^m$ is a public, efficient classical function, where $m$ is big; Alice would like to sample $x$ from its domain and sends $f(x)$ to Bob; what Bob knows should be no more than $f(x)$ even if it behaves maliciously. Classical cryptography, like FHE and succinct arguments [Gen09,Kil92,HW15], allows us to achieve this task within communication complexity $O(n+m)$; could we achieve this task with communication complexity independent of $m$? In this work, we first design a quantum cryptographic protocol that achieves secure function sampling with approximate security, within $O(n)$ communication (omitting the dependency on the security parameter and error tolerance). We also prove the classical impossibility using techniques in [HW15], which means that our protocol indeed achieves a type of quantum advantage. Building on the secure function sampling protocol, we further construct protocols for general secure two-party computations [Yao86,GB01] with approximate security, with communication complexity only depending on the input length and the targeted security. In terms of the assumptions, we construct protocols for these problems assuming only the existence of collapsing hash functions [Unr16]; what's more, we also construct a classical-channel protocol for these problems additionally assuming the existence of noisy trapdoor claw-free functions [BCMVV,BKVV].",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2025-0048",
+  "title": "Universal adapters between quantum LDPC codes",
+  "abstract": "We propose the repetition code adapter as a way to perform joint logical Pauli measurements within a quantum low-density parity check (LDPC) codeblock or between separate such codeblocks, thus providing a flexible tool for fault-tolerant computation with quantum LDPC codes. This adapter is universal in the sense that it works regardless of the LDPC codes involved and the logical Paulis being measured. The construction achieves joint logical Pauli measurement of $t$ weight $O(d)$ operators using $O(d)$ time and $\\tilde O(td)$ additional qubits and checks, up to a factor polylogarithmic in $d$. As a special case, for some geometrically-local codes in fixed $D\\ge2$ dimensions, only $O(td)$ additional qubits and checks are required instead. By extending the adapter in the case $t=2$, we also construct a toric code adapter that uses $O(d^2)$ additional qubits and checks to perform addressable logical CNOT gates on arbitrary LDPC codes via Dehn twists. To obtain these results, we develop a novel weaker form of graph edge expansion and the $\\mathsf{SkipTree}$ algorithm, which ensures a sparse transformation between different weight-2 check bases for the classical repetition code.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2026-0091",
+  "title": "Dequantization and Hardness of Spectral Sum Estimation",
+  "abstract": "We give new dequantization and hardness results for estimating spectral sums of matrices, such as the log-determinant. Recent quantum algorithms have demonstrated that the logarithm of the determinant of sparse, well-conditioned, positive matrices can be approximated to $\\varepsilon$-relative accuracy in time polylogarithmic in the dimension $N$, specifically in time $\\poly(\\log(N), s, κ, 1/\\varepsilon)$, where $s$ is the sparsity and $κ$ the condition number of the input matrix. We provide a simple dequantization of these techniques that preserves the polylogarithmic dependence on the dimension. Our classical algorithm for the log-determinant runs in time $\\polylog(N)\\cdot s^{O(\\sqrtκ\\log(κ/\\varepsilon))}$ which constitutes an exponential improvement over previous classical algorithms in certain parameter regimes. We complement our classical upper bounds with complexity-theoretic limitations. We prove that estimating normalized traces of polynomial powers and inverses of log-local Hamiltonians to inverse-polynomial additive accuracy is DQC1-complete, resolving an open problem of Cade and Montanaro (TQC 2018) concerning the complexity of Schatten-$p$ norm estimation. Finally, we prove a general PP-completeness result for unnormalized spectral sums: under mild polynomial-approximability and nondegeneracy assumptions on $f$, estimating $\\mathrm{tr}[f(A)]$ to constant additive accuracy is PP-complete.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CC",
+   "cs.DS"
+  ]
+ },
+ {
+  "id": "2025-0339",
+  "title": "Unconditionally secure quantum commitments with preprocessing",
+  "abstract": "We demonstrate how to build computationally secure commitment schemes with the aid of quantum auxiliary inputs without unproven complexity assumptions. Furthermore, the quantum auxiliary input can be either sampled in uniform exponential time or prepared in at most doubly exponential time, without relying on an external trusted third party. Classically, this remains impossible without first proving $\\mathsf{P} \\neq \\mathsf{NP}$.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2026-0006",
+  "title": "Constructive counterexamples to the additivity of minimum output Rényi entropy of quantum channels for all p>1",
+  "abstract": "We present explicit quantum channels with strictly sub-additive minimum output Rényi entropy for all $p>1$, improving upon prior constructions which handled $p>2$. Our example is provided by explicit constructions of linear subspaces with high geometric measure of entanglement. This construction applies in both the bipartite and multipartite settings. As further applications, we use our construction to find entanglement witnesses with many highly negative eigenvalues, and to construct entangled mixed states that remain entangled after perturbation.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0819",
+  "title": "A constructive violation of additivity of minimum output von Neumann entropy",
+  "abstract": "We give an explicit non-random example of nonadditivity of minimum output von Neumann entropy. The proof uses a finite-dimensional construction which imitates free Haar unitary behavior. The same channel gives a violation of additivity for the minimum output Rényi-$p$ entropy for any $p\\in[1,\\infty]$. Additionally, given any $p_0>0$ and $\\mathfrak{g}>0$, we extend the construction to obtain an explicit non-random channel which has entropy gap $\\ge\\mathfrak{g}$ uniformly over $p\\in[p_0,\\infty]$.",
+  "arxiv_categories": [
+   "quant-ph",
+   "math-ph"
+  ]
+ },
+ {
+  "id": "2027-0339",
+  "title": "All Unitaries Have Constant Depth Quantum Circuits",
+  "abstract": "It is well-known that every $n$-qubit unitary can be implemented by a $2^{O(n)}$-depth quantum circuit using single- and two-qubit gates. It has been open whether exponential depth is *necessary* for general unitaries, even when allowing an unlimited number of ancilla qubits. Here we show, perhaps surprisingly, that all unitaries can be implemented exactly by a circuit of one- and two-qubit gates of depth $\\poly(n)$ with $2^{O(n)}$ ancilla qubits. In other words, every $n$-qubit unitary can be parallelized to polynomial depth. In fact, our depth bound is *linear* in $n$, which is the best possible, and an exponential improvement on the previous best bound of $2^{n/2}$ due to Rosenthal [TQC 2022, Quantum 2026]. Moreover, if we allow unbounded fan-out gates, these circuits can be further reduced to *constant* depth. Our construction takes advantage of a novel relationship connecting the unitary synthesis problem of Aaronson and Kuperberg to locally-decodable codes and private information retrieval from complexity theory and cryptography, and has a natural interpretation in bosonic quantum computation.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0137",
+  "title": "Quantum channel simulation, Quantum repeaters and Fractional extendibility",
+  "abstract": "We solve two long-standing open problems in quantum information theory by introducing fractional extendibility which provides a fine characterization of quantum entanglement shared with the environment. The first problem is a conjecture posed by Hastings in 2008: any quantum erasure channel with erasure probability at least 1/2 cannot simulate a less noisy erasure channel, even with asymptotically many uses of the noisier channel. We prove this conjecture by showing that fractional extendibility strictly categorizes erasure channels in terms of their noise parameter, which k-extendibility fails to do. Furthermore, as fractional extendibility is stable under tensor power and monotonic under local processing, the conjecture is neatly resolved. In fact, as all of these results extend to amplitude damping channels, we are able to prove a generalized version of this conjecture in our paper. The second problem is a question in optical quantum communication: can intermediate Gaussian repeater protocols enhance the rate of quantum communication over pure-loss attenuation channel beyond that is achievable via direct transmission? By introducing fractional extendibility for Gaussian states, we have proven a no-go theorem in such cases. We note that these two problems are seemingly unrelated, however the machinery of fractional extendibility provides clean solutions to both.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2026-0120",
+  "title": "Approximate Quantum Error Correction with 1D Log-Depth Circuits",
+  "abstract": "Efficient and high-performance quantum error correction is essential for achieving fault-tolerant quantum computing. Low-depth random circuits offer a promising approach to identifying effective and practical encoding strategies. In this work, we rigorously prove through information-theoretic analysis that one-dimensional logarithmic-depth random Clifford encoding circuits can achieve high quantum error correction performance. We demonstrate that these random codes typically exhibit good approximate quantum error correction capability by proving that their encoding rate achieves the hashing bound for Pauli noise and the channel capacity for erasure errors. We show that the error correction inaccuracy decays once a threshold of logarithmic depth is exceeded, resulting in negligible recovery errors. This threshold is shown to be lower than that of the simple separate block encoding, and the decay rate is higher. We further establish that these codes are optimal by proving that logarithmic depth is necessary to maintain a constant encoding rate and high error correction performance. To prove our results, we propose decoupling theorems tailored for one-dimensional low-depth circuits. These results also imply strong decoupling and rapid thermalization properties in low-depth random circuits and have potential applications in quantum information science and physics.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2025-0605",
+  "title": "Hardness of approximation for ground state problems",
+  "abstract": "After nearly two decades of research, the question of a quantum PCP theorem for quantum Constraint Satisfaction Problems (CSPs) remains wide open. As a result, proving QMA-hardness of approximation for ground state energy estimation has remained elusive. Recently, it was shown [Bittel, Gharibian, Kliesch, CCC 2023] that a natural problem involving variational quantum circuits is QCMA-hard to approximate within ratio N^(1-eps) for any eps > 0 and N the input size. Unfortunately, this problem was not related to quantum CSPs, leaving the question of hardness of approximation for quantum CSPs open. In this work, we show that if instead of focusing on ground state energies, one considers computing properties of the ground space, QCMA-hardness of computing ground space properties can be shown. In particular, we show that it is (1) QCMA-complete within ratio N^(1-eps) to approximate the Ground State Connectivity problem (GSCON), and (2) QCMA-hard within the same ratio to estimate the amount of entanglement of a local Hamiltonian's ground state, denoted Ground State Entanglement (GSE). As a bonus, a simplification of our construction yields NP-completeness of approximation for a natural k-SAT reconfiguration problem, to be contrasted with the recent PCP-based PSPACE hardness of approximation results for a different definition of k-SAT reconfiguration [Karthik C.S. and Manurangsi, 2023, and Hirahara, Ohsaka, STOC 2024].",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CC"
+  ]
+ },
+ {
+  "id": "2026-0136",
+  "title": "Universal tradeoff relations between resource cost and irreversibility of channels: General-resource Wigner-Araki-Yanase theorems and beyond",
+  "abstract": "Quantum technologies offer exceptional -- sometimes almost magical -- speed and performance, yet every quantum process costs physical resources. Designing next-generation quantum devices, therefore, depends on solving the following question: which resources, and in what amount, are required to implement a desired quantum process? Casting the problem in the language of quantum resource theories, we prove a universal cost-irreversibility tradeoff: the lower the irreversibility of a quantum process, the greater the required resource cost for its realization. The trade-off law holds for a broad range of resources -- energy, magic, asymmetry, coherence, athermality, and others -- yielding lower bounds on resource cost of any quantum channel. Its broad scope positions this result as a foundation for deriving the following key results: (1) we show a universal relation between the energetic cost and the irreversibility for arbitrary channels, encompassing the energy-error tradeoff for any measurement or unitary gate; (2) we extend the energy-error tradeoff to free energy and work costs; (3) we extend the Wigner-Araki-Yanase theorem, which is the universal limitation on measurements under conservation laws, to a wide class of resource theories: the probability of failure in distinguishing resourceful states via a measurement is inversely proportional to its resource cost; (4) we prove that infinitely many resource-non-increasing operations in fact require an infinite implementation cost. These findings reveal a universal relationship between quantumness and irreversibility, providing a first step toward a general theory that explains when -- and how -- quantumness can suppress irreversibility.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cond-mat.stat-mech",
+   "hep-th"
+  ]
+ },
+ {
+  "id": "2027-0213",
+  "title": "Exact efficient simulation of noisy logical magic states using Clifford stabilizers",
+  "abstract": "The preparation of high-fidelity logical magic states is a crucial subroutine for universal fault-tolerant quantum computation (FTQC). Predicting the performance of FTQC and developing improved protocols rely on numerical methods to classically simulate logical magic state preparation in the presence of noise. Clifford logic on Pauli-stabilizer codes with circuit-level Pauli errors can be efficiently simulated using Pauli-stabilizer formalism, but the non-Clifford operations required to prepare logical magic states render generic simulation inefficient. We introduce Clifford-stabilizer simulation, an exact and efficient algorithm based on updating a Clifford-stabilizer group to simulate noisy preparation protocols for a broad class of logical magic states used to implement non-Clifford gates in the third level of the Clifford hierarchy under circuit-level Pauli errors. Clifford-stabilizer simulation applies to a range of operations that commonly appear in preparation protocols for such logical magic states, including Pauli-stabilizer measurements, logical Clifford measurements, and transversal non-Clifford gates. Our algorithm for Clifford-stabilizer simulation maps a non-Clifford circuit with sampled circuit-level Pauli errors to a Clifford circuit that exactly reproduces its measurement outcome distribution, achieving time and space complexities polynomial in relevant protocol parameters. We perform exact simulation of magic state cultivation up to fault distance 7 by Clifford-stabilizer simulation. Our method provides a route to perform exact benchmarking of large-scale logical magic state preparation protocols required for useful FTQC.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1133",
+  "title": "The right entanglement for perfect nonlocality and zero-error communication",
+  "abstract": "We identify a structural mechanism by which perfect play in a nonlocal game requires and self-tests a specific non-maximally entangled state. To this end, we construct a Flagged Magic-Square game by extending the standard Magic-Square game with an additional “flag” outcome and two additional questions for each player. The game admits a perfect strategy using a state with Schmidt coefficients proportional to $(1,\\sqrt{2},\\sqrt{2},\\sqrt{2},\\sqrt{2})$. We give a direct algebraic proof that maximally entangled strategies have winning probability bounded away from one, independently of dimension. Moreover, the game self-tests this state, providing an example of a two-party pseudo-telepathy game that certifies a specific non-maximally entangled state. Our construction illustrates how adding suitable constraints to a rigid measurement geometry can enforce specific Schmidt ratios and provides a modular route to further self-tests based on other rigid pseudo-telepathy games. We establish a general game-to-channel reduction that transfers separations in the game model to one-shot zero-error communication over classical channels. Applied to the Flagged Magic-Square game, it yields a classical channel for which entanglement permits the zero-error transmission of ten messages in a single use, whereas any finite-dimensional maximally entangled resource permits at most nine. Thus, maximally entangled states are not a universally optimal entanglement resource for zero-error communication over classical noisy channels.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2025-0575",
+  "title": "Universal algorithm for transforming Hamiltonian eigenvalues",
+  "abstract": "Manipulating Hamiltonians governing physical systems has found a broad range of applications, from quantum chemistry to semiconductor design. In this work, we provide a new way of manipulating Hamiltonians, by transforming their eigenvalues while keeping their eigenstates unchanged. We develop a universal algorithm that deterministically implements any desired (suitably differentiable) function on the eigenvalues of any unknown Hamiltonian, whose positive-time and negative-time dynamics are given as a black box. Our algorithm uses correlated randomness to efficiently combine two subroutines -- namely controlization and Fourier series simulation -- exemplifying a general compilation procedure that we develop. The time complexity of our algorithm is significantly reduced via said compilation technique compared to a na{ï}ve concatenation of the subroutines and outperforms similar methods based on the quantum singular value transformation.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2025-0531",
+  "title": "Fast and Parallelizable Logical Computation with Homological Product Codes",
+  "abstract": "Quantum error correction is necessary to perform large-scale quantum computation, but requires extremely large overheads in both space and time. High-rate quantum low-density-parity-check (qLDPC) codes promise a route to reduce qubit numbers, but performing computation while maintaining low space cost has required serialization of operations and extra time costs. In this work, we design fast and parallelizable logical gates for qLDPC codes, and demonstrate their utility for key algorithmic subroutines such as the quantum adder. Our gate gadgets utilize transversal logical CNOTs between a data qLDPC code and a suitably constructed ancilla code to perform parallel Pauli product measurements (PPMs) on the data logical qubits. For hypergraph product codes, we show that the ancilla can be constructed by simply modifying the base classical codes of the data code, achieving parallel PPMs on a subgrid of the logical qubits with a lower space-time cost than existing schemes for an important class of circuits. Generalizations to 3D and 4D homological product codes further feature fast PPMs in constant depth. While prior work on qLDPC codes has focused on individual logical gates, we initiate the study of fault-tolerant compilation with our expanded set of native qLDPC code operations, constructing algorithmic primitives for preparing $k$-qubit GHZ states and distilling/teleporting $k$ magic states with $O(1)$ space overhead in $O(1)$ and $O(\\sqrt{k} \\log k)$ logical cycles, respectively. We further generalize this to key algorithmic subroutines, demonstrating the efficient implementation of quantum adders using parallel operations. Our constructions are naturally compatible with reconfigurable architectures such as neutral atom arrays, paving the way to large-scale quantum computation with low space and time overheads.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2026-0096",
+  "title": "An Algorithmic Polynomial Freiman-Ruzsa Theorem via Stabilizer Learning",
+  "abstract": "We provide algorithmic versions of the Polynomial Freiman-Ruzsa theorem of Gowers, Green, Manners, and Tao (Ann. of Math., 2025). In particular, we give a polynomial-time algorithm that, given a set $A \\subseteq \\mathbb{F}_2^n$ with doubling constant $K$, returns a subspace $V \\subseteq \\mathbb{F}_2^n$ of size $|V| \\leq |A|$ such that $A$ can be covered by $2K^C$ translates of $V$, for a universal constant $C>1$. We also provide efficient algorithms for several \"equivalent\" formulations of the Polynomial Freiman-Ruzsa theorem, such as the polynomial Gowers inverse theorem, the classification of approximate Freiman homomorphisms, and quadratic structure-vs-randomness decompositions. Our algorithmic framework is based on a new and optimal version of the Quadratic Goldreich-Levin algorithm, which we obtain using ideas from quantum learning theory. This framework fundamentally relies on a connection between quadratic Fourier analysis and symplectic geometry, first speculated by Green and Tao (Proc. of Edinb. Math. Soc., 2008) and which we make explicit in this paper.",
+  "arxiv_categories": [
+   "math.CO",
+   "cs.DS"
+  ]
+ },
+ {
+  "id": "2026-0112",
+  "title": "The Complexity of Thermalization in Finite Quantum Systems",
+  "abstract": "Thermalization is the process through which a physical system evolves toward a state of thermal equilibrium. Determining whether or not a physical system will thermalize from an initial state has been a key question in condensed matter physics. Closely related questions are determining whether observables in these systems relax to stationary values, and what those values are. Using tools from computational complexity theory, we demonstrate that given a Hamiltonian on a finite-sized system, determining whether or not it thermalizes or relaxes to a given stationary value is computationally intractable, even for a quantum computer. In particular, we show that the problem of determining whether an observable of a finite-sized quantum system relaxes to a given value is PSPACE-complete, and so no efficient algorithm for determining the value is expected to exist. Further, we show the existence of Hamiltonians for which the problem of determining whether the system thermalizes to the Gibbs expectation value is PSPACE-complete. We also show that the related problem of determining whether the system thermalizes to the microcanonical expectation value is contained in PSPACE and is PSPACE-hard under quantum polynomial time reductions. In light of recent results demonstrating undecidability of thermalization in the thermodynamic limit, our work shows that the intractability of the problem is due to inherent difficulties in many-body physics rather than particularities of infinite systems.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2025-0189",
+  "title": "Pure state entanglement and von Neumann algebras",
+  "abstract": "We develop the theory of local operations and classical communication (LOCC) for bipartite quantum systems represented by commuting von Neumann algebras. Our central result is the extension of Nielsen's Theorem, stating that the LOCC ordering of bipartite pure states is equivalent to the majorization of their restrictions, to arbitrary factors. As a consequence, we find that in bipartite system modeled by commuting factors in Haag duality, a) all states have infinite single-shot entanglement if and only if the local factors are not of type I, b) type III factors are characterized by LOCC transitions of arbitrary precision between any two pure states, and c) the latter holds even without classical communication for type III$_{1}$ factors. In the case of semifinite factors, the usual construction of pure state entanglement monotones carries over. Together with recent work on embezzlement of entanglement, this gives a one-to-one correspondence between the classification of factors into types and subtypes and operational entanglement properties. In the appendix, we provide a self-contained treatment of majorization on semifinite von Neumann algebras and $σ$-finite measure spaces.",
+  "arxiv_categories": [
+   "quant-ph",
+   "hep-th",
+   "math-ph",
+   "math.OA"
+  ]
+ },
+ {
+  "id": "2025-0313",
+  "title": "Low-Overhead QLDPC Surgery for Logical Measurements",
+  "abstract": "In this paper, we introduce the gauge-fixed QLDPC surgery scheme, an improved logical measurement scheme based on the construction of Cohen et al. (Sci. Adv. 8, eabn1717). Our scheme leverages expansion properties of the Tanner graph to substantially reduce the space overhead of QLDPC surgery. In certain cases, we only require $Θ(w)$ ancilla qubits to fault-tolerantly measure a weight $w$ logical operator. We provide rigorous analysis for the code distance and fault distance of our schemes, and present a modular decoding algorithm that achieves maximal fault-distance. We further introduce a bridge system to facilitate fault-tolerant joint measurements of logical operators. Augmented by this bridge construction, our scheme can be used to connect different families of QLDPC codes into one universal architecture. Applying our toolbox, we show how to perform all logical Clifford gates on the [[144,12,12]] bivariate bicycle code. Our scheme adds 103 ancilla qubits into the connectivity graph, and one of the twelve logical qubits is used as an ancilla for gate synthesis. Logical measurements are combined with the automorphism gates studied by Bravyi et al. (Nature 627, 778-782) to implement 288 Pauli product measurements. We demonstrate the practicality of our scheme through circuit-level noise simulations, leveraging our proposed modular decoder that combines BPOSD with matching.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2025-0500",
+  "title": "Founding Quantum Cryptography on Quantum Advantage",
+  "abstract": "Recent oracle separations [Kretschmer, TQC'21, Kretschmer et. al., STOC'23] have raised the tantalizing possibility of building quantum cryptography from sources of hardness that persist even if the polynomial hierarchy collapses. We realize this possibility by building quantum bit commitments and secure computation from unrelativized, well-studied mathematical problems that are conjectured to be hard for $\\mathsf{P^{\\#P}}$ -- such as approximating the permanents of complex Gaussian matrices, or approximating the output probabilities of random quantum circuits. Indeed, we show that as long as any one of the conjectures underlying sampling-based quantum advantage (e.g., BosonSampling, Random Circuit Sampling, IQP, etc.) is true, quantum cryptography can be based on the extremely mild assumption that $\\mathsf{P^{\\#P}} \\not\\subseteq \\mathsf{(io)BQP/qpoly}$. We prove that the following hardness assumptions are equivalent. (1) The hardness of approximating the probability assigned to a randomly chosen string in the support of certain efficiently sampleable distributions (upto inverse polynomial multiplicative error).(2) The existence of one-way puzzles, where a quantum sampler outputs a pair of classical strings -- a puzzle and its key -- and where the hardness lies in finding the key corresponding to a random puzzle. These are known to imply quantum bit commitments [Khurana and Tomer, STOC'24]. (3) The existence of state puzzles, or one-way state synthesis, where it is hard to synthesize a secret quantum state given a public classical identifier. These capture the hardness of search problems with quantum inputs (secrets) and classical outputs (challenges). These are the first constructions of quantum cryptographic primitives (one-way puzzles, quantum bit commitments, state puzzles) from concrete, well-founded mathematical assumptions that do not imply the existence of classical cryptography.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2027-0410",
+  "title": "BQP⊆IP Does Not Relativize",
+  "abstract": "We construct an oracle relative to which BQP⊈IP, resolving a long-standing open question in quantum complexity theory. Together with recent work due to Aaronson et al., our work also gives the first oracle separation between IP and MIP, answering a question dating back to Fortnow's thesis. Our separation is based on the Forrelation problem, where given Boolean functions f and g, the goal is to determine if f is correlated with the Fourier spectrum of g. While this task is solvable by a query-efficient quantum algorithm, we show that it admits no classical interactive protocol with polynomial communication and a polynomial-query verifier. Our proof is based on (i) a new structural result showing how to approximate Avg-Max circuits (which are well-known to capture the power of interactive proofs in the oracular setting) by convex functions with small first and second derivatives and (ii) a novel analysis establishing that the Forrelation distribution suggested by Aaronson and Ambainis fools such functions. Our results imply that any prover-efficient classical interactive protocol for BQP must rely on non-relativizing techniques. This might serve as a partial explanation for the lack of progress towards doubly-efficient, unconditionally sound classical verification of quantum computation.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CC"
+  ]
+ },
+ {
+  "id": "2027-0336",
+  "title": "Achieving the limits of automorphism gates",
+  "abstract": "Universal fault-tolerant quantum computing combines versatile but expensive operations with specialized but cheap ones. Its efficiency depends on how much computation can be pushed onto the cheap operations and on the size of the code needed to do so. Automorphism gates provide such cheap operations using only physical single-qubit Clifford gates and qubit permutations. Yet no general theory characterizes their maximum logical power or the minimum code size needed to attain it. We develop such a theory. For stabilizer codes encoding $k\\geq3$ logical qubits, we show that the largest logical group attainable by automorphisms is generated by all addressable $S$ and $\\mathrm{CX}$ gates, and we construct codes attaining it. While this group contains exponentially fewer gates than the full Clifford group, adding one suitable non-Clifford gate yields universality. We further classify the largest logical groups attainable using qubit permutations, physical single-qubit Cliffords, or both across general stabilizer and CSS codes, and derive refined bounds for self-dual CSS subclasses. Achieving the maximum-size logical group through automorphisms requires $n=\\Theta(2^k)$ physical qubits. By contrast, all addressable diagonal Clifford gates, generated by $S$ and $\\mathrm{CZ}$, require only $n=\\Theta(k^2)$ physical qubits when implemented using physical single-qubit Cliffords alone. Both bounds are tight. This polynomial qubit cost extends beyond Cliffords to all addressable diagonal gates at any fixed level of the Clifford hierarchy, using physical single-qubit diagonal gates. Thus, for full addressability, the sharpest physical-qubit cost divide lies between diagonal and $\\mathrm{CX}$-type gates, not between Clifford and non-Clifford gates.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2026-0079",
+  "title": "Derandomised tensor product gap amplification for quantum Hamiltonians",
+  "abstract": "The quantum PCP conjecture asks whether it is QMA-hard to distinguish between high- and low-energy Hamiltonians even when the gap between \"high\" and \"low\" energy is large (constant). A natural proof strategy is gap amplification: start from the fact that high- and low-energy Hamiltonians are hard to distinguish if the gap is small (inverse polynomial) and amplify the Hamiltonians to increase the energy gap while preserving hardness. Such a gap amplification procedure is at the heart of Dinur's proof of the classical PCP theorem. In this work, following Dinur's model, we introduce a new quantum gap amplification procedure for Hamiltonians which uses random walks on expander graphs to derandomise (subsample the terms of) the tensor product amplification of a Hamiltonian. Curiously, our analysis relies on a new technique inspired by quantum de Finetti theorems, which have previously been used to rule out certain approaches to the quantum PCP conjecture.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CC"
+  ]
+ },
+ {
+  "id": "2025-0199",
+  "title": "Triply Efficient Shadow Tomography",
+  "abstract": "Given copies of a quantum state $ρ$, a shadow tomography protocol aims to learn all expectation values from a fixed set of observables, to within a given precision $ε$. We say that a shadow tomography protocol is triply efficient if it is sample- and time-efficient, and only employs measurements that entangle a constant number of copies of $ρ$ at a time. The classical shadows protocol based on random single-copy measurements is triply efficient for the set of local Pauli observables. This and other protocols based on random single-copy Clifford measurements can be understood as arising from fractional colorings of a graph $G$ that encodes the commutation structure of the set of observables. Here we describe a framework for two-copy shadow tomography that uses an initial round of Bell measurements to reduce to a fractional coloring problem in an induced subgraph of $G$ with bounded clique number. This coloring problem can be addressed using techniques from graph theory known as chi-boundedness. Using this framework we give the first triply efficient shadow tomography scheme for the set of local fermionic observables, which arise in a broad class of interacting fermionic systems in physics and chemistry. We also give a triply efficient scheme for the set of all $n$-qubit Pauli observables. Our protocols for these tasks use two-copy measurements, which is necessary: sample-efficient schemes are provably impossible using only single-copy measurements. Finally, we give a shadow tomography protocol that compresses an $n$-qubit quantum state into a $\\text{poly}(n)$-sized classical representation, from which one can extract the expected value of any of the $4^n$ Pauli observables in $\\text{poly}(n)$ time, up to a small constant error.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2025-0150",
+  "title": "Constant-Overhead Magic State Distillation",
+  "abstract": "Magic state distillation is a crucial yet resource-intensive process in fault-tolerant quantum computation. The protocol's overhead, defined as the number of input magic states required per output magic state with an error rate below $ε$, typically grows as $\\mathcal{O}(\\log^γ(1/ε))$. Achieving smaller overheads, i.e., smaller exponents $γ$, is highly desirable; however, all existing protocols require polylogarithmically growing overheads with some $γ> 0$, and identifying the smallest achievable exponent $γ$ for distilling magic states of qubits has remained challenging. To address this issue, we develop magic state distillation protocols for qubits with efficient, polynomial-time decoding that achieve an $\\mathcal{O}(1)$ overhead, meaning the optimal exponent $γ= 0$; this improves over the previous best of $γ\\approx 0.678$ due to Hastings and Haah. In our construction, we employ algebraic geometry codes to explicitly present asymptotically good quantum codes for $2^{10}$-dimensional qudits that support transversally implementable logical gates in the third level of the Clifford hierarchy. The use of asymptotically good codes with non-vanishing rate and relative distance leads to the constant overhead. These codes can be realised by representing each $2^{10}$-dimensional qudit as a set of $10$ qubits, using stabiliser operations on qubits. The $10$-qubit magic states distilled with these codes can be converted to and from conventional magic states for the controlled-controlled-$Z$ ($CCZ$) and $T$ gates on qubits with only a constant overhead loss, making it possible to achieve constant-overhead distillation of such standard magic states for qubits. These results resolve the fundamental open problem in quantum information theory concerning the construction of magic state distillation protocols with the optimal exponent.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2026-0037",
+  "title": "Gap-preserving reductions and RE-completeness of independent set games",
+  "abstract": "In complexity theory, gap-preserving reductions play a crucial role in studying hardness of approximation and in analyzing the relative complexity of multiprover interactive proof systems. In the quantum setting, multiprover interactive proof systems with entangled provers correspond to gapped promise problems for nonlocal games, and the recent result MIP$^*$=RE \\cite{ji2020mipre} shows that these are in general undecidable. However, the relative complexity of problems within MIP$^*$ is still not well-understood, as establishing gap-preserving reductions in the quantum setting presents new challenges. In this paper, we introduce a framework to study such reductions and use it to establish MIP$^*$-completeness of the gapped promise problem for the natural class of independent set games. In such a game, the goal is to determine whether a given graph contains an independent set of a specified size. We construct families of independent set games with constant question size for which the gapped promise problem is undecidable. In contrast, the same problem is decidable in polynomial time in the classical setting. To carry out our reduction, we establish a new stability theorem, which could be of independent interest, allowing us to perturb families of almost PVMs to genuine PVMs.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CC",
+   "math.OA"
+  ]
+ },
+ {
+  "id": "2027-0168",
+  "title": "Diagnosing and Restoring the Degraded Fault Distance of Magic State Cultivation",
+  "abstract": "T-state cultivation is a resource-efficient protocol producing logical T states but recent benchmarks show that its logical error rate is considerably higher than intended i.e. than S-state cultivation, which is the analogous protocol for producing logical S states. In this paper, we explain this T-S discrepancy by analytically showing, under circuit-level depolarising noise, that distance-3 (-5) T-state cultivation has fault distance 2 (3) due to Pauli hook errors that propagate to coherent Clifford errors after its final double-check circuit; such errors remain Pauli in S-state cultivation, which consequently retains fault distance 3 (5). As part of our analysis we derive a general formula, and an $\\mathcal O(n^3)$-time algorithm for fixed logical-qubit count, for the acceptance probability of a logical mixed state afflicted with a Clifford error, where $n$ is the physical qubit count. We then design flags that detect the malignant hook errors in cultivation, improving the pre-escape logical error rate from $\\Theta(p^3)$ to $\\Theta(p^5)$. At noise level $p =10^{-3}$, this is a 4.9$\\times$ improvement, costing a 1.36$\\times$ increase in attempts per accepted shot.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2026-0053",
+  "title": "Quantum Computing Enhanced Sensing",
+  "abstract": "Quantum computing and quantum sensing represent two distinct frontiers of quantum information science. In this work, we harness quantum computing to solve a fundamental and practically important sensing problem: the detection of weak oscillating fields with unknown strength and frequency. We present a quantum computing enhanced sensing protocol that outperforms all existing approaches. Furthermore, we prove our approach is optimal by establishing the Grover-Heisenberg limit -- a fundamental lower bound on the minimum sensing time. The key idea is to robustly digitize the continuous, analog signal into a discrete operation, which is then integrated into a quantum algorithm. Our metrological gain originates from quantum computation, distinguishing our protocol from conventional sensing approaches. Indeed, we prove that broad classes of protocols based on quantum Fisher information, finite-lifetime quantum memory, or classical signal processing are strictly less powerful. Our protocol is compatible with multiple experimental platforms. We propose and analyze a proof-of-principle experiment using nitrogen-vacancy centers, where meaningful improvements are achievable using current technology. This work establishes quantum computation as a powerful new resource for advancing sensing capabilities.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2026-0034",
+  "title": "Trading Mathematical for Physical Simplicity: Bialgebraic Structures in Matrix Product Operator Symmetries",
+  "abstract": "Despite recent advances in the lattice representation theory of (generalized) symmetries, many simple quantum spin chains of physical interest are not included in the rigid framework of fusion categories and weak Hopf algebras. We demonstrate that this problem can be overcome by relaxing the requirements on the underlying algebraic structure, and show that general matrix product operator symmetries are described by a pre-bialgebra. As a guiding example, we focus on the anomalous $\\mathbb Z_2$ symmetry of the XX model, which manifests the mixed anomaly between its $U(1)$ momentum and winding symmetry. We show how this anomaly is embedded into the non-semisimple corepresentation category, providing a novel mechanism for realizing such anomalous symmetries on the lattice. Additionally, the representation category which describes the renormalization properties is semisimple and semi-monoidal, which provides a new class of mixed state renormalization fixed points. Finally, we show that up to a quantum channel, this anomalous $\\mathbb Z_2$ symmetry is equivalent to a more conventional MPO symmetry obtained on the boundary of a double semion model. In this way, our work provides a bridge between well-understood topological defect symmetries and those that arise in more realistic models.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cond-mat.str-el",
+   "hep-lat"
+  ]
+ },
+ {
+  "id": "2026-0110",
+  "title": "Fast Simulation of Fermions with Reconfigurable Qubits",
+  "abstract": "Performing large-scale, accurate quantum simulations of many-fermion systems is a central challenge in quantum science, with applications in chemistry, materials, and high-energy physics. Despite significant progress, realizing generic fermionic algorithms with qubit systems incurs significant space-time overhead, scaling as O(N) for N fermionic modes. Here we present a method for faster fermionic simulation with asymptotic space-time overhead of O(log(N)) in the worst case, and O(1) for circuits with additional structure, including important subroutines like the fermionic fast Fourier transform. This exponential reduction is achieved by using reconfigurable quantum systems with non-local connectivity, mid-circuit measurement, and classical feedforward, to generate dynamical fermion-to-qubit mappings. We apply this technique to achieve efficient compilation for key simulation tasks, including Hamiltonian simulation of the sparse Sachdev-Ye-Kitaev model and periodic materials, as well as free-fermion state-preparation. Moreover, we show that the algorithms themselves can be adapted to use only the O(1)-overhead structures to further reduce resource overhead. These techniques can lower gate counts by orders of magnitude for practical system sizes and are natively compatible with error corrected computation, making them ideal for early fault-tolerant quantum devices. Our results tightly bound the computational gap between fermionic and qubit models and open new directions in quantum simulation algorithm design and implementation.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cond-mat.str-el",
+   "physics.atom-ph"
+  ]
+ },
+ {
+  "id": "2025-0616",
+  "title": "Learning quantum states prepared by shallow circuits in polynomial time",
+  "abstract": "We give a polynomial time algorithm that, given copies of an unknown quantum state $\\vertψ\\rangle=U\\vert 0^n\\rangle$ that is prepared by an unknown constant depth circuit $U$ on a finite-dimensional lattice, learns a constant depth quantum circuit that prepares $\\vertψ\\rangle$. The algorithm extends to the case when the depth of $U$ is $\\mathrm{polylog}(n)$, with a quasi-polynomial run-time. The key new idea is a simple and general procedure that efficiently reconstructs the global state $\\vertψ\\rangle$ from its local reduced density matrices. As an application, we give an efficient algorithm to test whether an unknown quantum state on a lattice has low or high quantum circuit complexity.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CC",
+   "cs.LG"
+  ]
+ },
+ {
+  "id": "2026-0074",
+  "title": "Universal classical-quantum channel resolvability and private channel coding",
+  "abstract": "We address the problem of constructing fully universal private channel coding protocols for classical-quantum (c-q) channels. Previous work constructed universal decoding strategies, but the encoder relied on random coding, which prevents fully universal code construction. In this work, we resolve this gap by identifying an explicit structural property of codebooks -- namely, the spectral expansion of an associated Schreier graph -- that guarantees universal channel resolvability. Our analysis reveals how this property can be related to channel resolvability through the theory of induced representation. Our main technical result shows that when the transition matrix of a graph associated with a codebook has a large spectral gap, the channel output induced by uniformly sampled codewords is asymptotically indistinguishable from the target output distribution, independently of the channel. This establishes the first deterministic, channel-independent construction of resolvability codebooks. Building on this, we construct a fully universal private channel coding protocol by combining it with universal c-q channel coding based on the Schur-Weyl duality. With appropriate modifications to the requirements on codebooks of universal c-q channel coding, we show that our fully universal private channel coding achieves the known optimal rate. This work thus sheds new light on the expander property of a graph in the context of secure communication.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.IT",
+   "math-ph"
+  ]
+ },
+ {
+  "id": "2025-0542",
+  "title": "Nonlocality under computational assumptions",
+  "abstract": "Nonlocality and its connections to entanglement are fundamental features of quantum mechanics that have found numerous applications in quantum information science. A set of correlations is said to be nonlocal if it cannot be reproduced by spacelike-separated parties sharing randomness and performing local operations. An important practical consideration is that the runtime of the parties has to be shorter than the time it takes light to travel between them. One way to model this restriction is to assume that the parties are computationally bounded. We therefore initiate the study of nonlocality under computational assumptions and derive the following results: (a) We define the set $\\mathsf{NeL}$ (not-efficiently-local) as consisting of all bipartite states whose correlations arising from local measurements cannot be reproduced with shared randomness and \\emph{polynomial-time} local operations. (b) Under the assumption that the Learning With Errors problem cannot be solved in \\emph{quantum} polynomial-time, we show that $\\mathsf{NeL}=\\mathsf{ENT}$, where $\\mathsf{ENT}$ is the set of \\emph{all} bipartite entangled states (pure and mixed). This is in contrast to the standard notion of nonlocality where it is known that some entangled states, e.g. Werner states, are local. In essence, we show that there exist (efficient) local measurements producing correlations that cannot be reproduced through shared randomness and quantum polynomial-time computation. (c) We prove that if $\\mathsf{NeL}=\\mathsf{ENT}$ unconditionally, then $\\mathsf{BQP}\\neq\\mathsf{PP}$. In other words, the ability to certify all bipartite entangled states against computationally bounded adversaries gives a non-trivial separation of complexity classes. (d) Using (c), we show that a certain natural class of 1-round delegated quantum computation protocols that are sound against $\\mathsf{PP}$ provers cannot exist.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0981",
+  "title": "A self-test for embezzlement of entanglement",
+  "abstract": "We show that the optimal commuting operator correlation for a variant of Coladangelo's two-player generalized nonlocal game, based on the embezzlement of entanglement, is a commuting operator self-test. Our result gives the first correlation self-test for an exact entanglement embezzlement protocol in the commuting operator framework. Because the unique optimal correlation necessitates the exact embezzlement of entanglement, the correlation is unrealizable using quantum tensor-product strategies, even if the local spaces are allowed to be infinite dimensional. As such, our result provides an example of a commuting operator self-test where the joint Hilbert space cannot be factored into a tensor-product that is compatible with the local measurement operators.",
+  "arxiv_categories": [
+   "quant-ph",
+   "math.OA"
+  ]
+ },
+ {
+  "id": "2026-0076",
+  "title": "Strong converse exponent of channel interconversion",
+  "abstract": "In their seminal work, Bennett et al. [IEEE Trans. Inf. Theory (2002)] showed that, with sufficient shared randomness, one noisy channel can simulate another at a rate equal to the ratio of their capacities. We establish that when coding above this channel interconversion capacity, the exact strong converse exponent is characterized by a simple optimization involving the difference of the corresponding Rényi channel capacities with Hölder dual parameters. We further extend this result to the entanglement-assisted interconversion of classical-quantum channels, showing that the strong converse exponent is likewise determined by differences of sandwiched Rényi channel capacities. The converse bound is obtained by relaxing to non-signaling assisted codes and applying Hölder duality together with the data processing inequality for Rényi divergences. Achievability is proven by concatenating refined channel coding and simulation protocols that go beyond first-order capacities, attaining an exponentially small conversion error, remaining robust under small variations in the input distribution, and tolerating a sublinear gap between the conversion rates.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.IT"
+  ]
+ },
+ {
+  "id": "2027-1628",
+  "title": "The complete phase diagram of detailed-balanced Gibbs samplers for the mean-field Heisenberg model",
+  "abstract": "We study the spectral gap of recently discovered families of KMS-detailed-balanced Gibbs-sampler Lindbladians for the mean-field Heisenberg model on $n$ spins. We show that the spectral gaps of these natural families of Lindbladians admit the same phase diagram: the gap is constant above the critical temperature (i.e., in the disordered phase), scales as $1/\\sqrt{n}$ at the critical temperature, and as $1/n$ below the critical temperature (i.e., in the ordered phase). Our result builds on and extends the recent work of Basso et al. (2026) which characterized this phase diagram for the Davies generator, but only partially resolved the gap scaling at the critical temperature.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1403",
+  "title": "Polynomial-time classical algorithms for mean-field models up to the glass transition",
+  "abstract": "The Sachdev-Ye-Kitaev model is a strongly interacting fermionic system that has been well-studied in condensed matter and high energy physics. It is highly quantum: Gaussian states are far from the thermal state (Hastings and O'Donnell, STOC'22) and representing the thermal state requires large polynomial-size quantum circuits (Anschuetz et al., QIP'25). Very recently, it was nonetheless proven that classical algorithms can estimate local thermal expectations at sufficiently high temperature in quasipolynomial time (Zlokapa, FOCS'26). We show that classical algorithms can in fact estimate local observables at all constant temperatures in polynomial time. Our techniques also extend straightforwardly to classical systems: we resolve an open question about computing thermal expectations of a classical spin glass up to its phase transition (Bencs et al., STOC'26). Our proof develops a fully rigorous quantum cavity method. Due to the success of the classical cavity method in optimization, sampling, inference and learning, we expect the quantum cavity method to find further applications of independent interest. As an example, we give a quantum algorithm that learns SYK Hamiltonians from the Gibbs state at any constant temperature with polynomial time and sample complexity.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cond-mat.dis-nn",
+   "cs.DS",
+   "math-ph"
+  ]
+ },
+ {
+  "id": "2027-0343",
+  "title": "The bulk spectral gap is RE-complete: certifiable from above, uncomputable from below",
+  "abstract": "Determining spectral gaps in the thermodynamic limit is a central challenge in quantum many-body physics. When a fixed boundary condition is imposed, this problem is undecidable: no algorithm, even with unlimited resources, can decide for every Hamiltonian whether it is gapped. Yet the thermodynamic limit is meant to capture the intrinsic properties of very large systems, which should not depend on how their boundaries are chosen. Here, we therefore consider the bulk spectral gap problem, which concerns only the intrinsic excitations of the infinite system, independently of any boundary. We first give a general algorithm, based on a hierarchy of semidefinite programs, that produces certified upper bounds on the bulk gap of any finite-range system, arbitrarily tight at the cost of more computation. Second, we prove that no algorithm can decide whether the bulk gap is positive, already for translationally invariant nearest-neighbour chains of fixed local dimension. The bulk spectral gap is thus certifiable from above but uncomputable from below: deciding whether it vanishes, under the promise that it is either zero or at least a constant, is RE-complete. Finally, applying the upper-bounding algorithm to the spin-1/2 kagome Heisenberg antiferromagnet produces, to our knowledge, the first nontrivial certified upper bounds on its bulk gap.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cond-mat.stat-mech",
+   "math-ph"
+  ]
+ },
+ {
+  "id": "2027-0702",
+  "title": "Query-Optimal and Gate-Efficient Time-Dependent Hamiltonian Simulation",
+  "abstract": "We give a query-optimal and gate-efficient algorithm for simulating a general time-dependent Hamiltonian $H(t)$ on $[0,T]$. Assuming that $H$ is Lipschitz continuous, $\\|H(t)\\|\\leq\\alpha$, and its Lipschitz constant is at most $\\beta$, our algorithm approximates the time-ordered propagator $U_H(T)$ to error $\\varepsilon$ using $O(\\alpha T+\\frac{\\log(1/\\varepsilon)}{\\log(e+\\log(1/\\varepsilon)/(\\alpha T))})$ queries to the standard HAM-T oracle. This matches the known lower bound for time-independent Hamiltonian simulation, showing that general time dependence incurs no asymptotic query overhead. The number of additional one- and two-qubit gates scales linearly with the query complexity, up to logarithmic factors and the block-encoding ancilla cost. Our method constructs a one-query transducer that, given an auxiliary state, approximates $U_H(T)$ while returning the auxiliary state unchanged. Combining circuits with different transducer reuse lengths makes the error from omitting this state decay factorially, yielding the optimal precision dependence. An exact dyadic factorization of the ordered update product further reduces the gate overhead to logarithmic dependence on the time discretization without increasing the query complexity.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.DS"
+  ]
+ },
+ {
+  "id": "2026-0116",
+  "title": "Quantum error correction beyond SU(2): spin, permutation-invariant, and bosonic codes from convex geometry",
+  "abstract": "We develop a framework for constructing quantum error-correcting codes and logical gates for three types of spaces -- composite permutation-invariant spaces of many qubits or qudits, composite constant-excitation Fock-state spaces of many bosonic modes, and monolithic nuclear state spaces of atoms, ions, and molecules. By identifying all three spaces with discrete simplices and representations of the Lie group $SU(q)$, we prove that many codes and their gates in $SU(q)$ can be inter-converted between the three state spaces. We construct new code instances for all three spaces using classical $\\ell_1$ codes and Tverberg's theorem, a classic result from convex geometry. We obtain new families of quantum codes with distance that scales almost linearly with the code length $N$ by constructing $\\ell_1$ codes based on combinatorial patterns called Sidon sets and utilizing their Tverberg partitions. This improves upon the existing designs for all the state spaces. We present explicit constructions of codes with shorter length or lower total spin/excitation than known codes with similar parameters, new bosonic codes with exotic Gaussian gates, as well as examples of short codes with distance larger than the known constructions.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.IT"
+  ]
+ },
+ {
+  "id": "2025-0766",
+  "title": "Efficient Hamiltonian, structure and trace distance learning of Gaussian states",
+  "abstract": "In this work, we initiate the study of Hamiltonian learning for positive temperature bosonic Gaussian states, the quantum generalization of the widely studied problem of learning Gaussian graphical models. We obtain efficient protocols, both in sample and computational complexity, for the task of inferring the parameters of their underlying quadratic Hamiltonian under the assumption of bounded temperature, squeezing, displacement and maximal degree of the interaction graph. Our protocol only requires heterodyne measurements, which are often experimentally feasible, and has a sample complexity that scales logarithmically with the number of modes. Furthermore, we show that it is possible to learn the underlying interaction graph in a similar setting and sample complexity. In addition, we use our techniques to obtain the first results on learning Gaussian states in trace distance with a quadratic scaling in precision and polynomial in the number of modes, albeit imposing certain restrictions on the Gaussian states. Our main technical innovations are several continuity bounds for the covariance and Hamiltonian matrix of a Gaussian state, which are of independent interest, combined with what we call the local inversion technique. In essence, the local inversion technique allows us to reliably infer the Hamiltonian of a Gaussian state by only estimating in parallel submatrices of the covariance matrix whose size scales with the desired precision, but not the number of modes. This way we bypass the need to obtain precise global estimates of the covariance matrix, controlling the sample complexity.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.LG"
+  ]
+ },
+ {
+  "id": "2027-0620",
+  "title": "No low-degree tests for quantum states",
+  "abstract": "We study the problem of testing low-degree phase states, namely $m$-qudit quantum states of the form $q^{-m/2}\\sum_{x \\in \\F_q^m} \\omega^{f(x)} \\ket{x}$, where $f$ is a degree-$d$ polynomial. In contrast to the classical setting, where low-degree polynomials admit highly efficient classical testers, it is not known whether analogous quantum tests exist. We show that no such quantum low-degree test exists: any tester requires $\\Omega(\\binom{\\lfloor m/2\\rfloor}{\\lfloor (d-1)/2 \\rfloor})$ copies to determine whether a given state is a degree-$d$ phase state or is far from every such state. Our results follow from a general framework that relates quantum testing of codeword phase states to classical decoding properties of the dual code, which allows us to leverage known bounds on the tolerance of high-rate Reed–Muller codes to random errors.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CC"
+  ]
+ },
+ {
+  "id": "2025-0284",
+  "title": "Communication Complexity Bounds using Information Causality",
+  "abstract": "Communication complexity, which quantifies the minimum communication required for distributed computation, offers a natural setting for investigating the capabilities and limitations of quantum mechanics in information processing. We introduce an information-theoretic approach to study one-way communication complexity based solely on the axioms of mutual information. Within this framework, we derive an extended statement of the information causality principle, which recovers known lower bounds on the communication complexities for a range of functions in a simplified manner and leads to new results. We further prove that the extended information causality principle is at least as strong as the principle of non-trivial communication complexity in bounding the strength of quantum correlations attainable in Bell experiments. Our study establishes a new route for exploring the fundamental limits of quantum technologies from an information-theoretic viewpoint.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2026-0021",
+  "title": "Catalytic z-rotations in constant T-depth",
+  "abstract": "We show that the $T$-depth of any single-qubit $z$-rotation can be reduced to $3$ if a certain catalyst state is available. To achieve an $ε$-approximation, it suffices to have a catalyst state of size polynomial in $\\log(1/ε)$. This implies that $\\mathsf{QNC}^0_f/\\mathsf{qpoly}$ admits a finite universal gate set consisting of Clifford+$T$. In particular, there are catalytic constant $T$-depth circuits that approximate multi-qubit Toffoli, adder, and quantum Fourier transform arbitrarily well. We also show that the catalyst state can be prepared in time polynomial in $\\log (1/ε)$.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2026-0061",
+  "title": "Quantum Circuit Complexity of Matrix-Product Unitaries",
+  "abstract": "Matrix-product unitaries (MPUs) are many-body unitary operators that, as a consequence of their tensor-network structure, preserve the entanglement area law in 1D systems. However, it is unknown how to implement an MPU as a quantum circuit since the individual tensors describing the MPU are not unitary. In this Letter, we show that a large class of MPUs can be implemented with a polynomial-depth quantum circuit. For an $N$-site MPU built from a repeated bulk tensor with open boundary, we explicitly construct a quantum circuit of polynomial depth $T = O(N^α)$ realizing the MPU, where the constant $α$ depends only on the bulk and boundary tensor and not the system size $N$. We show that this class includes nontrivial unitaries that generate long-range entanglement and, in particular, contains a large class of unitaries constructed from representations of $C^*$-weak Hopf algebras. Furthermore, we also adapt our construction to nonuniform translationally-varying MPUs and show that they can be implemented by a circuit of depth $O(N^β \\, \\mathrm{poly}\\, D)$ where $β\\le 1 + \\log_2 \\sqrt{D}/ s_{\\min}$, with $D$ being the bond dimension and $s_{\\min}$ the smallest nonzero Schmidt value of the normalized Choi state corresponding to the MPU.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cond-mat.str-el",
+   "math-ph"
+  ]
+ },
+ {
+  "id": "2025-0098",
+  "title": "Cryptographic Characterization of Quantum Advantage",
+  "abstract": "Quantum computational advantage refers to an existence of computational tasks that are easy for quantum computing but hard for classical one. Unconditionally showing quantum advantage is beyond our current understanding of complexity theory, and therefore some computational assumptions are needed. Which complexity assumption is necessary and sufficient for quantum advantage? In this paper, we show that inefficient-verifier proofs of quantumness (IV-PoQ) exist if and only if classically-secure one-way puzzles (OWPuzzs) exist. As far as we know, this is the first time that a complete cryptographic characterization of quantum advantage is obtained. IV-PoQ capture various types of quantum advantage previously studied, such as sampling-based quantum advantage and searching-based one. Previous work [Morimae and Yamakawa, Crypto 2024] showed that IV-PoQ can be constructed from OWFs, but a construction of IV-PoQ from weaker assumptions was left open. Our result solves the open problem. OWPuzzs are one of the most fundamental quantum cryptographic primitives implied by many quantum cryptographic primitives weaker than one-way functions (OWFs). The equivalence between IV-PoQ and classically-secure OWPuzzs therefore highlights that if there is no quantum advantage, then these fundamental primitives do not exist. The equivalence also means that quantum advantage is an example of the applications of OWPuzzs. Except for commitments, no application of OWPuzzs was known before. Our result shows that quantum advantage is another application of OWPuzzs, which solves the open question of [Chung, Goldin, and Gray, Crypto 2024]. Moreover, it is the first quantum-computation-classical-communication (QCCC) application of OWPuzzs.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2025-0331",
+  "title": "Anonymous Public-key Quantum Money and Universally Verifiable Quantum Voting",
+  "abstract": "Quantum information allows us to build quantum money schemes, where a bank can issue banknotes in the form of authenticatable quantum states that cannot be cloned or counterfeited. Similar to paper banknotes, in existing quantum money schemes, a banknote consists of an unclonable quantum state and a classical serial number, signed by bank. Thus, they lack one of the most fundamental properties cryptographers look for in a currency scheme: privacy. In this work, we first further develop the formal definitions of privacy for quantum money schemes. Then, we construct the first public-key quantum money schemes that satisfy these security notions. Namely, - Assuming existence of indistinguishability obfuscation (iO) and hardness of Learning with Errors (LWE), we construct a public-key quantum money scheme with anonymity against users and traceability by authorities. Since it is a policy choice whether authorities should be able to track banknotes or not, we also construct an untraceable money scheme from the same cryptographic assumptions, where no one (not even the authorities) can track banknotes. Further, we show that the no-cloning principle, a result of quantum mechanics, allows us to construct schemes, with security guarantees that are classically impossible, for a seemingly unrelated application: voting! - Assuming iO and LWE, we construct a universally verifiable quantum voting scheme with classical votes. Finally, as a technical tool, we introduce the notion of publicly rerandomizable encryption with strong correctness, where no adversary is able to produce a malicious ciphertext and a malicious randomness such that the ciphertext before and after rerandomization decrypts to different values! We believe this might be of independent interest. - Assuming LWE, we construct a (post-quantum) classical publicly rerandomizable encryption scheme with strong correctness.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2027-0297",
+  "title": "High-rate qLDPC processors",
+  "abstract": "Despite significant progress on quantum low-density parity-check (qLDPC) codes, building qLDPC processors that are high-rate, high-throughput, hardware-friendly, and fast-to-decode remains a challenge. In this work, we introduce mitten codes, a family of qLDPC processor codes with encoding rate 20% and check weight 9, constructed from non-abelian groups. The non-abelian structure evades stringent distance bounds suffered by their abelian counterparts, allowing mitten codes to reach distance $18$ and beyond with only a few hundred data qubits. All logical operators of a mitten code are related by the underlying group action, and this symmetry yields a modular, low-overhead logical toolkit: full Clifford operations follow from bridging just two reusable seed surgery gadgets of tens of qubits each, or from a single fixed extractor. Furthermore, qLDPC processors based on mitten codes support parallel magic-state injection into all logical qubits at once and high-rate surgery that executes many logical measurements in parallel. Under circuit-level depolarizing noise, our fast decoder shows, without extrapolation, that the $\\llbracket 300,60,14 \\rrbracket$ code attains a block logical error rate of ${\\sim} 10^{-11}$ per round at $0.1\\%$ physical error rate (PER), while the $\\llbracket 975,195,\\leq 24 \\rrbracket$ code reaches ${\\sim}10^{-8}$ at $0.4\\%$ PER. Directly decoding $15$ billion surgery experiments on the $\\llbracket 540,108,18 \\rrbracket$ code at $0.1\\%$ PER, we observe only two logical failures, thereby demonstrating a qLDPC processor capable of running ${\\sim} 10^{10}$ logical operations. Our decoder achieves this accuracy while being compatible with sub-millisecond average latency per logical cycle, sufficient for real-time decoding on neutral atom hardware. Discovered by an end-to-end design pipeline built on sQetch, a distance estimator orders of magnitude faster than existing tools, and mapping efficiently onto near-term neutral atom and superconducting hardware, mitten codes open a practical path toward fault-tolerant quantum computation.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2025-0346",
+  "title": "How to Construct Quantum FHE, Generically",
+  "abstract": "We construct a (compact) quantum fully homomorphic encryption (QFHE) scheme starting from (compact) classical fully homomorphic encryption scheme with decryption in $\\mathsf{NC}^{1}$, together with a dual-mode trapdoor function family. Compared to previous constructions (Mahadev, FOCS 2018; Brakerski, CRYPTO 2018) which made non-black-box use of similar underlying primitives, our construction provides a pathway to instantiations from different assumptions. Our construction uses the techniques of Dulek, Schaffner and Speelman (CRYPTO 2016) and shows how to make the client in their QFHE scheme classical using dual-mode trapdoor functions. As an additional contribution, we show a new instantiation of dual-mode trapdoor functions from group actions.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2025-0169",
+  "title": "Quantum Metropolis Sampling via Weak Measurement",
+  "abstract": "Gibbs sampling is a crucial computational technique used in physics, statistics, and many other scientific fields. For classical Hamiltonians, the most commonly used Gibbs sampler is the Metropolis algorithm, known for having the Gibbs state as its unique fixed point. For quantum Hamiltonians, designing provably correct Gibbs samplers has been more challenging. [TOV+11] introduced a novel method that uses quantum phase estimation (QPE) and the Marriot-Watrous rewinding technique to mimic the classical Metropolis algorithm for quantum Hamiltonians. The analysis of their algorithm relies upon the use of a boosted and shift-invariant version of QPE which may not exist [CKBG23]. Recent efforts to design quantum Gibbs samplers take a very different approach and are based on simulating Davies generators [CKBG23,CKG23,RWW23,DLL24]. Currently, these are the only provably correct Gibbs samplers for quantum Hamiltonians. We revisit the inspiration for the Metropolis-style algorithm of [TOV+11] and incorporate weak measurement to design a conceptually simple and provably correct quantum Gibbs sampler, with the Gibbs state as its approximate unique fixed point. Our method uses a Boosted QPE which takes the median of multiple runs of QPE, but we do not require the shift-invariant property. In addition, we do not use the Marriott-Watrous rewinding technique which simplifies the algorithm significantly.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.DS"
+  ]
+ },
+ {
+  "id": "2027-0455",
+  "title": "All you need is the universal correlation detector: A unified approach to universalize communication protocols over quantum channels",
+  "abstract": "Constructing optimal quantum information protocols without complete knowledge of the underlying states or channels is a central challenge. We address this challenge by developing universal correlation detection as a common building block for quantum communication. Our detectors distinguish a bipartite state from the product of its marginals and attain the same first-order asymptotic performance as optimal tests constructed with complete state information. For general bipartite quantum states, knowledge of a single marginal suffices: a detector depending only on that marginal is first-order optimal for every compatible state. For classical-quantum states, the detector is fully universal and requires no prior state information. By combining these detectors with position-based decoding and convex splitting, we construct channel-independent coding schemes that achieve capacity for a range of communication tasks. These results turn universal correlation detection into a systematic tool for universal protocol design, providing a unified route to designing capacity-achieving protocols for many communication tasks over unknown quantum channels.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ }
+]

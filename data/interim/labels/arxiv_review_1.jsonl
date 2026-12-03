@@ -1,0 +1,28 @@
+{"id": "2025-0760", "arxiv_id": "2410.21417", "extra": [], "confidence": "high", "reason": "Same two authors and same topic (testing tree tensor network states); posted Oct 2024."}
+{"id": "2026-0003", "arxiv_id": "2507.07065", "extra": ["2501.03799"], "confidence": "medium", "reason": "Talk appears to merge Liu-Hirche-Cheng layer-cake representations with Beigi-Hirche-Tomamichel f-divergence paper; author union equals QIP list exactly."}
+{"id": "2026-0004", "arxiv_id": "2507.06232", "extra": [], "confidence": "medium", "reason": "Same two authors; one-shot/error-exponent c-q channel coding result (July 2025), title differs from QIP title."}
+{"id": "2026-0012", "arxiv_id": "2510.08552", "extra": [], "confidence": "high", "reason": "Same five authors, single-shot universality via code switching."}
+{"id": "2026-0024", "arxiv_id": "2508.00126", "extra": [], "confidence": "high", "reason": "Near-identical title and same authors."}
+{"id": "2026-0027", "arxiv_id": "2504.09171", "extra": ["2504.08887"], "confidence": "high", "reason": "Tile codes paper (Steffan et al.); talk merged with Liang-Eberhardt-Chen planar qLDPC with open boundaries, author union matches."}
+{"id": "2026-0033", "arxiv_id": "2509.01851", "extra": [], "confidence": "high", "reason": "Same four authors and near-identical title."}
+{"id": "2026-0036", "arxiv_id": "2505.01528", "extra": ["2502.15882"], "confidence": "high", "reason": "SOSSA paper; merged with electronic-structure spectrum amplification paper, author union equals QIP list."}
+{"id": "2026-0062", "arxiv_id": "2510.05531", "extra": ["2504.11318"], "confidence": "medium", "reason": "Bosonic part is exact author match; fermionic part likely Iyer's single-author paper on fermionic unitaries (extra is inferred from the merged title)."}
+{"id": "2026-0063", "arxiv_id": "2503.19172", "extra": [], "confidence": "high", "reason": "Same three authors, fast error-correctable QRAM."}
+{"id": "2026-0066", "arxiv_id": "2510.07100", "extra": [], "confidence": "high", "reason": "Same four authors, near-identical title."}
+{"id": "2026-0071", "arxiv_id": "2504.12263", "extra": [], "confidence": "high", "reason": "Same five authors, near-identical title."}
+{"id": "2026-0085", "arxiv_id": "2505.07929", "extra": [], "confidence": "medium", "reason": "Abstract gives exactly the titled result (numerical evidence QAOA reaches 1-eps on SK in average case), but arXiv has 7 authors vs 3 listed by QIP."}
+{"id": "2026-0088", "arxiv_id": "2509.14658", "extra": [], "confidence": "high", "reason": "Same three authors, title begins identically."}
+{"id": "2026-0089", "arxiv_id": "2510.07622", "extra": [], "confidence": "medium", "reason": "Same three authors, only joint paper, on relative power of oracle access types (U, inverse, conjugate, transpose); title differs."}
+{"id": "2026-0095", "arxiv_id": "2510.08538", "extra": [], "confidence": "high", "reason": "Same three authors, area laws for metastable states."}
+{"id": "2026-0096", "arxiv_id": "2604.04547", "extra": ["2509.02338"], "confidence": "medium", "reason": "Exact author/title match but posted Apr 2026; earlier 4-author version (no Briet) 2509.02338 from Sept 2025 with quantum algorithms listed as extra."}
+{"id": "2026-0097", "arxiv_id": "2510.08533", "extra": [], "confidence": "high", "reason": "Same two authors, 1D spin chain Gibbs samplers gapped at all temperatures."}
+{"id": "2026-0101", "arxiv_id": "2506.15551", "extra": ["2509.21131"], "confidence": "medium", "reason": "Talk appears to merge Jeffery-Witteveen completeness amplification with Aaronson-Harris-Witteveen limits paper; no single 3-author preprint found."}
+{"id": "2026-0105", "arxiv_id": "2502.18170", "extra": ["2507.22001"], "confidence": "medium", "reason": "Same four authors; two Pauli-measurement tomography papers (upper and lower bounds) appear merged, QIP title not on arXiv."}
+{"id": "2026-0125", "arxiv_id": "2509.13406", "extra": [], "confidence": "high", "reason": "Same two authors; FMI as measure of ergodicity/spreading in operator space."}
+{"id": "2026-0126", "arxiv_id": "2510.08432", "extra": [], "confidence": "high", "reason": "Same three authors, parallel spooky pebbling for Regev factoring."}
+{"id": "2026-0131", "arxiv_id": "2510.08537", "extra": [], "confidence": "high", "reason": "Same single author, shallow unstructured designs from relative entropy decay."}
+{"id": "2026-0132", "arxiv_id": "2509.20697", "extra": ["2410.18953"], "confidence": "medium", "reason": "Average-case stabilizer decoding paper (5 of 7 authors); Quek and Shor come from the related Learning Stabilizers with Noise paper, apparently merged."}
+{"id": "2026-0135", "arxiv_id": "none", "extra": [], "confidence": "medium", "reason": "No 4-author preprint found; only partial-author related papers 2404.17016 (Kossmann-Schwonnek) and 2410.16362 (Kossmann-Wilde), none with Berta."}
+{"id": "2026-0137", "arxiv_id": "2510.04085", "extra": [], "confidence": "high", "reason": "Same four authors, title is prefix."}
+{"id": "2026-0139", "arxiv_id": "2509.08623", "extra": ["2408.03665"], "confidence": "high", "reason": "Merged talk of two papers with matching titles; second paper 2408.03665 lacks Yutian Wu."}
+{"id": "2026-0028", "arxiv_id": "2507.12511", "extra": [], "confidence": "high", "reason": "Exact title; QIP lists only first author Ruiz, arXiv has four authors."}

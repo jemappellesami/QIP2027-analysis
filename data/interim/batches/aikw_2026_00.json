@@ -1,0 +1,506 @@
+[
+ {
+  "id": "2026-0002",
+  "title": "Multi-qubit Toffoli with exponentially fewer T gates",
+  "hits": [
+   {
+    "term": "Gemini",
+    "context": " 5.1] shows that R→ 1/3(AugIndexn) = Ω(n). We therefore conclude that T mixed 1/3 (INCn) = Ω(n). 7 Acknowledgments We thank Craig Gidney, Uma Girish, Bill Huggins, Tanuj Khattar, Dmitri Maslov, Alex May, and Norah Tan for helpful conversations and feedback on this project. We acknowledge the use of Gemini and ChatGPT to search the literature and suggest proof strategies. 23 References [BBC+95] Adriano Barenco, Charles H. Bennett, Richard Cleve, David P. DiVincenzo, Norman Margolus, Peter Shor, Tycho Sleator, John A. Smolin, and Harald Weinfurter. El- ementary gates for quantum computation. Phys. Rev. A, 52:3457–3467, Nov 1995. doi:10.1103/PhysRevA"
+   }
+  ]
+ },
+ {
+  "id": "2026-0004",
+  "title": "Quantum channel coding with a few code lengths",
+  "hits": [
+   {
+    "term": "Claude",
+    "context": "arios [49], whereas 1Even with the channel dispersion back-off term of capacity, large blocklengths of order O( 1 ε2 ) (where ε is the target error probability to achieve) are still required to achieve the second-order rate. 2Burnashev and Holevo’s conjecture was publicly mentioned in Holevo’s 2016 Claude E. Shannon Award Lecture at 2016 IEEE International Symposium on Information Theory, Barcelona, Spain [47]. 3 the sandwiched R´enyi divergence [50,51] has operational meaning in others [38,52,53]. However, the governing principles are not clear. (iv) A powerful technique in quantum information theory, called pinching, was developed by Hayashi [54"
+   },
+   {
+    "term": "Claude",
+    "context": "0, May 2026. [Cited on page 3.] [46] H.-C. Cheng, F. Dupuis, and L. Gao, “Joint state-channel decoupling and one-shot quantum coding theorem,” 2024. [Online]. Available: https://arxiv.org/abs/2409.15149 [Cited on pages 3 and 8.] [47] A. S. Holevo, “The classical capacity of a quantum channel,” 2016 Claude E. Shannon Award Lecture, IEEE International Symposium on Information Theory (ISIT), Barcelona, Spain, July 2016, video published on YouTube by IEEE Information Theory Society, May 4, 2017. [Online]. Available: https://youtu.be/jAKSg5uBZSs?si=BavrwmxX ZA6uO7C&t=2025 [Cited on page 3.] [48] D. Petz, “Quasi-entropies for finite quantum systems,” Rep"
+   }
+  ]
+ },
+ {
+  "id": "2026-0005",
+  "title": "A Constant Rate Quantum Computer on a Line",
+  "hits": [
+   {
+    "term": "AI",
+    "context": "um Hamming Codes 11 4 A Fault-tolerant Quantum Memory in 1D 13 5 The Threshold Dance 17 6 Proofs for the Error-Propagation Properties 23 7 Fault-tolerance at Level 0 29 8 Proof of Theorem 1.1 32 9 Fault-tolerant Computation 33 10 Contributions and Acknowledgments 37 11 Conclusion 37 ∗Google Quantum AI, California, USA. craig.gidney@gmail.com †UC Berkeley and Google Quantum AI, California, USA. thiagob@berkeley.edu 1 arXiv:2502.16132v1 [quant-ph] 22 Feb 2025 1 Introduction A “stabilizer code” is a simple way of describing a quantum error correction strategy [Got97]. A stabilizer code specifies a list of stabilizers (a set of commuting Pauli p"
+   }
+  ]
+ },
+ {
+  "id": "2026-0006",
+  "title": "Constructive counterexamples to the additivity of minimum output Rényi entropy of quantum channels for all p>1",
+  "hits": [
+   {
+    "term": "Artificial Intelligence",
+    "context": "unds for random matrices with dependent entries. In Proceedings of the 56th Annual ACM Symposium on Theory of Com- puting, pages 375–386, 2024. [BFM96] Bernard Beauzamy, Jean-Louis Frot, and Christian Millour. Massively parallel compu- tations on many-variable polynomials. Annals of Mathematics and Artificial Intelligence, 16(1):251–283, 1996. [BH10] Fernando GSL Brandao and Michał Horodecki. On Hastings’ counterexamples to the minimum output entropy additivity conjecture. Open Systems & Information Dynamics, 17(01):31–52, 2010. [Bha06] B. V. Rajarama Bhat. A completely entangled subspace of maximal dimension. Inter- national Journal of Quantum Information, 4:325–3"
+   }
+  ]
+ },
+ {
+  "id": "2026-0008",
+  "title": "Compressed Permutation Oracles",
+  "hits": [
+   {
+    "term": "AI",
+    "context": "next two sections. Note also that soundness is only approximate. Lemma 3.1 (Soundness). The view of an efficient algorithm querying the compressed permuta- tion oracle is negligibly close to the view of the same algorithm querying a truly random permuta- tion, i.e., ρ(Oφ) A,A negl ≈TrI[ρ(|ψ(cpO) A ⟩AI)]. (63) Proof. Follows from Theorem 5.19. Lemma 3.2 (Bounded growth). The final state of the compressed permutation oracle after q queries is supported solely on databases of size q, Π≤q,I |ψ(cpO) A ⟩AI = |ψ(cpO) A ⟩AI . (64) 19 Proof. Suppose that the query register X holds the state |0, x⟩X. Then, the cpO operator preserves the subspace H(I|x) "
+   },
+   {
+    "term": "AI",
+    "context": "worse than in the function case, though this may not be tight. Lemma 3.3 (Fundamental lemma). The probability that an adversary finds some list of l input- output pairs of the oracle after t queries is exponentially close to the probability that the pair appears in the compressed database, Π(Oφ) AI |ψ(cpO) A ⟩AI ≤ Π(cpO) AI |ψ(cpO) A ⟩AI + l √ N −t −l . (69) Proof. We have Π(Oφ) AI |ψ(cpO) A ⟩AI − Π(cpO) AI |ψ(cpO) A ⟩AI ≤ (Π(Oφ) AI −Π(cpO) AI ) |ψ(cpO) A ⟩AI (70) ≤ Π(Oφ) AI −Π(cpO) AI ≤t . (71) Note that both these operators are controlled on A, so by Lemma 2.3 it suffices to analyze the difference for s"
+   },
+   {
+    "term": "AI",
+    "context": " validity. Observing that IP clearly commutes with the At,A operator, we can then compute the successive differences between hybrid states to be |ψ(Hyb) t+1 ⟩−|ψ(Hyb) t ⟩ = ∥(IP · cmfOAP −cpOAI · IP) |ϕt⟩AP∥ = O r t4 2n ! . (By Lemma 5.14) (278) Therefore, we have IP |ψ(cmfO)⟩AP −|ψ(cpO)⟩AI = O \u0012q q6 2n \u0013 . This equation combined with Lemma 2.2 proves the claim. 6 Feistel security Let Feist(m) denote the distribution induced on permutations by m rounds of Feistel with truly random round functions. This is query-indistinguishable from the case where the round functions are pseudorandom. The size of all permutations considered is N"
+   },
+   {
+    "term": "AI",
+    "context": " validity. Observing that IP clearly commutes with the At,A operator, we can then compute the successive differences between hybrid states to be |ψ(Hyb) t+1 ⟩−|ψ(Hyb) t ⟩ = ∥(IP · cmfOAP −cpOAI · IP) |ϕt⟩AP∥ = O r t4 2n ! . (By Lemma 5.14) (316) Therefore, we have IP |ψ(cmfO)⟩AP −|ψ(cpO)⟩AI = O \u0012q q6 2n \u0013 . This equation combined with Lemma 2.2 proves the claim. 7 Search bounds We can also apply this framework to prove new search type query lower bounds. The most important ingredient in such bounds is the fundamental lemma, which relates the compressed permutation oracle database to points the algorithm “knows”. This result can b"
+   }
+  ]
+ },
+ {
+  "id": "2026-0010",
+  "title": "Few Single-Qubit Measurements Suffice to Certify Any Quantum State",
+  "hits": [
+   {
+    "term": "ChatGPT",
+    "context": "⟨ψC|ρC|ψC⟩≤2−Ω(n), so this yields a lower bound for certifying |ψC⟩. Acknowledgments We thank Mihir Singhal for helpful discussions, Omar Alrabiah for checking calculations, Mingyu Sun for pointing out errors in an earlier version of the paper, and Sisi Zhou for the reference [ZZJ20]. We also thank ChatGPT and Gemini for assistance. MG and WH are grateful to Angelos Pelecanos for his daily presence in Soda Hall. 11 References [AGKE15] Leandro Aolita, Christian Gogolin, Martin Kliesch, and Jens Eisert. Reliable quantum certification of photonic state preparations. Nature Communications, 6(1):8498, 2015. [BOW19] Costin B˘adescu, Ryan O’Donnell, and J"
+   }
+  ]
+ },
+ {
+  "id": "2026-0012",
+  "title": "Single-Shot, Universal Protocols via Code Switching",
+  "hits": [
+   {
+    "term": "AI",
+    "context": "the Kavli Institute for Theoretical Physics (KITP), which is supported by grant NSF PHY-2309135. SJST acknowledges funding and support from Joint Center for Quantum Information and Computer Science (QuICS) Lanczos Graduate Fellowship and the National University of Singapore (NUS) Development Grant. AI Usage: the authors acknowledges the use of Claude in generating some of the figures in this paper and ChatGPT in proofreading for grammar and spelling. 2 Preliminaries This section provides the necessary notation and preliminaries for the paper. 2.1 Notation For a positive integer 𝑛, let [𝑛] = {1, 2, . . . , 𝑛}. For a prime power 𝑞, let F𝑞denote t"
+   }
+  ]
+ },
+ {
+  "id": "2026-0014",
+  "title": "A Quantum Approach For Reducing Communications in Classical Secure Computations with Long Outputs",
+  "hits": [
+   {
+    "term": "AI",
+    "context": "al? Acknowledgement We thank Prabhanjan Ananth, Zhengfeng Ji and anonymous reviewers for discussions and comments. This work is done in Zhongguancun Laboratory. Author Contribution Statement The author (Jiayu Zhang) is the person who makes all the contributions in this work. The author does not use AI in this work. 2 Technical Overview In this section we give a detailed technical overview for the whole constructions. 2We thank Prabhanjan Ananth for pointing to paper [30] 10 2.1 Overview and Organizations Below we first give a high-level overview, including organizations of this section and the whole paper. High-level overview and organization "
+   }
+  ]
+ },
+ {
+  "id": "2026-0015",
+  "title": "Fault Tolerance by Construction",
+  "hits": [
+   {
+    "term": "LLMs",
+    "context": " Quantum Foundation Scholarship. BP and AK are supported by the Engineering and Physical Sciences Research Council grant number EP/Z002230/1, “(De)constructing quantum software (DeQS)”. BR and BP are employed part-time by Quantinuum. The wording in some sections of this paper has been refined using LLMs. References [1] Ralph-Johan Back and Joakim Von Wright. Refinement Calculus: A Systematic Introduction. Ed. by Fred B. Schneider and David Gries. Texts in Computer Science. Springer, 1998. 519 pp. isbn: 978-0-387-98417-9. [2] Miriam Backens. “The ZX-calculus Is Complete for Stabilizer Quantum Mechanics”. In: New Journal of Physics 16.9 (Sept. 2014"
+   },
+   {
+    "term": "Grok",
+    "context": " issn: 1557-9654. doi: 10.1109/TIT.2023.3286870. arXiv: 2203.04262. [31] Andrey Boris Khesin, Jonathan Z. Lu, and Peter W. Shor. Universal Graph Representation of Stabilizer Codes. Feb. 10, 2025. arXiv: 2411.14448. [32] Aleks Kissinger. Phase-Free ZX Diagrams Are CSS Codes (...or How to Graphically Grok the Surface Code). Apr. 29, 2022. arXiv: 2204.14038. [33] Aleks Kissinger and John van de Wetering. Picturing Quantum Software: An Introduction to the ZX-calculus and Quantum Compilation. Preprint, 2024. [34] Aleks Kissinger and John van de Wetering. “Scalable Spider Nests (...or How to Graphically Grok Transversal Non-Clifford Gates)”. In: Procee"
+   }
+  ]
+ },
+ {
+  "id": "2026-0017",
+  "title": "Quantum circuit lower bounds in the magic hierarchy",
+  "hits": [
+   {
+    "term": "GPT2",
+    "context": "er bounds. Recent work has adapted Fourier analytic methods to quantum circuits [NPVY24], mirroring [LMN93], though these methods have not yet yielded lower bounds as strong as those known classically. To date, lower bounds for QAC0 have only been established for depth-two circuits [PFGT20, Ros21, FGPT25] or models with few ancilla qubits [FFG+03, NPVY24, ADOY24]. The difficulty of proving lower bounds for QAC0 suggests the need for a circuit model that’s expressive— capable, for example, of generating global entanglement — but is more tractable to analyze. In this work, we introduce the magic hierarchy, a quantum circuit model consisting of circ"
+   },
+   {
+    "term": "GPT2",
+    "context": "bitt, Yoshihisa Yamamoto, Sergey Bravyi, and Isaac L Chuang. Entanglement in the stabilizer formalism. arXiv preprint quant-ph/0406168, 2004. [FFG+03] Maosen Fang, Stephen Fenner, Frederic Green, Steven Homer, and Yong Zhang. Quantum lower bounds for fanout. arXiv preprint quant-ph/0312208, 2003. [FGPT25] Stephen Fenner, Daniel Grier, Daniel Pad´e, and Thomas Thierauf. Tight bounds on depth-2 qac-circuits computing parity, 2025. [FH13] Michael H Freedman and Matthew B Hastings. Quantum systems on non-k-hyperfinite complexes: A generalization of classical statistical mechanics on expander graphs. arXiv preprint arXiv:1301.1363, 2013. [FSS84] Merri"
+   }
+  ]
+ },
+ {
+  "id": "2026-0021",
+  "title": "Catalytic z-rotations in constant T-depth",
+  "hits": [
+   {
+    "term": "ChatGPT",
+    "context": "o pointed out that in the setup in which different Pauli rotations are applied in sequence, the amortized T-depth can approach 1. More recently, it was pointed out that using measurement-based uncomputation the T-depth can be lowered to 1, without amortiza- tion [40]. Author contribution statement: ChatGPT model O3 was used for literature search, for finding invertible boolean functions that have large periods. Accepted in Quantum 2026-08-02, click title to verify. Published under CC-BY 4.0. 10 Acknowledgements I thank Michael Beverland, Earl Campbell, ChatGPT (OpenAI, model O3), Craig Gidney, Daniel Litinski, Vadym Kliuchnikov, Tuomas Laakkonen, N"
+   }
+  ]
+ },
+ {
+  "id": "2026-0030",
+  "title": "Optimal quantum simulation of linear non-unitary dynamics",
+  "hits": [
+   {
+    "term": "AI",
+    "context": "Optimal quantum simulation of linear non-unitary dynamics Guang Hao Low∗and Rolando D. Somma Google Quantum AI, Venice, CA 90291, United States September 15, 2025 Abstract We present a quantum algorithm for simulating the time evolution generated by any bounded, time-dependent operator −A with non-positive logarithmic norm, thereby serving as a natu- ral generalization of the Hamiltonian simulation problem. Our method generalizes the recent Linear-Combinat"
+   }
+  ]
+ },
+ {
+  "id": "2026-0036",
+  "title": "Sum of Squares Spectral Amplification",
+  "hits": [
+   {
+    "term": "AI",
+    "context": "a size and block-encoding cost due to the existing methods already providing linear scaling in system size [14]. We expect SA to be integral to further reducing ground-state energy estimation costs. ACKNOWLEDGEMENTS DWB worked on this project under a sponsored research agreement with Google Quantum AI. DWB is also sup- ported by Australian Research Council Discovery Projects DP210101367 and DP220101602. [1] A. Y. Kitaev, Quantum measurements and the abelian stabilizer problem, arXiv preprint quant-ph/9511026 (1995). [2] D. S. Abrams and S. Lloyd, Simulation of many-body Fermi systems on a universal quantum computer, Phys. Rev. Lett. 79, 2586 (1"
+   }
+  ]
+ },
+ {
+  "id": "2026-0048",
+  "title": "Cloning Games, Black Holes and Cryptography",
+  "hits": [
+   {
+    "term": "Claude",
+    "context": "on Computers, Systems, and Signal Processing, page 175, India, 1984. 1 [BBBV97] Charles H. Bennett, Ethan Bernstein, Gilles Brassard, and Umesh Vazirani. Strengths and weaknesses of quantum computing. SIAM Journal on Computing, 26(5):1510–1523, 1997. 13 [BBC+93] Charles H. Bennett, Gilles Brassard, Claude Crépeau, Richard Jozsa, Asher Peres, and William K. Wootters. Teleporting an unknown quantum state via dual classical and einstein- podolsky-rosen channels. Physical Review Letters, 70(13):1895–1899, 1993. 1 [BC25] Archishna Bhattacharyya and Eric Culf. Uncloneable encryption from decoupling, 2025. 11, 12 [BCG13] K Banaszek, Marcus Cramer, and D G"
+   }
+  ]
+ },
+ {
+  "id": "2026-0056",
+  "title": "Efficient Quantum Optimization via Dynamical Simulation",
+  "hits": [
+   {
+    "term": "Harmonic",
+    "context": " to Hybrid Optimization and Barren Plateau Effects 58 1. Barren Plateau Effects 61 VIII. Numerical Experiments for Local Optimization 63 IX. Conclusion 65 Acknowledgments 67 References 67 A. Proof of Lemma 12 69 B. Proof of Lemma 13 70 C. Proof of Lemma 20 72 D. Equilibration Time of an Underdamped Harmonic Oscillator 75 E. Proof of Lemma 28 78 F. Proof of Corollary 30 82 G. Proof of Theorem 38 83 H. Proof of Theorem 40 88 3 I. INTRODUCTION Optimization tasks have long been a target for quantum computers starting from early proposals such as the D¨urr-Høyer optimization algorithm [1], the quantum approximate optimization algorithm (QAOA) [2], least "
+   },
+   {
+    "term": "AI",
+    "context": "picture: MI(t) = U † B(t)M(t)UB(t). (30) The differential equation governing the time evolution of |ψ(t)⟩I is given by i∂t|ψ(t)⟩I = i∂t \u0010 U † B(t)|ψ(t)⟩S \u0011 = i ∂U † B(t) ∂t |ψ(t)⟩S + U † B(t)∂|ψ(t)⟩S ∂t ! = −U † B(t)B(t)|ψ(t)⟩S + U † B(t) (A(t) + B(t)) |ψ(t)⟩S = U † B(t)A(t)UB(t)U † B(t)|ψ(t)⟩S = AI(t)|ψ(t)⟩I, (31) where we defined AI(t) := U † B(t)A(t)UB(t), (32) and used the fact that ∂tT h e−i R 0 t B(s)dsi = iT h e−i R 0 t B(s)dsi B(t), (33) which follows from the second fundamental theorem of calculus. Specifically, ∂t Z 0 t B(s)ds = −B(t). (34) This implies that |ψ(t)⟩I = T h e−i R t 0 AI(s)dsi |ψ(0)⟩I (35) |ψ(t)⟩S = T h e−i R t 0 B(s)d"
+   },
+   {
+    "term": "AI",
+    "context": "plement the corresponding HAM-Tj oracles as described in Definition 10. 16 Lemma 16 (Approximate implementation of HAM-Tj for the Liouvillian approach). Let β, m > 0 and for all s ∈[0, t] let A(s) ≡AL(s) and B(s) ≡BL(s) according to Definition 14. Further, define UB(s) := T e−i R s 0 B(s′)ds′ (50) AI(s) := U † B(s)A(s)UB(s) (51) and consider the same setting as in Lemma 13. We can implement each unitary ^ HAM-Tj using eO \u0012 N m β eβt/mf ′ max ∥Dp∥log2 \u0012αALS ϵ \u0013\u0013 (52) queries to all phase oracles O(p) f ′,k and controlled-O(p) f ′,k as given in Definition 4. Proof. First, note that B(s) commutes with B(s′) for all s, s′ ∈[0, t]. Further, for all"
+   },
+   {
+    "term": "AI",
+    "context": "tive function f, let us first discuss how to implement the HAM-Tj oracles. Lemma 20 (Approximate implementation of HAM-Tj). Let β, m > 0, let f : RN →[−fmax, fmax] and for all s ∈[0, t] let AH(s) := e−βs/m N X j=1 D2 x,j 2m (78) BH(s) := eβs/m X x f(x)|x⟩⟨x| (79) UB(s) := T e−i R s 0 BH(s′)ds′ (80) AI(s) := U † B(s)AH(s)UB(s) (81) and consider the same setting as in Lemma 13. We can implement each unitary ^ HAM-Tj using either 4 queries to an ϵ′-precise bit oracle O(b) f of the objective function f with ϵ′ ≤ ϵ/4S 4αAH m β \u0000eβt/m −1 \u0001, (82) or eO \u0012m β eβt/mfmax log2 \u0012αAHS ϵ \u0013\u0013 (83) queries to a controlled phase oracle O(p) f of the objective fun"
+   },
+   {
+    "term": "large language model",
+    "context": "or the global optimization too under similar circumstances. Despite these potential asymptotic advantages, constant factors are not provided in this work. Further, the number of qubits needed to solve a large scale optimization problem could be prohibitive. For example, using these ideas to train a large language model would require trillions of qubits to represent the weights that our quantum algorithms would aim to optimize over. A full and thorough analysis of the constant factors and optimized circuit decompositions would be needed for us to understand the conditions where our approach may become practical for chemistry and machine learning. In turn, this wi"
+   },
+   {
+    "term": "AI",
+    "context": "e can closely follow the proof of Lemma 6 in [29]. First, note that in order to switch back from the interaction picture to the Schr¨odinger picture we require a single application of UB(t), see Eq. (36). Next, according to Lemma 11, the maximum evolution time in each segment of the evolution under AI(s) is limited to τ ∈O (1/αA). Thus, there are a total of S ∈O (αAt) segments. By the triangle inequality, it suffices to simulate each segment within error ϵ/S for an overall simulation error of at most ϵ. The number of queries to all HAM-Tj is therefore in O \u0012 αAt log (αAt/ϵ) log log (αAt/ϵ) \u0013 . (A1) Note that dAI(s) ds = dU † B(s) ds A(s)UB(s) +"
+   },
+   {
+    "term": "AI",
+    "context": "rror of at most ϵ. The number of queries to all HAM-Tj is therefore in O \u0012 αAt log (αAt/ϵ) log log (αAt/ϵ) \u0013 . (A1) Note that dAI(s) ds = dU † B(s) ds A(s)UB(s) + U † B(s)dA(s) ds UB(s) + U † B(s)A(s)dUB(s) ds = iU † B(s)B(s)A(s)UB(s) + U † B(s)dA(s) ds UB(s) −iU † B(s)A(s)B(s)UB(s). (A2) Hence, ⟨∥˙AI∥⟩:= 1 t Z t 0 dAI(s) ds ds ≤max s dAI(s) ds ≤max s \u001a 2 ∥A(s)∥∥B(s)∥+ dA(s) ds \u001b ≤2αAαB + α′ A, (A3) 70 where we used the fact that ∥UB(s)∥= U † B(s) = 1 ∀s ∈[0, t]. Additionally, we have that max s ∥AI(s)∥2 = max s U † B(s)A(s)UB(s) 2 ≤max s ∥A(s)∥2 ≤α2 A. (A4) It then follows from Lemma 11 that the number of"
+   },
+   {
+    "term": "AI",
+    "context": " (A3) 70 where we used the fact that ∥UB(s)∥= U † B(s) = 1 ∀s ∈[0, t]. Additionally, we have that max s ∥AI(s)∥2 = max s U † B(s)A(s)UB(s) 2 ≤max s ∥A(s)∥2 ≤α2 A. (A4) It then follows from Lemma 11 that the number of discretization points M for each segment satisfies M ∈O \u0012 t αAϵ \u0010 ⟨∥˙AI∥⟩+ max s ∥AI(s)∥2\u0011\u0013 ∈O \u0012 t αAϵ \u0000αAαB + α′ A + α2 A \u0001\u0013 ∈O \u0012t ϵ \u0012 αA + αB + α′ A αA \u0013\u0013 . (A5) Thus, the number of qubits is n + O \u0012 na + log \u0012t ϵ \u0012 αA + αB + α′ A αA \u0013\u0013\u0013 (A6) and the number of primitive gates is in O \u0012 αAt \u0012 na + log \u0012t ϵ \u0012 αA + αB + α′ A αA \u0013\u0013\u0013 log (αAt/ϵ) log log (αAt/ϵ) \u0013 . (A7) Appendix B: Proof of Lemma 13 For convenience, let "
+   },
+   {
+    "term": "AI",
+    "context": "ng are true. 1. maxs ∥H(s)∥t ≤ln 2. 2. K = l −1 + 2 ln(2/ϵ) ln ln(2/ϵ)+1 m . 3. M ≥max n 16t2 ϵ \u0010 ⟨∥˙H∥⟩+ maxs ∥H(s)∥2\u0011 , K2o . Proof of Lemma 13. The proof is similar to the proof of Lemma 12. In particular, from Eq. (36) we have that T e−i R t 0 (A(s)+B(s))ds = T h e−i R t 0 B(s)dsi T h e−i R t 0 AI(s)dsi = UB(t)T h e−i R t 0 AI(s)dsi . (B2) Hence, we require a single application of UB(t) in order to switch back from the interaction picture to the Schr¨odinger picture. Note that here we assume that we can implement UB(t) exactly. We implement an approximation to T h e−i R t 0 AI(s)dsi using a truncated Dyson series as in the proof of Lemma 12"
+   },
+   {
+    "term": "AI",
+    "context": "nteraction picture to the Schr¨odinger picture. Note that here we assume that we can implement UB(t) exactly. We implement an approximation to T h e−i R t 0 AI(s)dsi using a truncated Dyson series as in the proof of Lemma 12. The main difference here is that each segment in the time evolution under AI(s) now has an additional error arising from the imperfect HAM-Tj oracles ^ HAM-Tj. Let S = t τ ∈Θ (αAt) be the number of segments and let K ∈Θ (log (S/ϵ)) be the truncation order of the truncated Dyson series. For all j ∈{1, 2, . . . , S} and k ∈{1, . . . , K} let C(j) k : = X 0≤m1<···<mk<M AI(tj + τmk/M) · · · AI(tj + τm1/M) (B3) eC(j) k := X 0≤m"
+   },
+   {
+    "term": "AI",
+    "context": "ix C: Proof of Lemma 20 For convenience, let us restate Lemma 20 here. Lemma 20 (Approximate implementation of HAM-Tj). Let β, m > 0, let f : RN →[−fmax, fmax] and for all 73 s ∈[0, t] let AH(s) := e−βs/m N X j=1 D2 x,j 2m (78) BH(s) := eβs/m X x f(x)|x⟩⟨x| (79) UB(s) := T e−i R s 0 BH(s′)ds′ (80) AI(s) := U † B(s)AH(s)UB(s) (81) and consider the same setting as in Lemma 13. We can implement each unitary ^ HAM-Tj using either 4 queries to an ϵ′-precise bit oracle O(b) f of the objective function f with ϵ′ ≤ ϵ/4S 4αAH m β \u0000eβt/m −1 \u0001, (82) or eO \u0012m β eβt/mfmax log2 \u0012αAHS ϵ \u0013\u0013 (83) queries to a controlled phase oracle O(p) f of the objective fun"
+   },
+   {
+    "term": "large language model",
+    "context": "or the global optimization too under similar circumstances. Despite these potential asymptotic advantages, constant factors are not provided in this work. Further, the number of qubits needed to solve a large scale optimization problem could be prohibitive. For example, using these ideas to train a large language model would require trillions of qubits to represent the weights that our quantum algorithms would aim to optimize over. A full and thorough analysis of the constant factors and optimized circuit decompositions would be needed for us to understand the conditions where our approach may become practical for chemistry and machine learning. In turn, this wi"
+   }
+  ]
+ },
+ {
+  "id": "2026-0057",
+  "title": "Adversarially robust quantum state learning and testing",
+  "hits": [
+   {
+    "term": "Harmonic",
+    "context": " and SPAM noise. Quantum, 8:1426, July 2024. 1.3 [KGNK25] Nathan Keenan, John Goold, and Alex Nico-Katz. A random matrix theory of pauli tomogra- phy, 2025. 1.3 [KRT17] Richard Kueng, Holger Rauhut, and Ulrich Terstiege. Low rank matrix recovery from rank one measurements. Applied and Computational Harmonic Analysis, 42(1):88–116, 2017. 1 [KSS18] Pravesh K Kothari, Jacob Steinhardt, and David Steurer. Robust moment estimation and improved clustering via sum of squares. In Proceedings of the 50th Annual ACM SIGACT Symposium on Theory of Computing, pages 1035–1046, 2018. 1.1, 1.3, 2.2, 2.2, 3.5 [LA24a] Yuhan Liu and Jayadev Acharya. Quantum state testi"
+   }
+  ]
+ },
+ {
+  "id": "2026-0064",
+  "title": "Non-iid hypothesis testing: from classical to quantum",
+  "hits": [
+   {
+    "term": "Artificial Intelligence",
+    "context": "Agreement 818761 and by VILLUM FONDEN via the QMATH Centre of Excellence (Grant No. 10059). GDP has been sup- ported by the HPC Italian National Centre for HPC, Big Data and Quantum Computing – Proposal code CN00000013 – CUP J33C22001170001 and by the Italian Extended Partnership PE01 – FAIR Future Artificial Intelligence Research – Proposal code PE00000013 – CUP J33C22002830006 under the MUR National Recovery and Resilience Plan funded by the European Union – NextGenera- tionEU. Funded by the European Union – NextGenerationEU under the National Recovery and Resilience Plan (PNRR) – Mission 4 Education and research – Component 2 From research to business – Investme"
+   }
+  ]
+ },
+ {
+  "id": "2026-0069",
+  "title": "Extractors: QLDPC Architectures for Efficient Pauli-Based Computation",
+  "hits": [
+   {
+    "term": "AI",
+    "context": " An architecture for efficient fault-tolerant quantum computers with limited non-local connections. arXiv preprint arXiv:2211.15465, 2022. [21] Craig Gidney and Martin Eker˚a. How to factor 2048 bit RSA integers in 8 hours using 20 million noisy qubits. Quantum, 5:433, Apr 2021. [22] Google Quantum AI. Suppressing quantum errors by scaling a surface code logical qubit. Nature, 614(7949):676–681, Feb 2023. 39 [23] Rajeev Acharya, Laleh Aghababaie-Beni, Igor Aleiner, Trond I Andersen, Markus Ansmann, Frank Arute, Kunal Arya, Abraham Asfaw, Nikita Astrakhantsev, Juan Atalaya, et al. Quantum error correction below the surface code threshold, 2024."
+   },
+   {
+    "term": "Claude",
+    "context": "3] Alwin Zulehner, Alexandru Paler, and Robert Wille. An Efficient Methodology for Mapping Quantum Circuits to the IBM QX Architectures. arXiv preprint arXiv:1712.04722, 2017. [144] Vadim G Vizing. Critical graphs with given chromatic class (in Russian). Metody Discret. Analiz., 5:9–17, 1965. [145] Claude Berge and Jean Claude Fournier. A short proof for a generalization of Vizing’s theorem. Journal of Graph Theory, 15(3):333–336, Jul 1991. [146] H´ector Bomb´ın. Single-Shot Fault-Tolerant Quantum Error Correction. Physical Review X, 5(3), Sep 2015. [147] Earl T Campbell. A theory of single-shot error correction for adversarial noise. Quantum Scien"
+   }
+  ]
+ },
+ {
+  "id": "2026-0076",
+  "title": "Strong converse exponent of channel interconversion",
+  "hits": [
+   {
+    "term": "Claude",
+    "context": " (2024). [43] D´enes Petz. “Quasi-entropies for finite quantum systems”. In: Reports on Mathematical Physics 23.1 (1986), pp. 57–65. [44] Benjamin Schumacher and Michael D. Westmoreland. “Sending classical information via noisy quantum channels”. In: Physical Review A 56.1 (1997), pp. 131–138. [45] Claude E. Shannon. “A mathematical theory of communication”. In: The Bell system technical journal 27.3 (1948), pp. 379–423. [46] Claude E. Shannon. “Probability of Error for Optimal Codes in a Gaussian Channel”. In: Bell System Technical Journal 38.3 (1959), pp. 611–656. [47] Claude E. Shannon, Robert G. Gallager, and Elwyn R. Berlekamp. “Lower bounds t"
+   }
+  ]
+ },
+ {
+  "id": "2026-0084",
+  "title": "Improving quantum communication rates with permutation-invariant codes",
+  "hits": [
+   {
+    "term": "Harmonic",
+    "context": "ures”. Physical Review A 86 (6 Dec. 2012), p. 062318. arXiv: 1210.5799 [quant-ph]. [77] D. Yang. “A simple proof of monogamy of entanglement”. Physics Letters A 360.2 (2006), pp. 249–250. arXiv: quant-ph/0604168. [78] T. Ceccherini-Silberstein, F. Scarabotti, and F. Tolli. Representation Theory and Harmonic Analysis of Wreath Products of Finite Groups. Vol. 410. London Mathematical Society Lec- ture Note Series. Cambridge University Press, 2014. [79] K. D. Mulmuley. On P vs. NP, Geometric Complexity Theory, and The Flip I: a high-level view. Tech. rep. TR-2007-13. Computer Science Department: The University of Chicago, 2007. arXiv: 0709.0748 [cs.CC]."
+   }
+  ]
+ },
+ {
+  "id": "2026-0086",
+  "title": "Efficiently learning depth-3 circuits via quantum agnostic boosting",
+  "hits": [
+   {
+    "term": "Artificial Intelligence",
+    "context": "aries in constant (quantum) time. arXiv:2508.11487, 2025. 12 [Fre95] Y. Freund. Boosting a weak learning algorithm by majority. Information and Computa- tion, 121(2):256–285, 1995. Earlier in COLT’90. 4 [FS99] Y. Freund and R. Schapire. A short introduction to boosting. Journal-Japanese Society For Artificial Intelligence, 14:771–780, 1999. 4 [GIKL24a] Sabee Grewal, Vishnu Iyer, William Kretschmer, and Daniel Liang. Agnostic tomog- raphy of stabilizer product states. arXiv:2404.03813, 2024. 3, 6, 7 [GIKL24b] Sabee Grewal, Vishnu Iyer, William Kretschmer, and Daniel Liang. Improved stabi- lizer estimation via bell difference sampling. In Proceedings of the 56th Annu"
+   }
+  ]
+ },
+ {
+  "id": "2026-0088",
+  "title": "Composable logical gate error in approximate quantum error correction",
+  "hits": [
+   {
+    "term": "Kimi",
+    "context": "ode dis- placement sensor. Phys. Rev. A, 95:012305, Jan 2017. doi:10.1103/PhysRevA.95. 012305. [24] Daniel J. Weigand and Barbara M. Terhal. Generating grid states from Schrödinger- cat states without postselection. Phys. Rev. A, 97(2), Feb 2018. doi:10.1103/ physreva.97.022341. [25] Jacob Hastrup, Kimin Park, Jonatan Bohr Brask, Radim Filip, and Ulrik Lund An- dersen. Measurement-free preparation of grid states. npj Quantum Inf., 7(1), Jan 2021. doi:10.1038/s41534-020-00353-3. [26] Lukas Brenner, Libor Caha, Xavier Coiteux-Roy, and Robert Koenig. Factoring an integer with three oscillators and a qubit. Nature Communications, 17(1), December 2025"
+   }
+  ]
+ },
+ {
+  "id": "2026-0091",
+  "title": "Dequantization and Hardness of Spectral Sum Estimation",
+  "hits": [
+   {
+    "term": "GPT",
+    "context": "parated by a constant gap ∆n = Ω(1), yielding PP-hardness already at constant additive accuracy. Author Contribution All authors contributed to the discussion and development of the results. RE and AH drafted the manuscript, and all authors contributed to reviewing and revising it. The authors used GPT 5.6 to refine the text and to assist in generating pseudocode for the classical algorithms, tables and diagrams. 27 Acknowledgments The authors thank Uma Girish and Kunal Marwaha for suggesting the idea of the presented PP- containment result. They also thank Simon Apers, Ryu Hayakawa, Yupan Liu, and Harumichi Nishimura for insightful discussions"
+   },
+   {
+    "term": "Artificial Intelligence",
+    "context": "stant Approximation of the Ground State Energy of Local Hamiltonians. In 33rd Annual European Symposium on Algorithms (ESA 2025), volume 351 of LIPIcs, pages 73:1–73:19, 2025. [LS26] Alessandro Luongo and Changpeng Shao. Quantum algorithms for spectral sums. In Proceedings of the AAAI Conference on Artificial Intelligence (AAAI 2026), volume 40, pages 24178–24188, 2026. [MMMW21] Raphael A Meyer, Cameron Musco, Christopher Musco, and David P Woodruff. Hutch++: Optimal stochastic trace estimation. In Proceedings of Symposium on Simplicity in Algorithms (SOSA 2021), pages 142–155. SIAM, 2021. [NC10] Michael A Nielsen and Isaac L Chuang. Quantum computation and quantum"
+   }
+  ]
+ },
+ {
+  "id": "2026-0095",
+  "title": "An Area Law for Metastable States",
+  "hits": [
+   {
+    "term": "ChatGPT",
+    "context": "g numerous questions on their work [LMR+24] and to Yunchao Liu, Reza Gheissari, Cambyse Rouze, Anurag Anshu, Quynh T. Nguyen, Robert (Hsin-Yuan) Huang, John Preskill, and Leo Zhou for collaboration on related works [BGL25, CR25, CAN25, CHPZ24]. Diagram TikZ code was generated with the assistance of ChatGPT-4o. This work was completed in part over the “Summer Cluster on Quantum Computing” (2025) at the Simons Institute for the Theory of Computing. CFC is supported by a Simons-CIQC postdoctoral fellowship through NSF QLCI Grant No. 2016245, and thanks MIT for hosting various visits. TB and UV were supported by NSF Grant CCF-231173, NSF QLCI Grant 2016"
+   }
+  ]
+ },
+ {
+  "id": "2026-0101",
+  "title": "Better completeness for QMA",
+  "hits": [
+   {
+    "term": "AI",
+    "context": "ct completeness for QMA, provided that one allows computation on an infinite-dimensional Hilbert space with an appropri- ate gate set. This choice of gate set is such that the infinite-dimensional Hilbert space does not increase the computational power of BQP or QMA. Author contributions and use of AI: The first version of this paper was written by SA and FW, who contributed equally. In this first version of this paper, we used a different function in the completeness case, namely the rational trigonometric function r(θ) = tr[Prej(θ)−1], which was suggested to us by GPT-5-Thinking. To analyze this r, we used a bound on the growth of complex rat"
+   }
+  ]
+ },
+ {
+  "id": "2026-0105",
+  "title": "Pauli tomography at your fingertips",
+  "hits": [
+   {
+    "term": "Harmonic",
+    "context": "biased bases are complex projective 2-designs. In Proceedings. International Symposium on Information Theory, 2005. ISIT 2005., pages 1740–1744. IEEE, 2005. 2.1 [KRT17] Richard Kueng, Holger Rauhut, and Ulrich Terstiege. Low rank matrix recovery from rank one measurements. Applied and Computational Harmonic Analysis, 42(1):88–116, 2017. 1 [LA24a] Yuhan Liu and Jayadev Acharya. Quantum state testing with restricted measurements. CoRR, abs/2408.17439, 2024. 1.2, 2.8, 7 [LA24b] Yuhan Liu and Jayadev Acharya. The role of randomness in quantum state certiﬁcation with unentangled measurements. In Shipra Agrawal and Aaron Roth, editors, Proceedings of Thirt"
+   },
+   {
+    "term": "Harmonic",
+    "context": "ry few measurements. Nature Physics, Jun 2020. 1.3 [KGNK25] Nathan Keenan, John Goold, and Alex Nico-Katz. A random matrix theory of pauli tomography, 2025. 1.3 [KRT17] Richard Kueng, Holger Rauhut, and Ulrich Terstiege. Low rank matrix recovery from rank one measurements. Applied and Computational Harmonic Analysis, 42(1):88–116, 2017. 1 [LA24a] Yuhan Liu and Jayadev Acharya. Quantum state testing with restricted measurements. CoRR, abs/2408.17439, 2024. 1.2, 3.1, 3.2 [LA24b] Yuhan Liu and Jayadev Acharya. The role of randomness in quantum state certifi- cation with unentangled measurements. In Shipra Agrawal and Aaron Roth, editors, Proceedings of "
+   }
+  ]
+ },
+ {
+  "id": "2026-0106",
+  "title": "Average-case quantum complexity from glassiness",
+  "hits": [
+   {
+    "term": "generative",
+    "context": "temperature Langevin dynamics for pure spherical spin glasses, Communications on Pure and Applied Mathematics 77, 4065 (2024). [86] G. Lindblad, On the generators of quantum dynamical semigroups, Communications in mathematical physics 48, 119 (1976). [87] E. R. Anschuetz, Critical points in quantum generative models, in International Conference on Learning Representations, edited by K. Hofmann, A. Rush, Y. Liu, C. Finn, Y. Choi, and M. Deisenroth (OpenReview, 2022). [88] E. R. Anschuetz and B. T. Kiani, Quantum variational algorithms are swamped with traps, Nat. Commun. 13, 7760 (2022). [89] E. R. Anschuetz, A unified theory of quantum neural network l"
+   }
+  ]
+ },
+ {
+  "id": "2026-0107",
+  "title": "Less is More: On Copy Complexity in Quantum Cryptography",
+  "hits": [
+   {
+    "term": "generative",
+    "context": "sions on designing multi-copy secure public-key quantum money schemes. PA is supported by the National Science Foundation under the grants FET-2329938, CAREER-2341004 and, FET-2530160. EG is supported by the National Science Foundation Graduate Research Fellowship Program. We acknowledge the use of generative AI tools for improving the presentation quality of the paper. However, they were not used for deriving any results in this paper. References [Aar09] Scott Aaronson. Quantum copy-protection and quantum money. In Proceedings of the 24th Annual IEEE Conference on Computational Complexity, pages 229–242. IEEE, 2009. [Aar18] Scott Aaronson. Shadow tomo"
+   }
+  ]
+ },
+ {
+  "id": "2026-0111",
+  "title": "Quantum matrix arithmetics with Hamiltonian evolution",
+  "hits": [
+   {
+    "term": "Kimi",
+    "context": "38. (Cited on page 82). [81] Oumarou Oumarou, Maximilian Scheurer, Robert M. Parrish, Edward G. Hohenstein, and Christian Gogolin, Accelerating quantum computations of chemistry through regularized com- pressed double factorization, Quantum 8 (2024), 1371, arXiv:2212.07957. (Cited on page 14). [82] Kimin Park, Petr Marek, and Radim Filip, Qubit-mediated deterministic nonlinear gates for quantum oscillators, Scientific Reports 7 (2017), no. 1, 11536. (Cited on page 7). [83] Bo Peng and Karol Kowalski, Highly efficient and scalable compound decomposition of two- electron integral tensor and its application in coupled cluster calculations, Journal o"
+   }
+  ]
+ },
+ {
+  "id": "2026-0112",
+  "title": "The Complexity of Thermalization in Finite Quantum Systems",
+  "hits": [
+   {
+    "term": "GPT",
+    "context": " used to yield results on the 29 hardness of thermalization but with smaller local dimension. Acknowledgements We thank Brayden Ware, Alex Schuckert, Andrew Childs, Alexey Gorshkov, Alvaro Alhambra, Stephen Piddock, Sevag Gharibian, Greeshma Oruganti and Joe Iosue for helpful discussions. We thank GPT-5 for suggesting the proof of Lemma 6.7 and for helpful discussions. DD acknowledges support by the NSF GRFP under Grant No. DGE-1840340 and an LPS Quantum Graduate Fellowship. T.C.M. and D.D. were supported in part by the DoE ASCR Quantum Testbed Pathfinder program (awards No. DE-SC0019040 and No. DE-SC0024220). D.D. was also supported in part by"
+   }
+  ]
+ },
+ {
+  "id": "2026-0114",
+  "title": "A New Quantum Linear System Algorithm Beyond the Condition Number and Its Application to Solving Multivariate Polynomial Systems",
+  "hits": [
+   {
+    "term": "AI",
+    "context": "ndom graph models, the overlap gap property [Gam21] is known to preclude local algorithms from finding the planted set. Whether our instance-dependent quantum algorithm can succeed in regimes where classical algorithms are blocked by the overlap gap property remains an intriguing open question. 26 AI Disclosure. We used ChatGPT and Claude to improve the clarity of the writing, provide editorial feedback, and check the internal consistency of the manuscript. The tool did not materially affect the scientific content, technical arguments, results, or conclusions. The authors independently reviewed and verified all content, including the reference"
+   }
+  ]
+ },
+ {
+  "id": "2026-0115",
+  "title": "Quantum algorithms for Uhlmann transformation",
+  "hits": [
+   {
+    "term": "Claude",
+    "context": " of Informatics, University of Edinburgh, Edinburgh, U.K. R.T. acknowledges the support of JST CREST Grant Number JPMJCR23I3, JSPS KAKENHI Grant Numbers JP24K16975 and JP25K00924, and MEXT KAKENHI Grant-in-Aid for Transformative Research Areas (A) “Extreme Universe” Grant Number JP24H00943. We used Claude Opus 5.5 (Anthropic) and GPT-6 Astra (OpenAI) to assist with checking derivations and proofs, sug- gesting arguments for some of the proofs, revising the text for clarity, and searching the literature. All AI-assisted con- tent was directed and verified by the authors, who take full responsibility for the content of this paper. [1] A. Uhlmann, The"
+   },
+   {
+    "term": "Anthropic",
+    "context": "University of Edinburgh, Edinburgh, U.K. R.T. acknowledges the support of JST CREST Grant Number JPMJCR23I3, JSPS KAKENHI Grant Numbers JP24K16975 and JP25K00924, and MEXT KAKENHI Grant-in-Aid for Transformative Research Areas (A) “Extreme Universe” Grant Number JP24H00943. We used Claude Opus 5.5 (Anthropic) and GPT-6 Astra (OpenAI) to assist with checking derivations and proofs, sug- gesting arguments for some of the proofs, revising the text for clarity, and searching the literature. All AI-assisted con- tent was directed and verified by the authors, who take full responsibility for the content of this paper. [1] A. Uhlmann, The “transition probabi"
+   }
+  ]
+ },
+ {
+  "id": "2026-0117",
+  "title": "Efficient Quantum Hermite Transform",
+  "hits": [
+   {
+    "term": "Harmonic",
+    "context": ". Then, we can choose M = Θ(N log N) such that the evolution operator e−iHt can be simulated within error O(exp(−N/10)) in the subspace spanned by the first N eigenvectors of H using O(log2 N) gates. Note that we don’t lose any generality due to the condition t ∈[−π, π] since the eigenvalues of the Harmonic oscillator are of the form n+1/2 with integer n, and hence e−iH(t+2π) = −e−iHt. Since ∥H∥= Θ(M) and N = poly(M), Theorem 1 shows that exponential fast-forwarding of the QHO is possible. This result significantly improves over prior art [Som16], where a quantum algorithm for simulating e−iHt of complexity ∼exp \u0000√log N \u0001 was given, only describing a"
+   },
+   {
+    "term": "AI",
+    "context": "hile being hard for classical computers? • Can other quantum systems be fast forwarded using the QHT? Acknowledgements We thank Scott Aaronson, Robbie King, Daniel Rockmore, Troy Sewell, and Sophia Simon for helpful discussions. S. Jain was partially supported by a Berkeley CIQC grant and an Amazon AI Fellowship. VI is supported by an NSF Graduate Research Fellowship. NB is supported by the DOE Office of Science-ASCR, in particular the grant Novel Quantum Algorithms from Fast Classical Transforms. A Factorization of the QHO evolution operator In this appendix we prove Theorem 3. Theorem 3 (Factorization of the QHO evolution [QA07]). The evoluti"
+   }
+  ]
+ },
+ {
+  "id": "2026-0118",
+  "title": "Fast-forwardable Lindbladians imply quantum phase estimation",
+  "hits": [
+   {
+    "term": "Artificial Intelligence",
+    "context": "emical Laboratories, 80 St. George Street, ON M5S 3H6, Toronto, Canada 6Acceleration Consortium, 700 University Ave., M7A 2S4, Toronto, Canada 7Department of Computer Science, University of Toronto, Sandford Fleming Building, 10 King’s College Road, ON M5S 3G4, Toronto, Canada 8Vector Institute for Artificial Intelligence, 661 University Ave. Suite 710, ON M5G 1M1, Toronto, Canada 9Department of Materials Science & Engineering, University of Toronto, 184 College St., M5S 3E4, Toronto, Canada 10Department of Chemical Engineering & Applied Chemistry, University of Toronto, 200 College St. ON M5S 3E5, Toronto, Canada 11Senior Fellow, Canadian Institute for Advanced Re"
+   }
+  ]
+ },
+ {
+  "id": "2026-0121",
+  "title": "Layer codes as partially self-correcting quantum memories",
+  "hits": [
+   {
+    "term": "GPT2",
+    "context": "et L be the layer code family defined with quantum Tanner code input C, which has param- eters [[Θ(L3), Θ(L), Θ(L2)]]. There exists a constant c > 0 such that all errors with energy barrier ∆(e) ≤cL are correctable by the concatenated decoder (using the potential function decoder of the input code [GPT23]). 22 Proof. Let w = O(1) be the maximum sparsity of the quantum Tanner code. Let e0 be an initial error of energy barrier ∆(e0). We may without loss of generality assume that e is an Z-type error, with X-type errors treated analogously. Suppose that e0 has δ0 total excitations. Note that δ0 ≤∆(e0) by assumption. Running the concatenated decoder"
+   },
+   {
+    "term": "GPT2",
+    "context": "if ∆(e0) ≤cL. From Lemma C.3, we find ∆(e′ 2) ≤w2 2 ∆(e2) ≤w2 2 (∆(e0) + δ2) ≤2w5∆(e0), (C8) where the penultimate inequality relates ∆(e2) and ∆(e0) by the fact that at most δ2 excitations are produced on the path between them. By the soundness of the quantum Tanner code (see Corollary 14 of Ref. [GPT23]), there exists a constant c′ > 0 such that ∆(e′ 2) ≤c′L implies the correctability of e′ 2 (indeed, any Pauli path ending on e′ 2 must then consist of correctable operators). Taking c = c′/(2w5) gives the desired constant. Since the concatenated decoder is guaranteed to succeed provided the input decoder succeeds, this implies that the concatena"
+   },
+   {
+    "term": "GPT2",
+    "context": ".522979. [Gla63] Roy J. Glauber. Time-dependent statistics of the ising model. Journal of Mathematical Physics, 4(2):294–307, 02 1963. doi:10.1063/1.1703954. [Got97] Daniel Gottesman. Stabilizer codes and quantum error correction. arXiv:quant-ph/9705052, 1997. doi: 10.48550/arXiv.quant-ph/9705052. [GPT23] Shouzhen Gu, Christopher A. Pattison, and Eugene Tang. An efficient decoder for a linear distance quantum LDPC code. In Proceedings of the 55th Annual ACM Symposium on Theory of Computing, STOC 2023, page 919–932, New York, NY, USA, 2023. Association for Computing Machinery. doi:10.1145/3564246.3585169. [Haa11] Jeongwan Haah. Local stabilizer co"
+   }
+  ]
+ },
+ {
+  "id": "2026-0129",
+  "title": "Haar random codes attain the quantum Hamming bound, approximately",
+  "hits": [
+   {
+    "term": "Claude",
+    "context": "nnual International Cryptology Conference, pages 404–433, 2024. [BGG24] Thiago Bergamaschi, Louis Golowich, and Sam Gunn. Approaching the quantum singleton bound with approximate error correction. In Proceedings of the 56th Annual ACM Symposium on Theory of Computing, pages 1507–1516, 2024. [CGS05] Claude Cr´epeau, Daniel Gottesman, and Adam Smith. Approximate quantum error-correcting codes and secret sharing schemes. In Proceedings of the 24th Annual International Cryptology Conference, pages 285–301, 2005. [HP07] Patrick Hayden and John Preskill. Black holes as mirrors: quantum information in random subsystems. Journal of high energy physics, 200"
+   },
+   {
+    "term": "Claude",
+    "context": "Andreas Winter. Singleton bounds for entanglement-assisted classical and quantum error correcting codes. IEEE Transactions on Information Theory, 69(9):5857–5868, 2023. [NY23] Ashwin Nayak and Henry Yuen. Rigidity of superdense coding. ACM Transactions on Quantum Computing, 4(4):1–39, 2023. [Sha48] Claude Shannon. A mathematical theory of communication. The Bell system technical journal, 27(3):379–423, 1948. [Sho18] Peter Shor. Lecture on quantum error correction. Found at https://windowsontheory.org/2018/ 12/07/quantum-error-correction/, 2018. [Smi06] Graeme Stewart Baird Smith. Upper and lower bounds on quantum codes. PhD thesis, California Insti"
+   }
+  ]
+ },
+ {
+  "id": "2026-0131",
+  "title": "Quantum Relative Entropy Decay Composition Yields Shallow, Unstructured k-Designs",
+  "hits": [
+   {
+    "term": "ChatGPT",
+    "context": "editzky for helpful feedback on an early version of some results and Nick Hunter-Jones for helpful conversations during a visit to the University of Texas at Austin. I thank Shivan Mittal for pointing out an erroneous proof step in a previous version. I thank Angela Capel for noting reference [42]. ChatGPT Pro versions 5.5 and 5.6 Sol were used to inspire Lemmas A.1 and A.3, which appear in the Supplementary Information. These tools were used to suggest simplified bounds on the quantities of interest and ideas for proof, but the proofs are the work of the author. The AI tools were also used to suggest corrections in editing and revision. No facts, e"
+   }
+  ]
+ },
+ {
+  "id": "2026-0132",
+  "title": "Average-Case Hardness and Reducibility of Decoding Quantum Stabilizer Codes",
+  "hits": [
+   {
+    "term": "Artificial Intelligence",
+    "context": "The Learning Stabilizers with Noise problem Alexander Poremba*1,2, Yihui Quek†1, and Peter Shor‡1 1Department of Mathematics, Massachusetts Institute of Technology 2Computer Science & Artificial Intelligence Laboratory (CSAIL), Massachusetts Institute of Technology Abstract Random classical codes have good error correcting properties, and yet they are noto- riously hard to decode in practice. Despite many decades of extensive study, the fastest known algorithms still run in exponential time. The Learning Parity with Noise (LPN) prob- lem, which can be"
+   }
+  ]
+ },
+ {
+  "id": "2026-0133",
+  "title": "Nonlocality of Quantum States Can be Transitive",
+  "hits": [
+   {
+    "term": "Harmonic",
+    "context": "ify a simpler example of steering transitivity. Before giving this simpler example, we shall ﬁrst recall the following Lemma from [84] (see also Section III A of [48]), which we also provide a proof below for ease of reference. Lemma 4 (Sufﬁciency for steerability [84]). Let Hd := Pd n=1 1 n be the Harmonic series. Any state ρ acting on Cd ⊗Cd and having a fully-entangled fraction (FEF) Fρ > Fsteer d := d+1 d2 Hd −1 d is steerable. Proof. Let us start by noting that the isotropic state of Eq. (D2) is also commonly written as ρiso,d(p) = p|Φd⟩⟨Φd| + (1 −p)Id2 d2 . (F1) Moreover, ρiso,d(p) is known [71, 85] to be steerable via pro- jective measurements"
+   }
+  ]
+ },
+ {
+  "id": "2026-0138",
+  "title": "Breaking the Treewidth Barrier in Quantum Circuit Simulation with Decision Diagrams",
+  "hits": [
+   {
+    "term": "artificial intelligence",
+    "context": "nDD can be competitive in practice because a good linear ordering may be easier to find than a rank-decomposition narrow enough to offset the cost of the joins. Weighted model counting has been applied to circuit simulation55, expressions in Dirac notation56, and path-sum equivalence checking57. In artificial intelligence, partition functions play a central role in probabilistic inference on graphical models58, and inference in Bayesian networks can be reduced to weighted model counting30. In quantum error correction, partition functions determine the relative likelihoods of logical error classes59. More recently, quadratic SOPs and weighted model counting have bee"
+   },
+   {
+    "term": "Artificial Intelligence",
+    "context": "1). 29. Korhonen, T. & Lokshtanov, D. An improved parameterized algorithm for treewidth. In Proceedings of the 55th Annual ACM Symposium on Theory of Computing, 528–541 (Association for Computing Machinery, 2023). 30. Chavira, M. & Darwiche, A. On probabilistic inference by weighted model counting. Artificial Intelligence 172, 772–799 (2008). 31. Kimmig, A., Van den Broeck, G. & De Raedt, L. Algebraic model counting. Journal of Applied Logic 22, 46–62 (2017). 32. Kschischang, F. R., Frey, B. J. & Loeliger, H.-A. Factor graphs and the sum-product algorithm. IEEE Transactions on Information Theory 47, 498–519 (2001). 33. Nielsen, M. A. & Chuang, I. L. Quantum Computa"
+   }
+  ]
+ }
+]

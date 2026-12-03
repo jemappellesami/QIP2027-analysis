@@ -112,9 +112,18 @@ def main(limit=None):
     manual = read_json(OVERRIDES / "arxiv_ids.json", {}) or {}
     done = {r["id"]: r for r in read_jsonl(OUT)}
     # a manual id always wins: drop cached rows that disagree
-    for pid, aid in manual.items():
-        if pid in done and done[pid].get("arxiv_id") != aid:
+    # value "none" = checked by hand, the paper is not on arXiv (or no version could be confirmed)
+    # an entry may also be {"id": "...", "extra": ["..."], "confidence": "medium"} (merged talks; hand-checked but uncertain)
+    none = {pid for pid, aid in manual.items() if aid == "none"}
+    full = {pid: (aid if isinstance(aid, dict) else {"id": aid}) for pid, aid in manual.items() if aid != "none"}
+    manual = {pid: [e["id"]] + list(e.get("extra", [])) for pid, e in full.items()}
+    mconf = {pid: ("manual-medium" if e.get("confidence") == "medium" else "manual") for pid, e in full.items()}
+    for pid, ids in manual.items():
+        d = done.get(pid)
+        if d and (d.get("arxiv_id") != ids[0] or d.get("match_confidence") != mconf[pid] or [e["arxiv_id"] for e in d.get("arxiv_extra", [])] != ids[1:]):
             del done[pid]
+    for pid in none:
+        done[pid] = {"id": pid, "arxiv_id": None, "match_confidence": "unmatched", "arxiv_extra": [], "checked_by_hand": True}
     write_jsonl(OUT, list(done.values()))
     todo = [p for p in papers if p["id"] not in done]
     if limit:
@@ -122,7 +131,7 @@ def main(limit=None):
     # --- papers with known ids (2027 listing links, manual overrides): batch by id_list
     known = {}
     for p in todo:
-        ids = [manual[p["id"]]] if manual.get(p["id"]) else p.get("arxiv_links") or []
+        ids = manual.get(p["id"]) or p.get("arxiv_links") or []
         if ids:
             known[p["id"]] = ids
     allids = sorted({i for ids in known.values() for i in ids})
@@ -137,7 +146,7 @@ def main(limit=None):
             if ids[0] not in meta:
                 print("!! missing metadata", p["id"], ids[0]); continue
             row = {"id": p["id"], **meta[ids[0]],
-                   "match_confidence": "manual" if manual.get(p["id"]) else "listed",
+                   "match_confidence": mconf[p["id"]] if manual.get(p["id"]) else "listed",
                    "arxiv_extra": [{k: meta[i][k] for k in ("arxiv_id", "arxiv_version", "arxiv_date", "arxiv_title")} for i in ids[1:] if i in meta]}
             append_jsonl(OUT, row)
     # --- search for the rest

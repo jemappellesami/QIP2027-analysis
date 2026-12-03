@@ -105,6 +105,9 @@ def parse_2026():
                 if m:
                     award = m.group(1).strip()
                     rest = rest.replace(m.group(0), "").strip()
+                if ": " in rest:  # a subtitle after the underlined part: "<u>Title</u>: subtitle: authors"
+                    sub, rest = rest.rsplit(": ", 1)
+                    title = f"{title}: {sub.strip()}"
                 group.append({
                     "id": f"2026-{seq:04d}", "year": 2026, "sub_no": seq, "title": title,
                     "authors": [{"name": a, "aff_raw": ""} for a in split_authors_plain(rest)],

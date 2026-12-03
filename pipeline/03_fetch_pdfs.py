@@ -30,7 +30,12 @@ def fetch(aid, v):
         p.write_bytes(r.content)
     try:
         doc = pymupdf.open(p)
-        pages = [pg.get_text() for pg in doc]
+        pages = []
+        for pg in doc:
+            try:
+                pages.append(pg.get_text())
+            except Exception:
+                pages.append("")   # a single damaged page (usually a figure) must not lose the paper
     except Exception as e:
         return f"unreadable:{type(e).__name__}", 0, 0
     s = "\f".join(pages)

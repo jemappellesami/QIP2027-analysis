@@ -58,7 +58,9 @@
   "names": [
    "Hon Hai Technology Group (Foxconn)",
    "Hon Hai Research Institute",
-   "Foxconn"
+   "Foxconn",
+   "Hon Hai (Foxconn)",
+   "Hon Hai (Foxconn) Quantum Computing Center"
   ],
   "manual": {
    "id": "m-hon-hai",
@@ -75,7 +77,8 @@
  {
   "names": [
    "Institute for Quantum Optics and Quantum Information (IQOQI) Vienna",
-   "IQOQI Vienna"
+   "IQOQI Vienna",
+   "Institute for Quantum Optics and Quantum Information Vienna"
   ],
   "manual": {
    "id": "m-iqoqi-vienna",
@@ -257,5 +260,180 @@
    "École Normale Supérieure - PSL"
   ],
   "ror": "05a0dhs15"
+ },
+ {
+  "names": [
+   "University of Texas at Austin"
+  ],
+  "ror": "00hj54h04"
+ },
+ {
+  "names": [
+   "Universität Tübingen"
+  ],
+  "ror": "03a1kwz48"
+ },
+ {
+  "names": [
+   "NTT Corporation"
+  ],
+  "ror": "00berct97"
+ },
+ {
+  "names": [
+   "Fraunhofer Heinrich Hertz Institute"
+  ],
+  "ror": "02tbr6331"
+ },
+ {
+  "names": [
+   "PSL University"
+  ],
+  "ror": "013cjyk83"
+ },
+ {
+  "names": [
+   "Institute for Quantum Optics and Quantum Information of the Austrian Academy of Sciences"
+  ],
+  "manual": {
+   "id": "m-iqoqi-innsbruck",
+   "canonical_name": "IQOQI Innsbruck (Austrian Academy of Sciences)",
+   "city": "Innsbruck",
+   "state": null,
+   "country": "Austria",
+   "country_code": "AT",
+   "continent": "Europe",
+   "lat": 47.264,
+   "lon": 11.343
+  }
+ },
+ {
+  "names": [
+   "NTT Research"
+  ],
+  "manual": {
+   "id": "m-ntt-research",
+   "canonical_name": "NTT Research",
+   "city": "Sunnyvale",
+   "state": "California",
+   "country": "United States",
+   "country_code": "US",
+   "continent": "North America",
+   "lat": 37.37,
+   "lon": -122.03
+  }
+ },
+ {
+  "names": [
+   "Phasecraft"
+  ],
+  "manual": {
+   "id": "m-phasecraft",
+   "canonical_name": "Phasecraft",
+   "city": "Bristol",
+   "state": null,
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "continent": "Europe",
+   "lat": 51.455,
+   "lon": -2.59
+  }
+ },
+ {
+  "names": [
+   "Breuqmann Ltd"
+  ],
+  "manual": {
+   "id": "m-breuqmann",
+   "canonical_name": "Breuqmann Ltd",
+   "city": "Bristol",
+   "state": null,
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "continent": "Europe",
+   "lat": 51.455,
+   "lon": -2.59
+  }
+ },
+ {
+  "names": [
+   "Quantum Motion"
+  ],
+  "manual": {
+   "id": "m-quantum-motion",
+   "canonical_name": "Quantum Motion",
+   "city": "London",
+   "state": null,
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "continent": "Europe",
+   "lat": 51.53,
+   "lon": -0.12
+  }
+ },
+ {
+  "names": [
+   "Quantum Simulation Technologies Inc."
+  ],
+  "manual": {
+   "id": "m-qsimulate",
+   "canonical_name": "Quantum Simulation Technologies (QSimulate)",
+   "city": "Boston",
+   "state": "Massachusetts",
+   "country": "United States",
+   "country_code": "US",
+   "continent": "North America",
+   "lat": 42.36,
+   "lon": -71.06
+  }
+ },
+ {
+  "names": [
+   "Zhongguancun Laboratory"
+  ],
+  "manual": {
+   "id": "m-zgc-lab",
+   "canonical_name": "Zhongguancun Laboratory",
+   "city": "Beijing",
+   "state": null,
+   "country": "China",
+   "country_code": "CN",
+   "continent": "Asia",
+   "lat": 40.0,
+   "lon": 116.3
+  }
+ },
+ {
+  "names": [
+   "Mines Paris"
+  ],
+  "manual": {
+   "id": "m-mines-paris",
+   "canonical_name": "Mines Paris - PSL",
+   "city": "Paris",
+   "state": null,
+   "country": "France",
+   "country_code": "FR",
+   "continent": "Europe",
+   "lat": 48.845,
+   "lon": 2.34
+  }
+ },
+ {
+  "names": [
+   "Vector Institute for Artificial Intelligence",
+   "Vector Institute"
+  ],
+  "manual": {
+   "id": "m-vector-institute",
+   "canonical_name": "Vector Institute",
+   "city": "Toronto",
+   "state": "Ontario",
+   "country": "Canada",
+   "country_code": "CA",
+   "continent": "North America",
+   "lat": 43.66,
+   "lon": -79.39
+  }
  }
 ]

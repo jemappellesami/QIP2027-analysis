@@ -1,0 +1,434 @@
+[
+ {
+  "id": "2025-X001",
+  "qip_title": "Logical computation demonstrated with a neutral atom quantum processor",
+  "qip_authors": [
+   "Ben Reichardt"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2025-0075",
+  "qip_title": "Reducing the Number of Qubits in Quantum Factoring",
+  "qip_authors": [
+   "Clémence Chevignard",
+   "Pierre-Alain Fouque",
+   "André Schrottenloher"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2025-0458",
+  "qip_title": "A solution of the generalised quantum Stein’s lemma",
+  "qip_authors": [
+   "Ludovico Lami"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2510.06340",
+   "title": "Generalised quantum Sanov theorem revisited",
+   "authors": [
+    "Ludovico Lami"
+   ]
+  }
+ },
+ {
+  "id": "2025-0026",
+  "qip_title": "Computable entanglement cost",
+  "qip_authors": [
+   "Ludovico Lami",
+   "Francesco Anna Mele",
+   "Bartosz Regula"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2405.09613",
+   "title": "Computable entanglement cost under positive partial transpose operations",
+   "authors": [
+    "Ludovico Lami",
+    "Francesco Anna Mele",
+    "Bartosz Regula"
+   ]
+  }
+ },
+ {
+  "id": "2025-0313",
+  "qip_title": "Low-Overhead QLDPC Surgery for Logical Measurements",
+  "qip_authors": [
+   "Andrew W. Cross",
+   "Zhiyang He",
+   "Patrick Rall",
+   "Dominic J. Williamson",
+   "Ted Yoder"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2407.18393",
+   "title": "Improved QLDPC Surgery: Logical Measurements and Bridging Codes",
+   "authors": [
+    "Andrew W. Cross",
+    "Zhiyang He",
+    "Patrick J. Rall",
+    "Theodore J. Yoder"
+   ]
+  }
+ },
+ {
+  "id": "2025-0050",
+  "qip_title": "Automatic generation of classical invariants of quantum programs",
+  "qip_authors": [
+   "Matthew Amy",
+   "Joseph Lunderville"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2025-0123",
+  "qip_title": "Optimal Compression of Quantum Shallow-circuit States",
+  "qip_authors": [
+   "Yuxiang Yang"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2025-0176",
+  "qip_title": "Resolution of Holevo’s Conjecture on the Reliability Function of Classical-Quantum Channels",
+  "qip_authors": [
+   "Joseph M. Renes",
+   "Ke Li",
+   "Dong Yang"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2025-0204",
+  "qip_title": "Simulability and exact results in a class of exotic highly entangled ground states",
+  "qip_authors": [
+   "Varun Menon",
+   "Andi Gu",
+   "Ramis Movassagh"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2025-0208",
+  "qip_title": "Quantum Advantage from Gibbs Sampling at Finite Temperatures",
+  "qip_authors": [
+   "Thiago Bergamaschi",
+   "Chi-Fang Chen",
+   "Yunchao Liu",
+   "Joel Rajakumar",
+   "James Watson"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2025-0280",
+  "qip_title": "Exponentially Improved Product Formulae using Extrapolation",
+  "qip_authors": [
+   "Jacob Watkins",
+   "James Watson",
+   "Gumaro Rendon",
+   "Nathan Wiebe"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2025-0325",
+  "qip_title": "Theory of Symmetric Quantum Circuits",
+  "qip_authors": [
+   "Austin Hulse",
+   "Hanqing Liu",
+   "Iman Marvian"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2408.14463",
+   "title": "Unitary Designs from Random Symmetric Quantum Circuits",
+   "authors": [
+    "Hanqing Liu",
+    "Austin Hulse",
+    "Iman Marvian"
+   ]
+  }
+ },
+ {
+  "id": "2025-0333",
+  "qip_title": "Analytical lower bound on the number of queries to a black-box unitary operation in deterministic exact transformations of unknown unitary operations",
+  "qip_authors": [
+   "Tatsuki Odake",
+   "Satoshi Yoshida",
+   "Mio Murao"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2405.07625",
+   "title": "Analytical Lower Bound on Query Complexity for Transformations of Unknown Unitary Operations",
+   "authors": [
+    "Tatsuki Odake",
+    "Satoshi Yoshida",
+    "Mio Murao"
+   ]
+  }
+ },
+ {
+  "id": "2025-0354",
+  "qip_title": "Spontaneous Symmetry Breaking in Open Quantum Systems",
+  "qip_authors": [
+   "Jianhao Zhang",
+   "Chong Wang",
+   "Meng Cheng",
+   "Zhen Bi",
+   "Ruochen Ma",
+   "Leonardo A. Lessa",
+   "Yichen Xu",
+   "Cenke Xu"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2025-0415",
+  "qip_title": "The Magic in Qudit Shadow Estimation based on the Clifford Group",
+  "qip_authors": [
+   "Chengsi Mao",
+   "Changhao Yi",
+   "Huangjun Zhu"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2025-0424",
+  "qip_title": "Unitary Schur sampling with applications in state tomography",
+  "qip_authors": [
+   "Enrique Cervero-Martin",
+   "Yanglin Hu",
+   "Laura Mančinska",
+   "Marco Tomamichel",
+   "Elias Theil"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2025-0461",
+  "qip_title": "The benefits and costs of quantum error correction with erasure qubits",
+  "qip_authors": [
+   "Shouzhen Gu",
+   "Yotam Vaknin",
+   "Alex Retzker",
+   "Aleksander Kubica"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2408.00829",
+   "title": "Optimizing quantum error correction protocols with erasure qubits",
+   "authors": [
+    "Shouzhen Gu",
+    "Yotam Vaknin",
+    "Alex Retzker",
+    "Aleksander Kubica"
+   ]
+  }
+ },
+ {
+  "id": "2025-0475",
+  "qip_title": "Information transmission under Markovian noise",
+  "qip_authors": [
+   "Nilanjana Datta",
+   "Omar Fawzi",
+   "Mizanur Rahaman",
+   "Satvik Singh",
+   "Mostafa Taheri"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2409.17743",
+   "title": "Information transmission under Markovian noise",
+   "authors": [
+    "Satvik Singh",
+    "Nilanjana Datta"
+   ]
+  }
+ },
+ {
+  "id": "2025-0500",
+  "qip_title": "Founding Quantum Cryptography on Quantum Advantage",
+  "qip_authors": [
+   "Dakshita Khurana",
+   "Kabir Tomer"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2409.15248",
+   "title": "Founding Quantum Cryptography on Quantum Advantage, or, Towards Cryptography from $\\mathsf{\\#P}$-Hardness",
+   "authors": [
+    "Dakshita Khurana",
+    "Kabir Tomer"
+   ]
+  }
+ },
+ {
+  "id": "2025-0514",
+  "qip_title": "Rapid mixing, partition function estimation and universal quantum computation with dissipative quantum Gibbs sampling",
+  "qip_authors": [
+   "Cambyse Rouze",
+   "Daniel Stilck Franca",
+   "Alvaro Alhambra"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2403.12691",
+   "title": "Efficient thermalization and universal quantum computing with quantum Gibbs samplers",
+   "authors": [
+    "Cambyse Rouzé",
+    "Daniel Stilck França",
+    "Álvaro M. Alhambra"
+   ]
+  }
+ },
+ {
+  "id": "2025-0528",
+  "qip_title": "Learning and testing quantum states of fermionic systems",
+  "qip_authors": [
+   "Lennart Bittel",
+   "Jens Eisert",
+   "Yaroslav Herasymenko",
+   "Lorenzo Leone",
+   "Antonio Anna Mele"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2025-0553",
+  "qip_title": "A polynomial method for (pseudo-)random unitaries",
+  "qip_authors": [
+   "Adam Bouland",
+   "Fernando G. S. L. Brandao",
+   "Chi-Fang Chen",
+   "Jordan Docter",
+   "Jorge Garza Vargas",
+   "Ramon van Handel",
+   "Patrick Hayden",
+   "Joel Tropp",
+   "Michelle Xu"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2025-0582",
+  "qip_title": "Channel Simulation: Tight meta converse for error and strong converse exponents",
+  "qip_authors": [
+   "Mario Berta",
+   "Michael X. Cao",
+   "Hao-Chung Cheng",
+   "Omar Fawzi",
+   "Aadil Oufkir",
+   "Yongsheng Yao"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2025-0618",
+  "qip_title": "Quantum Space-Time Trade-Offs for Sponge Inversion",
+  "qip_authors": [
+   "Joseph Carolan",
+   "Alexander Poremba",
+   "Mark Zhandry"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2025-0642",
+  "qip_title": "Quantum algorithms for linear differential equations and eigenvalue transformations via linear combination of Hamiltonian simulation",
+  "qip_authors": [
+   "Dong An",
+   "Andrew Childs",
+   "Lin Lin",
+   "Lexing Ying"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2411.04010",
+   "title": "Laplace transform based quantum eigenvalue transformation via linear combination of Hamiltonian simulation",
+   "authors": [
+    "Dong An",
+    "Andrew M. Childs",
+    "Lin Lin",
+    "Lexing Ying"
+   ]
+  }
+ },
+ {
+  "id": "2025-0653",
+  "qip_title": "Tomography of bosonic systems and optimal estimates of the trace distance between Gaussian states",
+  "qip_authors": [
+   "Lennart Bittel",
+   "Jens Eisert",
+   "Vittorio Giovannetti",
+   "Ludovico Lami",
+   "Lorenzo Leone",
+   "Antonio Anna Mele",
+   "Francesco Anna Mele",
+   "Salvatore Francesco Emanuele Oliviero",
+   "Salvatore Tirone"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2025-0671",
+  "qip_title": "Optimal state learning with any amount of entanglement",
+  "qip_authors": [
+   "Sitan Chen",
+   "Jerry Li",
+   "Allen Liu"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2025-0700",
+  "qip_title": "On the Computational Complexity of Schrödinger Operators",
+  "qip_authors": [
+   "Jiaqi Leng",
+   "Yizhou Liu",
+   "Xiaodi Wu",
+   "Yufan Zheng"
+  ],
+  "status": "unmatched",
+  "current_match": null
+ },
+ {
+  "id": "2025-0736",
+  "qip_title": "Constrained local Hamiltonians: quantum generalizations of classical problems",
+  "qip_authors": [
+   "Sankara Sai Chaithanya Rayudu",
+   "Ojas Parekh",
+   "Kevin Thompson"
+  ],
+  "status": "medium",
+  "current_match": {
+   "arxiv_id": "2409.04433",
+   "title": "Constrained local Hamiltonians: quantum generalizations of Vertex Cover",
+   "authors": [
+    "Ojas Parekh",
+    "Chaithanya Rayudu",
+    "Kevin Thompson"
+   ]
+  }
+ }
+]

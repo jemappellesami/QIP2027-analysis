@@ -1,0 +1,56 @@
+[
+ {
+  "id": "2026-0141",
+  "title": "Hardness of recognizing phases of matter",
+  "hits": [
+   {
+    "term": "AI",
+    "context": "Hardness of recognizing phases of matter Thomas Schuster*,1,2, Dominik Kufel*,3, Norman Y. Yao3, and Hsin-Yuan Huang1,2 1California Institute of Technology 2Google Quantum AI 3Harvard University March 19, 2026 Abstract We prove that recognizing the phase of matter of an unknown quantum state is quan- tum computationally hard. More precisely, we show that there exist quantum states for which the quantum computational resources of any phase-recognition algorithm must grow exponentially with the correlation range 𝜉, i.e. "
+   }
+  ]
+ },
+ {
+  "id": "2026-0146",
+  "title": "Quantitative Quantum Soundness for Bipartite Compiled Bell Games via the Sequential NPA Hierarchy",
+  "hits": [
+   {
+    "term": "ChatGPT",
+    "context": "and XX conceived the project. XX developed the original proof strategy, coordinated the project, and led the writing and revision of the manuscript. All authors contributed to developing and verifying the arguments. CP, MOR, SS, and LT also contributed to the writing and revisions. The authors used ChatGPT for English editing in the initial draft and for help during the final revision. Acknowledgments We thank Matilde Baroni, Dominik Leichtle, Ivan ˇSupi´c, Thomas Vidick, and Michael Walter for the helpful discussions. In addition, Connor Paddock and Simon Schmidt want to thank Alexander Kulpe, Giulio Malavolta, and Michael Walter for discussions ab"
+   }
+  ]
+ },
+ {
+  "id": "2026-0149",
+  "title": "Computational aspects of the trace norm contraction coefficient",
+  "hits": [
+   {
+    "term": "Claude",
+    "context": " Schmidt. Diophantine Approximation, volume 785 of Lecture Notes in Mathematics. Springer, Berlin, Germany, 1980. [28] Benjamin Schumacher and Michael D. Westmoreland. Sending classical information via noisy quantum channels. Physical Review A, 56(1):131–138, 1997. doi:10.1103/physreva.56.131. [29] Claude E. Shannon. A mathematical theory of communication. The Bell System Technical Journal, 27:379–423, 623–656, Jul./Oct. 1948. doi:10.1002/j.1538-7305.1948.tb01338.x. [30] Claude E. Shannon. The zero error capacity of a noisy channel. IRE Transactions on Information Theory, 2(3):8–19, September 1956. doi:10.1109/TIT.1956.1056798. [31] Satvik Singh, M"
+   }
+  ]
+ },
+ {
+  "id": "2026-0153",
+  "title": "Quantum Computational Entropies",
+  "hits": [
+   {
+    "term": "Claude",
+    "context": "tion-theory/9DC2CA59F45636D4F0F30D971B677623. [54] Joseph M. Renes. Quantum Information Theory: Concepts and Methods. De Gruyter Oldenbourg, Berlin, Boston, 2022. ISBN 978-3-11- 057025-0. doi: doi:10.1515/9783110570250. https://doi.org/10.1515/9783110570250. [55] Charles H Bennett, Gilles Brassard, Claude Crépeau, Richard Jozsa, Asher Peres, and William K Wootters. Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels. Physical review letters, 70(13):1895, 1993. [56] Charles H Bennett and Stephen J Wiesner. Communication via one-and two-particle operators on Einstein-Podolsky-Rosen states. Physical review lett"
+   },
+   {
+    "term": "Claude",
+    "context": "doi: 10.1145/1250790.1250873. URL https://doi.org/10.1145/1250790.1250873. [72] Richard Jozsa. Fidelity for Mixed Quantum States. Journal of Modern Optics, 41(12):2315–2323, 1994. doi: 10.1080/09500349414552171. URL https://doi.org/10.1080/09500349414552171. [73] Charles H Bennett, Gilles Brassard, Claude Crépeau, and Ueli M Maurer. Generalized privacy amplification. IEEE Transactions on Information theory, 41(6):1915–1923, 2002. [74] Benny Chor and Oded Goldreich. Unbiased bits from sources of weak randomness and probabilistic communication complexity. SIAM J. Comput., 17(2):230–261, April 1988. ISSN 0097-5397. doi: 10.1137/0217015. URL https://do"
+   }
+  ]
+ },
+ {
+  "id": "2026-0154",
+  "title": "Computational relative entropy",
+  "hits": [
+   {
+    "term": "Claude",
+    "context": " 6:020322, 2025. doi: 10.1103/prxquantum.6.020322. [53] Charles H. Bennett and Stephen J. Wiesner. Communi- cation via one- and two-particle operators on Einstein- Podolsky-Rosen states. Phys. Rev. Lett., 69:2881–2884, 1992. doi:10.1103/PhysRevLett.69.2881. [54] Charles H. Bennett, Gilles Brassard, Claude Cr´epeau, Richard Jozsa, Asher Peres, and William K. Wootters. Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels. Phys. Rev. Lett., 70:1895–1899, 1993. doi:10.1103/PhysRevLett.70.1895. [55] S. Pirandola, U. L. Andersen, L. Banchi, M. Berta, D. Bunandar, R. Colbeck, D. Englund, T. Gehring, C. Lupo, C. Otta"
+   }
+  ]
+ }
+]

@@ -1,6 +1,15 @@
 """Fixed taxonomies and scales. Single source of truth for agents, pipeline and site."""
 
-LABEL_MODEL = "claude-fable-5-2"
+LABEL_MODEL = "claude-fable-5-2"   # fields, finding tags, AI reading of 2027, arXiv match review
+# Which model did which labelling task (shown on the methodology page).
+TASK_MODELS = [
+    ("Fields and finding tags, all years (first and second rater)", "claude-fable-5-2"),
+    ("AI statements, QIP 2027 full reading (first and second rater)", "claude-fable-5-2"),
+    ("Splitting the QIP 2027 affiliation strings into institutions", "claude-fable-5-2"),
+    ("Hand review of uncertain arXiv matches, 2025 and 2026", "claude-fable-5-2"),
+    ("Affiliations from the first page of the paper, 2025 and 2026", "claude-sonnet-5-5"),
+    ("Review of AI keyword hits, 2025 and 2026", "claude-sonnet-5-5"),
+]
 
 FIELDS = [
     ("crypto", "Quantum cryptography",

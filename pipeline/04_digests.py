@@ -70,6 +70,11 @@ def affil(years, size=30):
                 extra = s[m.start(): m.start() + 2500]
             if len(pages) > 1 and len(first) < 1500:
                 first += "\n[page 2]\n" + pages[1][:2500]
+            # merged talks: the other arXiv papers of the talk carry the remaining authors
+            for t in ts[1:]:
+                s2 = read_text(t)
+                if s2:
+                    first += f"\n\n[first page of companion paper arXiv:{t['arxiv_id']}]\n" + s2.split("\f")[0][:4000]
             items.append({"id": p["id"], "listing_authors": [a["name"] for a in p["authors"]],
                           "arxiv_authors": arx[p["id"]].get("arxiv_authors", []),
                           "first_page_text": first, "affiliation_block_elsewhere": extra})

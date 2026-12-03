@@ -146,6 +146,8 @@ def main():
     write_json(MAP, insts, indent=1)
     write_json(INTERIM / "06_unresolved.json", unresolved, indent=1)
     print("institutions", len(insts), "new aliases", new, "unresolved", len(unresolved))
+    from pipeline import site_split
+    site_split.main()
 
 
 if __name__ == "__main__":

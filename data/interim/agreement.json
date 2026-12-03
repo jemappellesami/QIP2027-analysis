@@ -8,5 +8,21 @@
   "not_compared": 3,
   "notes": "Second rater was blind to the first rating and saw untruncated passages. 3 papers could not be compared because the passage builder found no passage for them. Of the 9 disagreements, 7 were between adjacent levels and were resolved to the lower level; in 2 the second rater's passages missed the statement (the first rater's quote was verified in the paper text) and the first rating stands.",
   "label": "AI level (2027)"
+ },
+ "field": {
+  "label": "Primary field (all years)",
+  "sample": "random 40 papers per year with an abstract",
+  "compared": 120,
+  "exact_agreement": 118,
+  "rate": 0.9833333333333333,
+  "notes": "120 of 120 agree when a match with the other rater's secondary field also counts"
+ },
+ "finding_tags": {
+  "label": "Finding tags, per tag decision (all years)",
+  "sample": "same 120 papers, 9 yes/no decisions each",
+  "compared": 1080,
+  "exact_agreement": 1053,
+  "rate": 0.975,
+  "notes": "identical tag sets on 95 of 120 papers; lowest per-tag agreement: framework 112/120, construction 116/120, upper_bound 117/120"
  }
 }

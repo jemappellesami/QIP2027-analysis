@@ -1,4 +1,4 @@
 {
-  "mode": "private",
-  "report_url": "mailto:REPLACE-ME@example.org?subject=QIP%20analysis%20correction"
+  "mode": "public",
+  "report_url": "https://github.com/jemappellesami/QIP2027-analysis/issues/new"
 }

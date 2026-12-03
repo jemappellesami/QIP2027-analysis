@@ -16,7 +16,7 @@ export type Institution = {
   country: string; country_code: string; continent: string; lat: number; lon: number;
 };
 export type Meta = {
-  generated: string; mode: "private" | "public"; report_url: string; label_model: string;
+  generated: string; mode: "private" | "public"; report_url: string; label_model: string; task_models?: { task: string; model: string }[];
   years: Record<string, { papers: number; talks: number; source: string; place: string; talk_types: Record<string, number>; matched: number; with_affiliations: number; classified: number; ai_rated: number; status: string }>;
   fields: { id: string; name: string; definition: string }[];
   finding_tags: { id: string; name: string; definition: string }[];

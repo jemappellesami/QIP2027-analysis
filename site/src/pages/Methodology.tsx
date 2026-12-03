@@ -58,7 +58,8 @@ export function Methodology() {
       <p>Regular expressions applied to the title, and separately to title plus abstract, case-insensitively (class names such as NP or QMA are matched case-sensitively). Shares are relative to each year’s number of papers.</p>
       <table className="tbl"><thead><tr><th>Family</th><th>Pattern</th></tr></thead><tbody>{m.keyword_families.map((k) => <tr key={k.id}><td style={{ whiteSpace: "nowrap" }}>{k.name}</td><td><code>{k.regex}</code></td></tr>)}</tbody></table>
       <h3>Model method</h3>
-      <p>Tags were assigned by the language model <code>{m.label_model}</code> (Anthropic), run as independent labelling agents that each received the same written definitions. A paper can carry several tags. The same model assigned the fields and read the papers for AI statements.</p>
+      <p>Tags were assigned by the language model <code>{m.label_model}</code> (Anthropic), run as independent labelling agents that each received the same written definitions. A paper can carry several tags. Cheaper models were used where the task is extraction rather than judgement:</p>
+      <table className="tbl"><thead><tr><th>Task</th><th>Model</th></tr></thead><tbody>{(m.task_models ?? []).map((t: any) => <tr key={t.task}><td>{t.task}</td><td><code>{t.model}</code></td></tr>)}</tbody></table>
       <dl>{m.finding_tags.map((f) => [<dt key={f.id}>{f.name}</dt>, <dd key={f.id + "d"}>{f.definition}</dd>])}</dl>
 
       <h2>How reliable are the labels</h2>

@@ -16,8 +16,8 @@ h1{font:600 70px/1.08 Fraunces,Georgia,serif;margin:0;max-width:980px;letter-spa
 </style></head><body>
 <div class="grid">${"<i></i>".repeat(20)}</div>
 <div class="top"><div class="q">Q</div>QIP accepted papers · 2025 – 2027</div>
-<h1>What is AI doing to fundamental research?</h1>
-<div class="bot"><b>546 papers, read and counted:</b> stated AI usage, kinds of result, fields, geography.<br>An independent, automated analysis with open data.</div>
+<h1>Quantum information research in the age of AI</h1>
+<div class="bot"><b>What 546 accepted QIP papers say</b> about AI usage, results, fields and geography.<br>An independent, automated analysis with open data.</div>
 </body></html>`;
 const b = await chromium.launch();
 const shot = async (html, w, h, path) => { const p = await b.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: 1 }); await p.setContent(html, { waitUntil: "networkidle" }); await p.evaluate(() => document.fonts.ready); await p.screenshot({ path }); await p.close(); console.log("wrote", path); };

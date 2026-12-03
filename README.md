@@ -1,4 +1,6 @@
-# QIP accepted papers, 2025 – 2027: an analysis
+# Quantum information research in the age of AI
+
+An analysis of the accepted papers of QIP 2025, 2026 and 2027.
 
 **Live site: https://jemappellesami.github.io/QIP2027-analysis/**
 

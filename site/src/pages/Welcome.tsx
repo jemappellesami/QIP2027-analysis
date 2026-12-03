@@ -26,8 +26,9 @@ export function Welcome() {
     <div className="welcome">
       <section className="hero">
         <div className="kicker">QIP 2025 · 2026 · 2027 — accepted papers</div>
-        <h1>How can a list of accepted papers show what AI is doing to fundamental research?</h1>
+        <h1>Quantum information research in the age of AI</h1>
         <p className="hero-lead">
+          How can a list of accepted papers show what AI is doing to fundamental research?
           QIP is the main yearly conference on the theory of quantum information. For its 2027 edition, authors were asked to say how AI contributed to their work.
           This site reads the {total} papers accepted over three editions and counts what can be counted: what the papers state about their use of AI,
           what kind of result they claim, which field they belong to and where they were written.

@@ -1,60 +1,89 @@
-# QIP 2025 – 2027: accepted papers, analysed
+# QIP accepted papers, 2025 – 2027: an analysis
 
-A static website and the data pipeline behind it. It looks at the accepted papers of QIP 2025, 2026 and 2027 from four angles: where the authors work, how much AI involvement the papers disclose, which fields they belong to, and what kind of result they claim.
+**Live site: https://jemappellesami.github.io/QIP2027-analysis/**
 
-- What was built, the headline findings and the data quality report: [REPORT.md](REPORT.md)
-- Choices made along the way: [DECISIONS.md](DECISIONS.md)
-- Method, as shown to readers: the "Methodology" page of the site
+How can a list of accepted papers show what AI is doing to fundamental research?
 
-## Quick start
+QIP is the main yearly conference on the theory of quantum information. For its 2027 edition, authors were asked to say how AI contributed to their work. This project reads the 546 papers accepted at QIP 2025, 2026 and 2027 and counts what can be counted:
+
+- **AI usage**: what each paper states about its own use of AI, on a scale from 0 (nothing stated) to 3 (AI found the central result), with the sentence quoted from the paper.
+- **Kind of result**: optimality, lower bounds, conjectures resolved, impossibility results, and how often each appears per year.
+- **Fields**: cryptography, error correction, complexity, learning, many-body physics and others.
+- **Geography**: institutions, cities, US states and countries, on an interactive globe.
+
+It is an independent, automated analysis, not affiliated with the QIP organisers. Labels were assigned by language models and can be wrong for individual papers; the site's Methodology page explains every number and its limits.
+
+## Contribute an idea
+
+The open question is how to quantify the feeling that AI tools accelerate research. The counts here are a first attempt. If you have an idea for a metric, an experiment or a feature, or if you spot a wrong label, please [open an issue](https://github.com/jemappellesami/QIP2027-analysis/issues/new).
+
+To try something yourself, the site's **Data** page exports all papers or a selection as CSV, JSON or a documented ZIP, with a script that fetches the PDFs from arXiv.
+
+## Documents
+
+| File | Content |
+|---|---|
+| [REPORT.md](REPORT.md) | What was built, headline findings, data quality, agreement between labelling runs |
+| [DECISIONS.md](DECISIONS.md) | Every choice made while building, with its reason |
+| [LICENSE](LICENSE) | MIT for the code, CC BY 4.0 for the derived data, third-party material stated |
+
+## Run it locally
+
+Requirements: Python 3.11+ and Node 20+.
 
 ```bash
-make venv     # once: Python virtual environment + pinned packages
-make all      # run the pipeline (uses the caches; safe to re-run)
-make dev      # local development server, http://localhost:5173
-make site     # production build into site/dist/
+make venv     # once: Python virtual environment with pinned packages
+make dev      # the site at http://localhost:5173
+make site     # production build in site/dist/
+make all      # re-run the data pipeline (cached, safe to repeat)
 make verify   # acceptance checks on the data
 ```
 
-`make all` needs Python 3.11+, `make dev` / `make site` need Node 20+.
-A fresh clone already contains the finished data in `site/public/data/`, so `make site` alone is enough to build the website.
+The repository already contains the finished data in `site/public/data/`, so `make dev` works on a fresh clone without running the pipeline.
 
-## Layout
+## Repository layout
 
-| Path | What it holds |
+| Path | Content |
 |---|---|
-| `data/raw/` | Saved copies of the three listing pages and of the QIP 2027 call and review policy |
-| `data/cache/` | Downloaded arXiv metadata, PDFs, extracted text, registry answers. Not in git; rebuilt on demand |
-| `data/interim/` | Output of each stage, one JSONL file per stage. `labels/` holds what the labelling agents wrote |
-| `data/overrides/` | **Your corrections.** Always win over automatic results |
-| `pipeline/` | Numbered scripts, one per stage, plus the written instructions the labelling agents received (`prompts_*.md`) |
+| `data/raw/` | Saved copies of the three accepted-paper pages and of the QIP 2027 call |
+| `data/cache/` | Downloaded arXiv metadata, PDFs and extracted text. Not in git; rebuilt on demand |
+| `data/interim/` | Output of each pipeline stage. `labels/` holds what the labelling agents wrote |
+| `data/overrides/` | Manual corrections. They always win over automatic results |
+| `pipeline/` | One numbered script per stage, and the written instructions given to the labelling agents (`prompts_*.md`) |
 | `review/` | `papers.csv` and `papers.xlsx`: every paper with every label, for reading in a spreadsheet |
-| `site/` | The website (Vite + React + TypeScript). It reads `site/public/data/*.json` |
+| `site/` | The website (Vite, React, TypeScript). It reads `site/public/data/*.json` |
 
-Stages: `01_parse` (listing pages → papers) → `02_arxiv_match` → `03_fetch_pdfs` (PDF + text) → `04_digests` (batch files for the labelling agents) → `05_ai_scan` (AI ratings, quote verification) → `06_institutions` (name → institution, place) → `08_build` (merge, apply overrides, write site data and review files) → `09_verify`.
+Pipeline stages, in order:
+
+| Stage | What it does |
+|---|---|
+| `01_parse` | Conference pages → one record per paper |
+| `02_arxiv_match` | Finds each paper on arXiv |
+| `03_fetch_pdfs` | Downloads the PDFs and extracts their text |
+| `04_digests` | Prepares batch files for the labelling agents |
+| `05_ai_scan` | Merges AI ratings and checks every quote against the paper text |
+| `06_institutions` | Maps affiliation strings to institutions and places |
+| `08_build` | Merges everything, applies overrides, writes the site data and review files |
+| `09_verify` | Acceptance checks |
 
 ## Correcting the data
 
-Never edit `data/interim/` or `site/public/data/` by hand: both are regenerated. Put corrections in `data/overrides/` and run `make all`.
+Files in `data/interim/` and `site/public/data/` are regenerated, so corrections go in `data/overrides/`, followed by `make all`.
 
-### A label of one paper: `data/overrides/papers.csv`
+### One label of one paper: `data/overrides/papers.csv`
 
-One line per correction: `id,column,value,note`.
+One line per correction, in the form `id,column,value,note`:
 
 ```csv
 id,column,value,note
 2027-0123,field_primary,qec,really a decoding paper
-2027-0123,field_secondary,,
 2027-0456,ai_level,1,statement only concerns proofreading
-2027-0456,ai_evidence_quote,"We used ChatGPT to polish the text.",
 2026-0042,finding_tags,lower_bound|optimality,
-2025-0007,talk_type,long plenary,
 ```
 
-- `id` is the first column of `review/papers.csv`.
-- `column` is any column of the review file. Lists (`finding_tags`) are separated by `|`. An empty value clears the field.
-- Field ids, finding tag ids and AI levels are listed in `pipeline/taxonomy.py` and on the Methodology page.
-- The easiest workflow: open `review/papers.xlsx`, filter, note what is wrong, add lines to `papers.csv`, run `make all`. Overridden cells are flagged in the review file's `overridden` column.
+- `id` and `column` are those of `review/papers.csv`.
+- Lists are separated by `|`. An empty value clears the field.
+- Valid field ids, finding tags and AI levels are in `pipeline/taxonomy.py` and on the Methodology page.
 
 ### An arXiv match: `data/overrides/arxiv_ids.json`
 
@@ -62,71 +91,60 @@ id,column,value,note
 { "2026-0042": "2507.01234", "2025-0075": "none" }
 ```
 
-An id forces the match; `"none"` records that the paper is not on arXiv. Then run `make all` (the new PDF is fetched; affiliations and AI scan of that paper need a re-label, see below).
+An id forces the match; `"none"` records that the paper is not on arXiv.
 
 ### An institution: `data/overrides/institutions.json`
 
-Each entry has `id`, `canonical_name`, `aliases`, `ror_id`, `city`, `state`, `country`, `continent`, `lat`, `lon`. To merge a spelling variant into an institution, add it to that institution's `aliases`. To move an institution, edit its place fields. The pipeline only ever adds entries to this file; it never changes what is there.
+Each entry has a canonical name, aliases, a registry id, and a place with coordinates. Add a spelling variant to an institution's `aliases` to merge it; edit the place fields to move it. The pipeline only adds entries to this file and never changes existing ones.
 
 ### A community categorisation of fields: `data/overrides/fields_community.csv`
 
-`id,field_primary,field_secondary`. Any paper listed there takes its field from this file (shown as "field from community" on the site); papers not listed keep the model's field.
+Columns `id,field_primary,field_secondary`. Papers listed there take their field from this file; the others keep the model's field.
 
-## Re-labelling with the model
+## Re-labelling
 
-Fields, finding tags, affiliations (2025, 2026) and AI ratings were produced by language-model agents (model id in `pipeline/taxonomy.py`, `LABEL_MODEL`). No API is called by the scripts. To redo a batch:
+Fields, finding types, affiliations (2025, 2026) and AI ratings were produced by language-model agents; the scripts call no API. The Methodology page lists which model did which task. To redo a batch:
 
 1. `python -m pipeline.04_digests classify 2026` (or `affil 2026`, `ai 2027`) writes batch files to `data/interim/batches/`.
-2. Give an agent one batch file together with the matching instruction file (`pipeline/prompts_classify.md`, `prompts_affil.md`, `prompts_ai.md`) and have it write `data/interim/labels/<same name>.jsonl`.
+2. An agent reads one batch file with the matching instructions (`pipeline/prompts_classify.md`, `prompts_affil.md`, `prompts_ai.md`) and writes `data/interim/labels/<same name>.jsonl`.
 3. `make all`.
 
-For the 2025/2026 AI scan: `python -m pipeline.05_ai_scan scan 2026` writes the keyword hits to review; the reviewed result goes to `data/interim/labels/aikw_2026_NN.jsonl`.
+For the 2025/2026 AI scan, `python -m pipeline.05_ai_scan scan 2026` writes the keyword hits to review; the reviewed result goes to `data/interim/labels/aikw_2026_NN.jsonl`.
 
-## Public and private mode
+## Public and private editions
 
-One switch, in `config.json`:
+`config.json` holds one switch:
 
 ```json
-{ "mode": "private", "report_url": "mailto:you@example.org", "repo_url": "https://github.com/<you>/<repo>" }
+{ "mode": "public", "report_url": "https://github.com/<you>/<repo>/issues/new", "repo_url": "https://github.com/<you>/<repo>" }
 ```
 
-- `private` (default): everything is shown, including every per-paper AI level.
-- `public`: AI results are shown in aggregate; a per-paper AI level appears only when it rests on a statement quoted from the paper. A notice says classifications are automated and may contain errors, with a link to `report_url`.
+- **`public`** (what this repository publishes): AI results are shown in aggregate, and a paper's own AI level appears only when it rests on a statement quoted from the paper. A notice says labels are automated, with a link to `report_url`.
+- **`private`**: every per-paper AI level is shown.
 
-The switch is applied when the data is built, so the hidden fields are not in the published files at all:
+The switch is applied when the data is built, so hidden values are absent from the published site files. To build a private edition locally without editing the file:
 
 ```bash
-# edit config.json, then
-make all && make site
-# or, without editing the file:
-QIP_MODE=public make all && make site
+QIP_MODE=private make all
 ```
 
-## Deploying to GitHub Pages
+Note that the full labels remain readable in `data/interim/` and `review/` of this repository in either mode.
 
-Nothing has been pushed or deployed. To publish:
+## Deployment
 
-1. Set `"mode": "public"` and a real `report_url` in `config.json`, run `make all`, commit.
-2. Create a GitHub repository and push: `git remote add origin git@github.com:<you>/<repo>.git && git push -u origin main`.
-3. In the repository settings, Pages → Source: "GitHub Actions".
-
-The workflow `.github/workflows/pages.yml` then builds `site/` with the right base path and publishes it. It refuses to publish if the committed data was built in private mode.
+Every push to `main` runs `.github/workflows/pages.yml`, which builds `site/` and publishes it to GitHub Pages. The workflow refuses to publish data built in private mode. In a fork, enable it under Settings → Pages → Source: "GitHub Actions".
 
 To build by hand for a sub-path: `cd site && BASE_PATH=/<repo>/ npm run build`.
-
-## Data download page
-
-The "Data" page of the site lets a visitor download all papers or a selection (by year, field, AI level, country, institution) as CSV, JSON or a ZIP with documentation. The export code is `site/src/export.ts`; the column descriptions there are also what the page and the README inside the ZIP display. PDFs are never bundled; the "with PDFs" archive contains a script that fetches them from arXiv.
 
 ## Checking the site
 
 ```bash
-make dev                                              # in one terminal
-cd site && node scripts/verify.mjs http://localhost:5173 private
+make dev                                                      # in one terminal
+cd site && node scripts/verify.mjs http://localhost:5173 public   # in another
 ```
 
-The script opens every page at laptop and phone size, uses the year switch, the talk filter, the globe and the search, saves screenshots under `screenshots/`, and fails on console errors, horizontal overflow or placeholder-looking text.
+The script opens every page at laptop and phone width, uses the year switch, the talk filter, the globe and the search, saves screenshots under `screenshots/`, and fails on console errors or horizontal overflow.
 
 ## Licence
 
-See [LICENSE](LICENSE). In short: the code is under the MIT licence; the data this project derives (labels, tables, counts) is under CC BY 4.0; paper titles, abstracts and quoted sentences belong to their authors, and the papers themselves are not redistributed. The project is independent of the QIP conference.
+See [LICENSE](LICENSE). The code is under the MIT licence. The data this project derives (labels, tables, counts) is under CC BY 4.0. Paper titles, abstracts and quoted sentences belong to their authors, and the papers themselves are not redistributed.

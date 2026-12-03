@@ -1,4 +1,4 @@
-// Renders the share banner (og.png, 1200x630) and the PNG icons into site/public/.
+// Renders the share banner (og-2.png, 1200x630) and the PNG icons into site/public/.
 // Run after changing the wording or colours:  node scripts/make-social.mjs
 import { chromium } from "playwright";
 const FONTS = `<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">`;
@@ -21,7 +21,7 @@ h1{font:600 70px/1.08 Fraunces,Georgia,serif;margin:0;max-width:980px;letter-spa
 </body></html>`;
 const b = await chromium.launch();
 const shot = async (html, w, h, path) => { const p = await b.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: 1 }); await p.setContent(html, { waitUntil: "networkidle" }); await p.evaluate(() => document.fonts.ready); await p.screenshot({ path }); await p.close(); console.log("wrote", path); };
-await shot(banner, 1200, 630, "public/og.png");
+await shot(banner, 1200, 630, "public/og-2.png");
 await shot(tile(180), 180, 180, "public/apple-touch-icon.png");
 await shot(tile(64), 64, 64, "public/favicon.png");
 await b.close();

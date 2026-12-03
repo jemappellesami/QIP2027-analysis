@@ -271,7 +271,7 @@ def main():
                     "status": "ok" if rs else "pending source"}
     raw_files = sorted(f.name for f in RAW.glob("qip*.html"))
     meta = {
-        "generated": datetime.date.today().isoformat(), "mode": mode, "report_url": cfg.get("report_url", ""),
+        "generated": datetime.date.today().isoformat(), "mode": mode, "report_url": cfg.get("report_url", ""), "repo_url": cfg.get("repo_url", ""),
         "label_model": T.LABEL_MODEL, "task_models": [{"task": t, "model": m} for t, m in T.TASK_MODELS], "years": years, "raw_files": raw_files,
         "fields": [{"id": a, "name": b, "definition": c} for a, b, c in T.FIELDS],
         "finding_tags": [{"id": a, "name": b, "definition": c} for a, b, c in T.FINDING_TAGS],

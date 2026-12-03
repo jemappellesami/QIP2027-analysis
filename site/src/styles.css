@@ -168,3 +168,9 @@ footer.foot { max-width: 1280px; margin: 0 auto; padding: 18px 20px 40px; color:
 .btn.primary:hover:not(:disabled) { background: #0b4d5f; }
 .btn:disabled { opacity: .45; cursor: not-allowed; }
 .dl-opts p { margin-top: 6px; }
+
+/* call for ideas on the overview */
+.card.idea { border-left: 4px solid var(--teal, #10c4a8); max-width: 860px; }
+.card.idea p { color: var(--ink-2); }
+a.btn { display: inline-block; text-decoration: none; }
+a.btn.primary { color: #fff; }

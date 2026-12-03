@@ -2,6 +2,7 @@
  "generated": "2026-12-03",
  "mode": "public",
  "report_url": "https://github.com/jemappellesami/QIP2027-analysis/issues/new",
+ "repo_url": "https://github.com/jemappellesami/QIP2027-analysis",
  "label_model": "claude-fable-5-2",
  "task_models": [
   {

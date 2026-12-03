@@ -87,7 +87,7 @@ For the 2025/2026 AI scan: `python -m pipeline.05_ai_scan scan 2026` writes the 
 One switch, in `config.json`:
 
 ```json
-{ "mode": "private", "report_url": "mailto:you@example.org" }
+{ "mode": "private", "report_url": "mailto:you@example.org", "repo_url": "https://github.com/<you>/<repo>" }
 ```
 
 - `private` (default): everything is shown, including every per-paper AI level.

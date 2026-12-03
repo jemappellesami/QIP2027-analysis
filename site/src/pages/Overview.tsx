@@ -66,6 +66,23 @@ export function Overview() {
         </div>
       </div>
 
+      {d.meta.repo_url && (
+        <div className="section">
+          <div className="card idea" data-testid="idea">
+            <h3>Have an idea for a metric?</h3>
+            <p>
+              I am curious how one could quantify a common feeling: that AI tools accelerate research, so that great discoveries come faster and in greater number.
+              The counts on this site are a first attempt. If you have an idea for a metric or a feature to add, please open an issue on the repository.
+            </p>
+            <p style={{ marginTop: 10 }}>
+              <a className="btn primary" href={`${d.meta.repo_url}/issues/new`} target="_blank" rel="noreferrer">Open an issue</a>
+              <a className="btn" style={{ marginLeft: 8 }} href={d.meta.repo_url} target="_blank" rel="noreferrer">View the repository</a>
+              <a className="linkbtn" style={{ marginLeft: 12 }} href="#/data">or download the data and try it yourself</a>
+            </p>
+          </div>
+        </div>
+      )}
+
       <div className="section">
         <h2>Plenary talks</h2>
         <p className="lead">The papers the programme committee put on the main stage in {year}.</p>

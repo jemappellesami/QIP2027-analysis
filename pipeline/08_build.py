@@ -201,6 +201,18 @@ def main():
                 a["by_tag"][t] = [sum(1 for r in rs if t in r["finding_tags"] and r["ai_level"] == l) for l in range(4)]
             for k, _, _ in T.KEYWORD_FAMILIES:
                 a["by_kw"][k] = [sum(1 for r in rs if k in r["finding_keywords"] and r["ai_level"] == l) for l in range(4)]
+            # AI level by institution / country: papers with at least one author there (presence count).
+            # Only groups with >= 3 rated papers are published, so one paper's level cannot be read off a tiny group.
+            inst_of = {i["id"]: i for i in insts}
+            bi, bc = defaultdict(lambda: [0, 0, 0, 0]), defaultdict(lambda: [0, 0, 0, 0])
+            for r in rs:
+                ids = {i for au in r["authors"] for i in au["affiliations"]}
+                for i in ids:
+                    bi[i][r["ai_level"]] += 1
+                for c in {inst_of[i]["country"] for i in ids if i in inst_of}:
+                    bc[c][r["ai_level"]] += 1
+            a["by_inst"] = {k: v for k, v in bi.items() if sum(v) >= 3}
+            a["by_country"] = {k: v for k, v in bc.items() if sum(v) >= 3}
             agg[f"{y}|{g}"] = a
 
     # ---------- review export (always complete, private)

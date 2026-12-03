@@ -1,19 +1,35 @@
 import { useState } from "react";
-import { useApp, PageHead, PaperList, Stat, fieldName, aiName, Pending } from "../common";
-import { filterPapers, AI_COLORS, pct } from "../data";
+import { useApp, PageHead, PaperList, Stat, Seg, fieldName, aiName, Pending } from "../common";
+import { filterPapers, AI_COLORS, FIELD_COLORS, pct } from "../data";
 import { StackedBars, HBars, Legend } from "../charts";
 
 export function AiUsage() {
   const { d, year, talk, isPublic } = useApp();
-  const [pick, setPick] = useState<{ level: number; field?: string } | null>(null);
+  const [pick, setPick] = useState<{ level: number; field?: string; inst?: string; country?: string } | null>(null);
+  const [grp, setGrp] = useState<"inst" | "country">("inst");
+  const [sort, setSort] = useState<"high" | "share" | "n">("high");
+  const [norm, setNorm] = useState(false);
+  const [minN, setMinN] = useState(5);
+  const [more, setMore] = useState(false);
+  const [fieldRows, setFieldRows] = useState<"field" | "level">("field");
+  const [fieldNorm, setFieldNorm] = useState(true);
   const agg = d.agg[`${year}|${talk}`];
   const ps = filterPapers(d, year, talk);
   const full = year === 2027;
   if (!agg || !agg.n) return (<><PageHead kicker={`Analysis 2 · QIP ${year}`} title="AI usage" /><Pending what={`No AI ratings for QIP ${year} with this filter.`} /></>);
   const any = agg.levels[1] + agg.levels[2] + agg.levels[3];
   const segs = (v: number[]) => v.map((x, l) => ({ key: String(l), label: `Level ${l}: ${aiName(d, l)}`, value: x, color: AI_COLORS[l] }));
-  const listed = pick ? ps.filter((p) => p.ai_level === pick.level && (!pick.field || p.field_primary === pick.field)) : ps.filter((p) => (p.ai_level ?? 0) >= 3);
-  const hiddenCount = pick ? agg[pick.field ? "by_field" : "levels"] && (pick.field ? agg.by_field[pick.field][pick.level] : agg.levels[pick.level]) - listed.length : 0;
+  const at = (p: any, pk: NonNullable<typeof pick>) => (!pk.inst || p.authors.some((a: any) => a.affiliations.includes(pk.inst))) &&
+    (!pk.country || p.authors.some((a: any) => a.affiliations.some((i: string) => d.inst.get(i)?.country === pk.country)));
+  const listed = pick ? ps.filter((p) => p.ai_level === pick.level && (!pick.field || p.field_primary === pick.field) && at(p, pick)) : ps.filter((p) => (p.ai_level ?? 0) >= 3);
+  const aggCount = !pick ? 0 : pick.inst ? agg.by_inst?.[pick.inst]?.[pick.level] : pick.country ? agg.by_country?.[pick.country]?.[pick.level] : pick.field ? agg.by_field[pick.field][pick.level] : agg.levels[pick.level];
+  const hiddenCount = pick ? (aggCount ?? 0) - listed.length : 0;
+  const place = Object.entries((grp === "inst" ? agg.by_inst : agg.by_country) ?? {}).map(([k, v]) => {
+    const n = v[0] + v[1] + v[2] + v[3], high = v[2] + v[3];
+    return { key: k, label: grp === "inst" ? d.inst.get(k)?.canonical_name ?? k : k, v, n, high, share: high / n };
+  }).filter((r) => r.n >= minN).sort((a, b) => (sort === "high" ? b.high - a.high || b.share - a.share : sort === "share" ? b.share - a.share || b.n - a.n : b.n - a.n || b.high - a.high) || a.label.localeCompare(b.label));
+  const placeShown = more ? place : place.slice(0, 20);
+  const pickTitle = pick ? `Level ${pick.level}: ${aiName(d, pick.level)}${pick.field ? " · " + fieldName(d, pick.field) : ""}${pick.inst ? " · " + (d.inst.get(pick.inst)?.canonical_name ?? "") : ""}${pick.country ? " · " + pick.country : ""}` : "Level 3 papers";
   const tools = Object.entries(agg.tools).sort((a, b) => b[1] - a[1]).slice(0, 12);
   const uses = Object.entries(agg.uses).sort((a, b) => b[1] - a[1]);
   return (
@@ -42,11 +58,52 @@ export function AiUsage() {
             <StackedBars normalize rows={[{ key: "all", label: `QIP ${year}`, segs: segs(agg.levels) }]} onClick={(_, s) => setPick({ level: +s })} />
             <Legend items={d.meta.ai_scale.map((a) => ({ label: `${a.level} · ${a.name}`, color: AI_COLORS[a.level] }))} />
           </div>
-          <div className="card">
-            <h3>By field</h3>
-            <div className="sub">Counts per primary field; bars are scaled to 100% so that fields of different size compare. The number on the right is the field’s size. Small fields give unstable shares.</div>
-            <StackedBars normalize rows={d.meta.fields.map((f) => ({ key: f.id, label: f.name, segs: segs(agg.by_field[f.id]) })).filter((r) => r.segs.some((s) => s.value)).sort((a, b) => b.segs.reduce((s, x) => s + x.value, 0) - a.segs.reduce((s, x) => s + x.value, 0))}
-              onClick={(f, s) => setPick({ level: +s, field: f })} />
+          <div className="card" data-testid="ai-by-field">
+            <h3>{fieldRows === "field" ? "AI levels within each field" : "Fields within each AI level"}</h3>
+            <div className="sub">
+              {fieldRows === "field"
+                ? "One row per primary field, split by AI level: how much AI involvement does each field state?"
+                : "One row per AI level, split by primary field: which fields do the papers of a level come from? The “All papers” row is the reference: a field is over-represented at a level when its segment there is wider than in that row."}
+              {" "}The number on the right is the row’s number of papers; small rows give unstable shares. Click a segment to list its papers.
+            </div>
+            <div className="controls" style={{ display: "flex", flexWrap: "wrap", gap: "8px 16px", margin: "10px 0 6px" }}>
+              <Seg label="Rows" value={fieldRows} onChange={setFieldRows} options={[["field", "Fields"], ["level", "AI levels"]]} />
+              <Seg label="Bars" value={fieldNorm ? "share" : "count"} onChange={(v) => setFieldNorm(v === "share")} options={[["share", "Shares"], ["count", "Counts"]]} />
+            </div>
+            {fieldRows === "field" ? (
+              <StackedBars normalize={fieldNorm} rows={d.meta.fields.map((f) => ({ key: f.id, label: f.name, segs: segs(agg.by_field[f.id]) })).filter((r) => r.segs.some((s) => s.value)).sort((a, b) => b.segs.reduce((s, x) => s + x.value, 0) - a.segs.reduce((s, x) => s + x.value, 0))}
+                onClick={(f, s) => setPick({ level: +s, field: f })} />
+            ) : (
+              <>
+                <StackedBars normalize={fieldNorm}
+                  rows={[...[3, 2, 1, 0].map((l) => ({ key: String(l), label: `Level ${l} · ${aiName(d, l)}`, segs: d.meta.fields.map((f) => ({ key: f.id, label: f.name, value: agg.by_field[f.id][l], color: FIELD_COLORS[f.id] })) })),
+                    { key: "all", label: "All papers", segs: d.meta.fields.map((f) => ({ key: f.id, label: f.name, value: agg.by_field[f.id].reduce((a, b) => a + b, 0), color: FIELD_COLORS[f.id] })) }].filter((r) => r.segs.some((s) => s.value))}
+                  onClick={(l, f) => { if (l !== "all") setPick({ level: +l, field: f }); }} />
+                <Legend items={d.meta.fields.filter((f) => agg.by_field[f.id].some((v) => v)).map((f) => ({ label: f.name, color: FIELD_COLORS[f.id] }))} />
+              </>
+            )}
+          </div>
+          <div className="card" data-testid="ai-by-place">
+            <h3>By {grp === "inst" ? "institution" : "country"}</h3>
+            <div className="sub">
+              Papers with at least one author from the {grp === "inst" ? "institution" : "country"}, split by AI level. A paper counts once for every {grp === "inst" ? "institution" : "country"} on it, so rows overlap.
+              The statement belongs to the paper, not to an author: a row says where AI-assisted papers were co-written, not who used the AI. Click a segment to list its papers.
+            </div>
+            <div className="controls" style={{ display: "flex", flexWrap: "wrap", gap: "8px 16px", margin: "10px 0 6px" }}>
+              <Seg label="Group" value={grp} onChange={(v) => { setGrp(v); setMore(false); }} options={[["inst", "Institutions"], ["country", "Countries"]]} />
+              <Seg label="Sort" value={sort} onChange={setSort} options={[["high", "Level 2–3 papers"], ["share", "Level 2–3 share"], ["n", "All papers"]]} />
+              <Seg label="Bars" value={norm ? "share" : "count"} onChange={(v) => setNorm(v === "share")} options={[["count", "Counts"], ["share", "Shares"]]} />
+              <Seg label="At least" value={String(minN)} onChange={(v) => { setMinN(+v); setMore(false); }} options={[["3", "3 papers"], ["5", "5"], ["10", "10"]]} />
+            </div>
+            {place.length === 0 ? <p className="small muted">No {grp === "inst" ? "institution" : "country"} has {minN} or more rated papers with this filter.</p> : (
+              <>
+                <StackedBars normalize={norm} rows={placeShown.map((r) => ({ key: r.key, label: r.label, segs: segs(r.v) }))} onClick={(k, s) => setPick({ level: +s, [grp === "inst" ? "inst" : "country"]: k })} />
+                <div className="small muted" style={{ marginTop: 6 }}>
+                  {placeShown.length} of {place.length} {grp === "inst" ? "institutions" : "countries"} with at least {minN} rated papers. The number on the right is the row’s number of papers. With so few papers per row, shares are unstable.
+                  {place.length > 20 && <> <button className="linkbtn" onClick={() => setMore(!more)}>{more ? "show top 20" : "show all"}</button></>}
+                </div>
+              </>
+            )}
           </div>
           {full && (
             <div className="grid g2">
@@ -57,7 +114,7 @@ export function AiUsage() {
         </div>
         <div className="card" style={{ maxHeight: 1100, overflow: "auto" }}>
           <PaperList key={JSON.stringify(pick)} papers={listed} limit={15} onClose={pick ? () => setPick(null) : undefined}
-            title={pick ? `Level ${pick.level}: ${aiName(d, pick.level)}${pick.field ? " · " + fieldName(d, pick.field) : ""}` : "Level 3 papers"} />
+            title={pickTitle} />
           {isPublic && hiddenCount > 0 && <p className="small muted">{hiddenCount} more paper{hiddenCount > 1 ? "s" : ""} counted in the aggregate {hiddenCount > 1 ? "are" : "is"} not listed individually in public mode.</p>}
           {!pick && <p className="small muted" style={{ marginTop: 8 }}>Open “details” on a paper to read the quoted statement.</p>}
         </div>

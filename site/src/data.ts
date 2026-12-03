@@ -25,7 +25,7 @@ export type Meta = {
   ai_terms: string; raw_files: string[];
   agreement: any; data_quality: Record<string, string[]>; ai_hidden_in_public: number;
 };
-export type AiAgg = { n: number; levels: number[]; explicit_none: number; by_field: Record<string, number[]>; by_tag: Record<string, number[]>; by_kw: Record<string, number[]>; uses: Record<string, number>; tools: Record<string, number> };
+export type AiAgg = { n: number; levels: number[]; explicit_none: number; by_field: Record<string, number[]>; by_tag: Record<string, number[]>; by_kw: Record<string, number[]>; uses: Record<string, number>; tools: Record<string, number>; by_inst: Record<string, number[]>; by_country: Record<string, number[]> };
 export type DataSet = { papers: Paper[]; institutions: Institution[]; inst: Map<string, Institution>; meta: Meta; agg: Record<string, AiAgg> };
 export type TalkFilterValue = "all" | "plenary" | "contributed";
 

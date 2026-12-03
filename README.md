@@ -114,6 +114,10 @@ The workflow `.github/workflows/pages.yml` then builds `site/` with the right ba
 
 To build by hand for a sub-path: `cd site && BASE_PATH=/<repo>/ npm run build`.
 
+## Data download page
+
+The "Data" page of the site lets a visitor download all papers or a selection (by year, field, AI level, country, institution) as CSV, JSON or a ZIP with documentation. The export code is `site/src/export.ts`; the column descriptions there are also what the page and the README inside the ZIP display. PDFs are never bundled; the "with PDFs" archive contains a script that fetches them from arXiv.
+
 ## Checking the site
 
 ```bash

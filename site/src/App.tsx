@@ -11,11 +11,12 @@ import { Cross } from "./pages/Cross";
 import { Compare } from "./pages/Compare";
 import { Papers } from "./pages/Papers";
 import { Methodology } from "./pages/Methodology";
+import { Download } from "./pages/Download";
 
 const PAGES: [string, string, () => React.JSX.Element][] = [
   ["", "Overview", Overview], ["geography", "Geography", Geography], ["ai", "AI usage", AiUsage], ["fields", "Fields", Fields],
   ["findings", "Findings", Findings], ["cross", "Cross-analysis", Cross], ["compare", "Compare years", Compare],
-  ["papers", "All papers", Papers], ["methodology", "Methodology", Methodology],
+  ["papers", "All papers", Papers], ["data", "Data", Download], ["methodology", "Methodology", Methodology],
 ];
 const useHash = () => {
   const [h, setH] = useState(() => location.hash.replace(/^#\/?/, "").split("?")[0]);
@@ -35,7 +36,7 @@ export default function App() {
   if (!d || !ctx) return <main><p className="muted">Loading…</p></main>;
   const Page = (PAGES.find((p) => p[0] === route) ?? PAGES[0])[2];
   const pending = YEARS.filter((y) => !d.meta.years[y]?.papers);
-  const yearless = route === "compare" || route === "methodology";
+  const yearless = route === "compare" || route === "methodology" || route === "data";
   return (
     <AppCtx.Provider value={ctx}>
       <TipProvider>

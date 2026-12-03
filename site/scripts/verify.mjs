@@ -8,7 +8,7 @@ const base = process.argv[2] || "http://localhost:5173/";
 const label = process.argv[3] || "private";
 const out = `../screenshots/${label}`;
 fs.mkdirSync(out, { recursive: true });
-const pages = ["", "geography", "ai", "fields", "findings", "cross", "compare", "papers", "methodology"];
+const pages = ["", "geography", "ai", "fields", "findings", "cross", "compare", "papers", "data", "methodology"];
 const errors = [];
 const browser = await chromium.launch({ args: ["--use-gl=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] });
 
@@ -45,7 +45,7 @@ async function run(name, viewport, full) {
     console.log("plenary filter, AI stat:", stat);
     await page.getByRole("button", { name: "All talks", exact: true }).click();
     // globe: toggle counting mode, zoom, click a leaderboard row, read the side panel
-    await page.goto(`${base}#/geography`); await page.waitForTimeout(3500);
+    await page.goto(`${base}#/geography`); await page.waitForSelector(".citymark", { state: "attached", timeout: 20000 }).catch(() => {}); await page.waitForTimeout(1500);
     const marks = await page.locator(".citymark").count();
     console.log("globe city markers:", marks);
     if (!marks) errors.push("globe has no city markers");

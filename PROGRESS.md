@@ -1,13 +1,14 @@
 # Progress
 
-(updated as work proceeds; newest state at top)
+## State (2026-12-03)
+All seven phases are done. See REPORT.md for results and data quality.
 
-## State
-- Stage 1 parse: done for all three years (164 / 158 / 224 papers).
-- Stage 2 arXiv match: 2027 done from listing links; 2025/2026 search running (cached, resumable).
-- Stage 3 PDFs: 2027 running.
-- Labels: 2027 field+finding labels done (`data/interim/labels/classify_2027_*.jsonl`); 2027 affiliation strings split and normalized (169 institutions, 0 unresolved).
-- Site: dependencies installed; pages not written yet.
+- Parse: 164 / 158 / 224 papers (2025 / 2026 / 2027), matching the source pages.
+- arXiv: 163 / 157 / 224 matched; 57 hard cases of 2025/2026 resolved by hand (`data/overrides/arxiv_ids.json`).
+- Text: all PDFs read.
+- Labels: fields and finding tags for every paper; affiliations for every matched paper; AI full reading (2027) and keyword scan (2025, 2026).
+- Institutions: 303 in use, 1 name unresolved.
+- Site: nine pages, verified in the browser in private and public mode, laptop and phone.
 
-## Next
-- 2027 AI reading batches (after PDFs), build stage 08, site pages, then 2026 / 2025.
+## Open
+- Nothing blocking. Possible improvements are listed in REPORT.md under "Known weak spots".

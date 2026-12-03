@@ -15,10 +15,10 @@ Brief: `QIP-analysis-master-prompt.md`. State lives in `PROGRESS.md`; choices in
 10. `09_verify.py` – the "done" checks
 
 ## Phases
-- [ ] 1 thin slice (2027, ~20 papers, every page renders)
-- [ ] 2 full 2027
-- [ ] 3 2026
-- [ ] 4 2025
-- [ ] 5 comparison + cross-analysis
-- [ ] 6 design pass, public/private modes
-- [ ] 7 verification + REPORT.md
+- [x] 1 thin slice (2027, ~20 papers, every page renders)
+- [x] 2 full 2027
+- [x] 3 2026
+- [x] 4 2025
+- [x] 5 comparison + cross-analysis
+- [x] 6 design pass, public/private modes
+- [x] 7 verification + REPORT.md

@@ -1,0 +1,3346 @@
+[
+ {
+  "id": "035xkbk20",
+  "canonical_name": "Aix-Marseille Université",
+  "aliases": [
+   "aix marseille universite"
+  ],
+  "ror_id": "https://ror.org/035xkbk20",
+  "city": "Marseille",
+  "state": null,
+  "country": "France",
+  "country_code": "FR",
+  "continent": "Europe",
+  "lat": 43.29695,
+  "lon": 5.38107,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "04mv4n011",
+  "canonical_name": "Amazon",
+  "aliases": [
+   "amazon"
+  ],
+  "ror_id": "https://ror.org/04mv4n011",
+  "city": "Seattle",
+  "state": "Washington",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 47.60621,
+  "lon": -122.33207,
+  "types": [
+   "company",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05fx1fs38",
+  "canonical_name": "Astex Pharmaceuticals",
+  "aliases": [
+   "astex pharmaceuticals"
+  ],
+  "ror_id": "https://ror.org/05fx1fs38",
+  "city": "Pleasanton",
+  "state": "California",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 37.66243,
+  "lon": -121.87468,
+  "types": [
+   "company",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "022k4wk35",
+  "canonical_name": "Beijing Normal University",
+  "aliases": [
+   "beijing normal university"
+  ],
+  "ror_id": "https://ror.org/022k4wk35",
+  "city": "Beijing",
+  "state": null,
+  "country": "China",
+  "country_code": "CN",
+  "continent": "Asia",
+  "lat": 39.9075,
+  "lon": 116.39723,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05crjpb27",
+  "canonical_name": "Bocconi University",
+  "aliases": [
+   "bocconi university"
+  ],
+  "ror_id": "https://ror.org/05crjpb27",
+  "city": "Milan",
+  "state": null,
+  "country": "Italy",
+  "country_code": "IT",
+  "continent": "Europe",
+  "lat": 45.46427,
+  "lon": 9.18951,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05qwgg493",
+  "canonical_name": "Boston University",
+  "aliases": [
+   "boston university"
+  ],
+  "ror_id": "https://ror.org/05qwgg493",
+  "city": "Boston",
+  "state": "Massachusetts",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 42.35843,
+  "lon": -71.05977,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "02web8j86",
+  "canonical_name": "CUNEF Universidad",
+  "aliases": [
+   "cunef universidad"
+  ],
+  "ror_id": "https://ror.org/02web8j86",
+  "city": "Madrid",
+  "state": null,
+  "country": "Spain",
+  "country_code": "ES",
+  "continent": "Europe",
+  "lat": 40.4165,
+  "lon": -3.70256,
+  "types": [
+   "education"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05dxps055",
+  "canonical_name": "California Institute of Technology",
+  "aliases": [
+   "california institute of technology"
+  ],
+  "ror_id": "https://ror.org/05dxps055",
+  "city": "Pasadena",
+  "state": "California",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 34.14778,
+  "lon": -118.14452,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05x2bcf33",
+  "canonical_name": "Carnegie Mellon University",
+  "aliases": [
+   "carnegie mellon university"
+  ],
+  "ror_id": "https://ror.org/05x2bcf33",
+  "city": "Pittsburgh",
+  "state": "Pennsylvania",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 40.44062,
+  "lon": -79.99589,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "02feahw73",
+  "canonical_name": "Centre National de la Recherche Scientifique",
+  "aliases": [
+   "centre national de la recherche scientifique cnrs",
+   "centre national de la recherche scientifique cnrs|lyon france"
+  ],
+  "ror_id": "https://ror.org/02feahw73",
+  "city": "Paris",
+  "state": null,
+  "country": "France",
+  "country_code": "FR",
+  "continent": "Europe",
+  "lat": 48.85341,
+  "lon": 2.3488,
+  "types": [
+   "funder",
+   "government"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "00x7ekv49",
+  "canonical_name": "Centrum Wiskunde & Informatica",
+  "aliases": [
+   "centrum wiskunde informatica cwi"
+  ],
+  "ror_id": "https://ror.org/00x7ekv49",
+  "city": "Amsterdam",
+  "state": null,
+  "country": "The Netherlands",
+  "country_code": "NL",
+  "continent": "Europe",
+  "lat": 52.37403,
+  "lon": 4.88969,
+  "types": [
+   "facility",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "034t30j35",
+  "canonical_name": "Chinese Academy of Sciences",
+  "aliases": [
+   "academy of mathematics and systems science chinese academy of sciences",
+   "institute of software chinese academy of sciences"
+  ],
+  "ror_id": "https://ror.org/034t30j35",
+  "city": "Beijing",
+  "state": null,
+  "country": "China",
+  "country_code": "CN",
+  "continent": "Asia",
+  "lat": 39.9075,
+  "lon": 116.39723,
+  "types": [
+   "funder",
+   "government"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "02d5ks197",
+  "canonical_name": "Chinese University of Hong Kong, Shenzhen",
+  "aliases": [
+   "the chinese university of hong kong shenzhen|shenzhen china"
+  ],
+  "ror_id": "https://ror.org/02d5ks197",
+  "city": "Shenzhen",
+  "state": null,
+  "country": "China",
+  "country_code": "CN",
+  "continent": "Asia",
+  "lat": 22.54554,
+  "lon": 114.0683,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "02wnxgj78",
+  "canonical_name": "Chungbuk National University",
+  "aliases": [
+   "chungbuk national university"
+  ],
+  "ror_id": "https://ror.org/02wnxgj78",
+  "city": "Cheongju-si",
+  "state": null,
+  "country": "South Korea",
+  "country_code": "KR",
+  "continent": "Asia",
+  "lat": 36.63722,
+  "lon": 127.48972,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "00hj8s172",
+  "canonical_name": "Columbia University",
+  "aliases": [
+   "columbia university"
+  ],
+  "ror_id": "https://ror.org/00hj8s172",
+  "city": "New York",
+  "state": "New York",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 40.71427,
+  "lon": -74.00597,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "0420zvk78",
+  "canonical_name": "Concordia University",
+  "aliases": [
+   "concordia university"
+  ],
+  "ror_id": "https://ror.org/0420zvk78",
+  "city": "Montreal",
+  "state": null,
+  "country": "Canada",
+  "country_code": "CA",
+  "continent": "North America",
+  "lat": 45.50884,
+  "lon": -73.58781,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "02yrs2n53",
+  "canonical_name": "Constructor University",
+  "aliases": [
+   "constructor university"
+  ],
+  "ror_id": "https://ror.org/02yrs2n53",
+  "city": "Bremen",
+  "state": null,
+  "country": "Germany",
+  "country_code": "DE",
+  "continent": "Europe",
+  "lat": 53.07582,
+  "lon": 8.80717,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05bnh6r87",
+  "canonical_name": "Cornell University",
+  "aliases": [
+   "cornell university"
+  ],
+  "ror_id": "https://ror.org/05bnh6r87",
+  "city": "Ithaca",
+  "state": "New York",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 42.44063,
+  "lon": -76.49661,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "00py81415",
+  "canonical_name": "Duke University",
+  "aliases": [
+   "duke university"
+  ],
+  "ror_id": "https://ror.org/00py81415",
+  "city": "Durham",
+  "state": "North Carolina",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 35.99403,
+  "lon": -78.89862,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05a28rw58",
+  "canonical_name": "ETH Zurich",
+  "aliases": [
+   "eth zurich"
+  ],
+  "ror_id": "https://ror.org/05a28rw58",
+  "city": "Zurich",
+  "state": null,
+  "country": "Switzerland",
+  "country_code": "CH",
+  "continent": "Europe",
+  "lat": 47.36667,
+  "lon": 8.55,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "01jsq2704",
+  "canonical_name": "Eötvös Loránd University",
+  "aliases": [
+   "eotvos lorand university elte"
+  ],
+  "ror_id": "https://ror.org/01jsq2704",
+  "city": "Budapest",
+  "state": null,
+  "country": "Hungary",
+  "country_code": "HU",
+  "continent": "Europe",
+  "lat": 47.49835,
+  "lon": 19.04045,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05g3dte14",
+  "canonical_name": "Florida State University",
+  "aliases": [
+   "florida state university"
+  ],
+  "ror_id": "https://ror.org/05g3dte14",
+  "city": "Tallahassee",
+  "state": "Florida",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 30.43826,
+  "lon": -84.28073,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "046ak2485",
+  "canonical_name": "Freie Universität Berlin",
+  "aliases": [
+   "freie universitat berlin"
+  ],
+  "ror_id": "https://ror.org/046ak2485",
+  "city": "Berlin",
+  "state": null,
+  "country": "Germany",
+  "country_code": "DE",
+  "continent": "Europe",
+  "lat": 52.52437,
+  "lon": 13.41053,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "013q1eq08",
+  "canonical_name": "Fudan University",
+  "aliases": [
+   "fudan university"
+  ],
+  "ror_id": "https://ror.org/013q1eq08",
+  "city": "Shanghai",
+  "state": null,
+  "country": "China",
+  "country_code": "CN",
+  "continent": "Asia",
+  "lat": 31.22222,
+  "lon": 121.45806,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "038e2g226",
+  "canonical_name": "Fujitsu",
+  "aliases": [
+   "fujitsu"
+  ],
+  "ror_id": "https://ror.org/038e2g226",
+  "city": "Kawasaki",
+  "state": null,
+  "country": "Japan",
+  "country_code": "JP",
+  "continent": "Asia",
+  "lat": 35.56996,
+  "lon": 139.62854,
+  "types": [
+   "company",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "00njsd438",
+  "canonical_name": "Google",
+  "aliases": [
+   "google"
+  ],
+  "ror_id": "https://ror.org/00njsd438",
+  "city": "Mountain View",
+  "state": "California",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 37.38605,
+  "lon": -122.08385,
+  "types": [
+   "company",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "02sc3r913",
+  "canonical_name": "Griffith University",
+  "aliases": [
+   "griffith university"
+  ],
+  "ror_id": "https://ror.org/02sc3r913",
+  "city": "Brisbane",
+  "state": null,
+  "country": "Australia",
+  "country_code": "AU",
+  "continent": "Oceania",
+  "lat": -27.46794,
+  "lon": 153.02809,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "03vw74f64",
+  "canonical_name": "HUN-REN Alfréd Rényi Institute of Mathematics",
+  "aliases": [
+   "alfred renyi institute of mathematics"
+  ],
+  "ror_id": "https://ror.org/03vw74f64",
+  "city": "Budapest",
+  "state": null,
+  "country": "Hungary",
+  "country_code": "HU",
+  "continent": "Europe",
+  "lat": 47.49835,
+  "lon": 19.04045,
+  "types": [
+   "facility"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "035dsb084",
+  "canonical_name": "HUN-REN Wigner Research Centre for Physics",
+  "aliases": [
+   "wigner research centre for physics"
+  ],
+  "ror_id": "https://ror.org/035dsb084",
+  "city": "Budapest",
+  "state": null,
+  "country": "Hungary",
+  "country_code": "HU",
+  "continent": "Europe",
+  "lat": 47.49835,
+  "lon": 19.04045,
+  "types": [
+   "facility",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "03vek6s52",
+  "canonical_name": "Harvard University",
+  "aliases": [
+   "harvard university"
+  ],
+  "ror_id": "https://ror.org/03vek6s52",
+  "city": "Cambridge",
+  "state": "Massachusetts",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 42.3751,
+  "lon": -71.10561,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "m-hefei-national-lab",
+  "canonical_name": "Hefei National Laboratory",
+  "city": "Hefei",
+  "state": null,
+  "country": "China",
+  "country_code": "CN",
+  "continent": "Asia",
+  "lat": 31.82,
+  "lon": 117.23,
+  "aliases": [
+   "hefei national laboratory|hefei china"
+  ],
+  "ror_id": null,
+  "types": [],
+  "source": "manual"
+ },
+ {
+  "id": "024z2rq82",
+  "canonical_name": "Heinrich Heine University Düsseldorf",
+  "aliases": [
+   "heinrich heine university dusseldorf"
+  ],
+  "ror_id": "https://ror.org/024z2rq82",
+  "city": "Düsseldorf",
+  "state": null,
+  "country": "Germany",
+  "country_code": "DE",
+  "continent": "Europe",
+  "lat": 51.22319,
+  "lon": 6.77927,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "m-hon-hai",
+  "canonical_name": "Hon Hai (Foxconn) Research Institute",
+  "city": "Taipei",
+  "state": null,
+  "country": "Taiwan",
+  "country_code": "TW",
+  "continent": "Asia",
+  "lat": 25.08,
+  "lon": 121.56,
+  "aliases": [
+   "hon hai technology group foxconn"
+  ],
+  "ror_id": null,
+  "types": [],
+  "source": "manual"
+ },
+ {
+  "id": "m-ibm",
+  "canonical_name": "IBM",
+  "city": "Yorktown Heights",
+  "state": "New York",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 41.21,
+  "lon": -73.8,
+  "aliases": [
+   "ibm",
+   "ibm|yorktown heights usa"
+  ],
+  "ror_id": null,
+  "types": [],
+  "source": "manual"
+ },
+ {
+  "id": "m-iqoqi-vienna",
+  "canonical_name": "IQOQI Vienna (Austrian Academy of Sciences)",
+  "city": "Vienna",
+  "state": null,
+  "country": "Austria",
+  "country_code": "AT",
+  "continent": "Europe",
+  "lat": 48.221,
+  "lon": 16.356,
+  "aliases": [
+   "institute for quantum optics and quantum information iqoqi vienna|vienna austria"
+  ],
+  "ror_id": null,
+  "types": [],
+  "source": "manual"
+ },
+ {
+  "id": "02qyf5152",
+  "canonical_name": "Indian Institute of Technology Bombay",
+  "aliases": [
+   "indian institute of technology bombay|mumbai india"
+  ],
+  "ror_id": "https://ror.org/02qyf5152",
+  "city": "Mumbai",
+  "state": null,
+  "country": "India",
+  "country_code": "IN",
+  "continent": "Asia",
+  "lat": 19.07283,
+  "lon": 72.88261,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "00q2w1j53",
+  "canonical_name": "Indian Statistical Institute",
+  "aliases": [
+   "indian statistical institute|bangalore india"
+  ],
+  "ror_id": "https://ror.org/00q2w1j53",
+  "city": "Kolkata",
+  "state": null,
+  "country": "India",
+  "country_code": "IN",
+  "continent": "Asia",
+  "lat": 22.56263,
+  "lon": 88.36304,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "042tfbd02",
+  "canonical_name": "Institut Polytechnique de Paris",
+  "aliases": [
+   "institut polytechnique de paris"
+  ],
+  "ror_id": "https://ror.org/042tfbd02",
+  "city": "Palaiseau",
+  "state": null,
+  "country": "France",
+  "country_code": "FR",
+  "continent": "Europe",
+  "lat": 48.71828,
+  "lon": 2.2498,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "02kvxyf05",
+  "canonical_name": "Institut national de recherche en sciences et technologies du numérique",
+  "aliases": [
+   "inria",
+   "inria|saclay france"
+  ],
+  "ror_id": "https://ror.org/02kvxyf05",
+  "city": "Le Chesnay-Rocquencourt",
+  "state": null,
+  "country": "France",
+  "country_code": "FR",
+  "continent": "Europe",
+  "lat": 48.8205,
+  "lon": 2.1311,
+  "types": [
+   "funder",
+   "government"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "04xreqs31",
+  "canonical_name": "Institute for Research in Fundamental Sciences",
+  "aliases": [
+   "institute for research in fundamental sciences ipm",
+   "institute for research in fundamental sciences ipm|tehran iran"
+  ],
+  "ror_id": "https://ror.org/04xreqs31",
+  "city": "Tehran",
+  "state": null,
+  "country": "Iran",
+  "country_code": "IR",
+  "continent": "Asia",
+  "lat": 35.69439,
+  "lon": 51.42151,
+  "types": [
+   "facility",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05e9bn444",
+  "canonical_name": "Institute of Mathematical Sciences",
+  "aliases": [
+   "instituto de ciencias matematicas icmat"
+  ],
+  "ror_id": "https://ror.org/05e9bn444",
+  "city": "Madrid",
+  "state": null,
+  "country": "Spain",
+  "country_code": "ES",
+  "continent": "Europe",
+  "lat": 40.4165,
+  "lon": -3.70256,
+  "types": [
+   "facility",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "03g5ew477",
+  "canonical_name": "Institute of Photonic Sciences",
+  "aliases": [
+   "icfo the institute of photonic sciences|barcelona spain"
+  ],
+  "ror_id": "https://ror.org/03g5ew477",
+  "city": "Barcelona",
+  "state": null,
+  "country": "Spain",
+  "country_code": "ES",
+  "continent": "Europe",
+  "lat": 41.38879,
+  "lon": 2.15899,
+  "types": [
+   "facility",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05dqf9946",
+  "canonical_name": "Institute of Science Tokyo",
+  "aliases": [
+   "institute of science tokyo"
+  ],
+  "ror_id": "https://ror.org/05dqf9946",
+  "city": "Tokyo",
+  "state": null,
+  "country": "Japan",
+  "country_code": "JP",
+  "continent": "Asia",
+  "lat": 35.6895,
+  "lon": 139.69171,
+  "types": [
+   "education"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "m-iqa-shenzhen",
+  "canonical_name": "International Quantum Academy",
+  "city": "Shenzhen",
+  "state": null,
+  "country": "China",
+  "country_code": "CN",
+  "continent": "Asia",
+  "lat": 22.54,
+  "lon": 114.06,
+  "aliases": [
+   "international quantum academy"
+  ],
+  "ror_id": null,
+  "types": [],
+  "source": "manual"
+ },
+ {
+  "id": "02ft1jb97",
+  "canonical_name": "IonQ",
+  "aliases": [
+   "ionq"
+  ],
+  "ror_id": "https://ror.org/02ft1jb97",
+  "city": "College Park",
+  "state": "Maryland",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 38.98067,
+  "lon": -76.93692,
+  "types": [
+   "company"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "m-jpmorgan",
+  "canonical_name": "JPMorgan Chase",
+  "city": "New York",
+  "state": "New York",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 40.756,
+  "lon": -73.975,
+  "aliases": [
+   "jpmorgan chase"
+  ],
+  "ror_id": null,
+  "types": [],
+  "source": "manual"
+ },
+ {
+  "id": "05apxxy63",
+  "canonical_name": "Korea Advanced Institute of Science and Technology",
+  "aliases": [
+   "korea advanced institute of science and technology"
+  ],
+  "ror_id": "https://ror.org/05apxxy63",
+  "city": "Daejeon",
+  "state": null,
+  "country": "South Korea",
+  "country_code": "KR",
+  "continent": "Asia",
+  "lat": 36.34913,
+  "lon": 127.38493,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "02kpeqv85",
+  "canonical_name": "Kyoto University",
+  "aliases": [
+   "kyoto university"
+  ],
+  "ror_id": "https://ror.org/02kpeqv85",
+  "city": "Kyoto",
+  "state": null,
+  "country": "Japan",
+  "country_code": "JP",
+  "continent": "Asia",
+  "lat": 35.02107,
+  "lon": 135.75385,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "00p4k0j84",
+  "canonical_name": "Kyushu University",
+  "aliases": [
+   "kyushu university"
+  ],
+  "ror_id": "https://ror.org/00p4k0j84",
+  "city": "Fukuoka",
+  "state": null,
+  "country": "Japan",
+  "country_code": "JP",
+  "continent": "Asia",
+  "lat": 33.6,
+  "lon": 130.41667,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "0304hq317",
+  "canonical_name": "Leibniz University Hannover",
+  "aliases": [
+   "leibniz universitat hannover|germany"
+  ],
+  "ror_id": "https://ror.org/0304hq317",
+  "city": "Hanover",
+  "state": null,
+  "country": "Germany",
+  "country_code": "DE",
+  "continent": "Europe",
+  "lat": 52.37052,
+  "lon": 9.73322,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "027bh9e22",
+  "canonical_name": "Leiden University",
+  "aliases": [
+   "leiden university"
+  ],
+  "ror_id": "https://ror.org/027bh9e22",
+  "city": "Leiden",
+  "state": null,
+  "country": "The Netherlands",
+  "country_code": "NL",
+  "continent": "Europe",
+  "lat": 52.15833,
+  "lon": 4.49306,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05591te55",
+  "canonical_name": "Ludwig-Maximilians-Universität München",
+  "aliases": [
+   "ludwig maximilians universitat munchen"
+  ],
+  "ror_id": "https://ror.org/05591te55",
+  "city": "Munich",
+  "state": null,
+  "country": "Germany",
+  "country_code": "DE",
+  "continent": "Europe",
+  "lat": 48.13743,
+  "lon": 11.57549,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "01sf06y89",
+  "canonical_name": "Macquarie University",
+  "aliases": [
+   "macquarie university"
+  ],
+  "ror_id": "https://ror.org/01sf06y89",
+  "city": "Sydney",
+  "state": null,
+  "country": "Australia",
+  "country_code": "AU",
+  "continent": "Oceania",
+  "lat": -33.86785,
+  "lon": 151.20732,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "042nb2s44",
+  "canonical_name": "Massachusetts Institute of Technology",
+  "aliases": [
+   "massachusetts institute of technology"
+  ],
+  "ror_id": "https://ror.org/042nb2s44",
+  "city": "Cambridge",
+  "state": "Massachusetts",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 42.3751,
+  "lon": -71.10561,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "01vekys64",
+  "canonical_name": "Max Planck Institute of Quantum Optics",
+  "aliases": [
+   "max planck institute of quantum optics"
+  ],
+  "ror_id": "https://ror.org/01vekys64",
+  "city": "Garching",
+  "state": null,
+  "country": "Germany",
+  "country_code": "DE",
+  "continent": "Europe",
+  "lat": 48.24896,
+  "lon": 11.65101,
+  "types": [
+   "facility",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "m-microsoft",
+  "canonical_name": "Microsoft",
+  "city": "Redmond",
+  "state": "Washington",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 47.64,
+  "lon": -122.13,
+  "aliases": [
+   "microsoft"
+  ],
+  "ror_id": null,
+  "types": [],
+  "source": "manual"
+ },
+ {
+  "id": "m-um6p",
+  "canonical_name": "Mohammed VI Polytechnic University",
+  "city": "Ben Guerir",
+  "state": null,
+  "country": "Morocco",
+  "country_code": "MA",
+  "continent": "Africa",
+  "lat": 32.22,
+  "lon": -7.94,
+  "aliases": [
+   "mohammed vi polytechnic university"
+  ],
+  "ror_id": null,
+  "types": [],
+  "source": "manual"
+ },
+ {
+  "id": "00berct97",
+  "canonical_name": "NTT",
+  "aliases": [
+   "ntt"
+  ],
+  "ror_id": "https://ror.org/00berct97",
+  "city": "Tokyo",
+  "state": null,
+  "country": "Japan",
+  "country_code": "JP",
+  "continent": "Asia",
+  "lat": 35.6895,
+  "lon": 139.69171,
+  "types": [
+   "company",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "04chrp450",
+  "canonical_name": "Nagoya University",
+  "aliases": [
+   "nagoya university"
+  ],
+  "ror_id": "https://ror.org/04chrp450",
+  "city": "Nagoya",
+  "state": null,
+  "country": "Japan",
+  "country_code": "JP",
+  "continent": "Asia",
+  "lat": 35.18147,
+  "lon": 136.90641,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "01rxvg760",
+  "canonical_name": "Nanjing University",
+  "aliases": [
+   "nanjing university",
+   "nanjing university|nanjing china"
+  ],
+  "ror_id": "https://ror.org/01rxvg760",
+  "city": "Nanjing",
+  "state": null,
+  "country": "China",
+  "country_code": "CN",
+  "continent": "Asia",
+  "lat": 32.06167,
+  "lon": 118.77778,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "04ksd4g47",
+  "canonical_name": "National Institute of Informatics",
+  "aliases": [
+   "national institute of informatics"
+  ],
+  "ror_id": "https://ror.org/04ksd4g47",
+  "city": "Tokyo",
+  "state": null,
+  "country": "Japan",
+  "country_code": "JP",
+  "continent": "Asia",
+  "lat": 35.6895,
+  "lon": 139.69171,
+  "types": [
+   "facility",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05xpvk416",
+  "canonical_name": "National Institute of Standards and Technology",
+  "aliases": [
+   "national institute of standards and technology"
+  ],
+  "ror_id": "https://ror.org/05xpvk416",
+  "city": "Gaithersburg",
+  "state": "Maryland",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 39.14344,
+  "lon": -77.20137,
+  "types": [
+   "funder",
+   "government"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05bqach95",
+  "canonical_name": "National Taiwan University",
+  "aliases": [
+   "national taiwan university"
+  ],
+  "ror_id": "https://ror.org/05bqach95",
+  "city": "Taipei",
+  "state": null,
+  "country": "Taiwan",
+  "country_code": "TW",
+  "continent": "Asia",
+  "lat": 25.05306,
+  "lon": 121.52639,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "01tgyzw49",
+  "canonical_name": "National University of Singapore",
+  "aliases": [
+   "national university of singapore"
+  ],
+  "ror_id": "https://ror.org/01tgyzw49",
+  "city": "Singapore",
+  "state": null,
+  "country": "Singapore",
+  "country_code": "SG",
+  "continent": "Asia",
+  "lat": 1.28967,
+  "lon": 103.85007,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "0190ak572",
+  "canonical_name": "New York University",
+  "aliases": [
+   "new york university"
+  ],
+  "ror_id": "https://ror.org/0190ak572",
+  "city": "New York",
+  "state": "New York",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 40.71427,
+  "lon": -74.00597,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "00e5k0821",
+  "canonical_name": "New York University Abu Dhabi",
+  "aliases": [
+   "new york university abu dhabi|abu dhabi united arab emirates"
+  ],
+  "ror_id": "https://ror.org/00e5k0821",
+  "city": "Abu Dhabi",
+  "state": null,
+  "country": "United Arab Emirates",
+  "country_code": "AE",
+  "continent": "Asia",
+  "lat": 24.45118,
+  "lon": 54.39696,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "0272j5188",
+  "canonical_name": "Northern Arizona University",
+  "aliases": [
+   "northern arizona university"
+  ],
+  "ror_id": "https://ror.org/0272j5188",
+  "city": "Flagstaff",
+  "state": "Arizona",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 35.19807,
+  "lon": -111.65127,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "03jdj4y14",
+  "canonical_name": "Nvidia",
+  "aliases": [
+   "nvidia"
+  ],
+  "ror_id": "https://ror.org/03jdj4y14",
+  "city": "Santa Clara",
+  "state": "California",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 37.35411,
+  "lon": -121.95524,
+  "types": [
+   "company",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05wx9n238",
+  "canonical_name": "OpenAI",
+  "aliases": [
+   "openai"
+  ],
+  "ror_id": "https://ror.org/05wx9n238",
+  "city": "San Francisco",
+  "state": "California",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 37.77493,
+  "lon": -122.41942,
+  "types": [
+   "company",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "m-optqc",
+  "canonical_name": "OptQC",
+  "city": "Tokyo",
+  "state": null,
+  "country": "Japan",
+  "country_code": "JP",
+  "continent": "Asia",
+  "lat": 35.68,
+  "lon": 139.76,
+  "aliases": [
+   "optqc corp"
+  ],
+  "ror_id": null,
+  "types": [],
+  "source": "manual"
+ },
+ {
+  "id": "m-oratomic",
+  "canonical_name": "Oratomic",
+  "city": "Pasadena",
+  "state": "California",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 34.147,
+  "lon": -118.144,
+  "aliases": [
+   "oratomic"
+  ],
+  "ror_id": null,
+  "types": [],
+  "source": "manual"
+ },
+ {
+  "id": "058kzsd48",
+  "canonical_name": "Paderborn University",
+  "aliases": [
+   "paderborn university"
+  ],
+  "ror_id": "https://ror.org/058kzsd48",
+  "city": "Paderborn",
+  "state": null,
+  "country": "Germany",
+  "country_code": "DE",
+  "continent": "Europe",
+  "lat": 51.71905,
+  "lon": 8.75439,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "02v51f717",
+  "canonical_name": "Peking University",
+  "aliases": [
+   "peking university"
+  ],
+  "ror_id": "https://ror.org/02v51f717",
+  "city": "Beijing",
+  "state": null,
+  "country": "China",
+  "country_code": "CN",
+  "continent": "Asia",
+  "lat": 39.9075,
+  "lon": 116.39723,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "04p491231",
+  "canonical_name": "Pennsylvania State University",
+  "aliases": [
+   "the pennsylvania state university"
+  ],
+  "ror_id": "https://ror.org/04p491231",
+  "city": "State College",
+  "state": "Pennsylvania",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 40.79339,
+  "lon": -77.86,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "013m0ej23",
+  "canonical_name": "Perimeter Institute",
+  "aliases": [
+   "perimeter institute for theoretical physics",
+   "perimeter institute for theoretical physics|waterloo ontario canada"
+  ],
+  "ror_id": "https://ror.org/013m0ej23",
+  "city": "Waterloo",
+  "state": null,
+  "country": "Canada",
+  "country_code": "CA",
+  "continent": "North America",
+  "lat": 43.4668,
+  "lon": -80.51639,
+  "types": [
+   "facility",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "01dr6c206",
+  "canonical_name": "Polish Academy of Sciences",
+  "aliases": [
+   "center for theoretical physics polish academy of sciences",
+   "polish academy of sciences|warsaw poland"
+  ],
+  "ror_id": "https://ror.org/01dr6c206",
+  "city": "Warsaw",
+  "state": null,
+  "country": "Poland",
+  "country_code": "PL",
+  "continent": "Europe",
+  "lat": 52.22977,
+  "lon": 21.01178,
+  "types": [
+   "funder",
+   "government"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "00hx57361",
+  "canonical_name": "Princeton University",
+  "aliases": [
+   "princeton university"
+  ],
+  "ror_id": "https://ror.org/00hx57361",
+  "city": "Princeton",
+  "state": "New Jersey",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 40.34872,
+  "lon": -74.65905,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "02dqehb95",
+  "canonical_name": "Purdue University West Lafayette",
+  "aliases": [
+   "purdue university"
+  ],
+  "ror_id": "https://ror.org/02dqehb95",
+  "city": "West Lafayette",
+  "state": "Indiana",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 40.42587,
+  "lon": -86.90807,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "01njdjw78",
+  "canonical_name": "QuEra Computing",
+  "aliases": [
+   "quera computing"
+  ],
+  "ror_id": "https://ror.org/01njdjw78",
+  "city": "Boston",
+  "state": "Massachusetts",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 42.35843,
+  "lon": -71.05977,
+  "types": [
+   "company"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "0507j3z22",
+  "canonical_name": "Quantinuum",
+  "aliases": [
+   "quantinuum"
+  ],
+  "ror_id": "https://ror.org/0507j3z22",
+  "city": "Cambridge",
+  "state": null,
+  "country": "United Kingdom",
+  "country_code": "GB",
+  "continent": "Europe",
+  "lat": 52.2,
+  "lon": 0.11667,
+  "types": [
+   "company"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "03qb6k992",
+  "canonical_name": "Quantum Science Center of Guangdong-Hong Kong-Macao Greater Bay Area",
+  "aliases": [
+   "quantum science center of guangdong hong kong macao greater bay area"
+  ],
+  "ror_id": "https://ror.org/03qb6k992",
+  "city": "Shenzhen",
+  "state": null,
+  "country": "China",
+  "country_code": "CN",
+  "continent": "Asia",
+  "lat": 22.54554,
+  "lon": 114.0683,
+  "types": [
+   "facility"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "m-quobly",
+  "canonical_name": "Quobly",
+  "city": "Grenoble",
+  "state": null,
+  "country": "France",
+  "country_code": "FR",
+  "continent": "Europe",
+  "lat": 45.19,
+  "lon": 5.72,
+  "aliases": [
+   "quobly"
+  ],
+  "ror_id": null,
+  "types": [],
+  "source": "manual"
+ },
+ {
+  "id": "01sjwvz98",
+  "canonical_name": "RIKEN",
+  "aliases": [
+   "riken"
+  ],
+  "ror_id": "https://ror.org/01sjwvz98",
+  "city": "Wako",
+  "state": null,
+  "country": "Japan",
+  "country_code": "JP",
+  "continent": "Asia",
+  "lat": 35.78944,
+  "lon": 139.62333,
+  "types": [
+   "facility",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "008zs3103",
+  "canonical_name": "Rice University",
+  "aliases": [
+   "rice university"
+  ],
+  "ror_id": "https://ror.org/008zs3103",
+  "city": "Houston",
+  "state": "Texas",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 29.76328,
+  "lon": -95.36327,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "001377z89",
+  "canonical_name": "Riverlane",
+  "aliases": [
+   "riverlane"
+  ],
+  "ror_id": "https://ror.org/001377z89",
+  "city": "Cambridge",
+  "state": null,
+  "country": "United Kingdom",
+  "country_code": "GB",
+  "continent": "Europe",
+  "lat": 52.2,
+  "lon": 0.11667,
+  "types": [
+   "company"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "04tsk2644",
+  "canonical_name": "Ruhr University Bochum",
+  "aliases": [
+   "ruhr universitat bochum"
+  ],
+  "ror_id": "https://ror.org/04tsk2644",
+  "city": "Bochum",
+  "state": null,
+  "country": "Germany",
+  "country_code": "DE",
+  "continent": "Europe",
+  "lat": 51.48165,
+  "lon": 7.21648,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "01apwpt12",
+  "canonical_name": "Sandia National Laboratories",
+  "aliases": [
+   "sandia national laboratories"
+  ],
+  "ror_id": "https://ror.org/01apwpt12",
+  "city": "Albuquerque",
+  "state": "New Mexico",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 35.08449,
+  "lon": -106.65114,
+  "types": [
+   "facility",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "03aydme10",
+  "canonical_name": "Scuola Normale Superiore",
+  "aliases": [
+   "scuola normale superiore"
+  ],
+  "ror_id": "https://ror.org/03aydme10",
+  "city": "Pisa",
+  "state": null,
+  "country": "Italy",
+  "country_code": "IT",
+  "continent": "Europe",
+  "lat": 43.70853,
+  "lon": 10.4036,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "0489cd473",
+  "canonical_name": "Shanghai Institute for Mathematics and Interdisciplinary Sciences",
+  "aliases": [
+   "shanghai institute for mathematics and interdisciplinary sciences"
+  ],
+  "ror_id": "https://ror.org/0489cd473",
+  "city": "Shanghai",
+  "state": null,
+  "country": "China",
+  "country_code": "CN",
+  "continent": "Asia",
+  "lat": 31.22222,
+  "lon": 121.45806,
+  "types": [
+   "government"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "03h7qq074",
+  "canonical_name": "Slovak Academy of Sciences",
+  "aliases": [
+   "mathematical institute slovak academy of sciences"
+  ],
+  "ror_id": "https://ror.org/03h7qq074",
+  "city": "Bratislava",
+  "state": null,
+  "country": "Slovakia",
+  "country_code": "SK",
+  "continent": "Europe",
+  "lat": 48.14816,
+  "lon": 17.10674,
+  "types": [
+   "funder",
+   "government"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "02en5vm52",
+  "canonical_name": "Sorbonne Université",
+  "aliases": [
+   "sorbonne universite"
+  ],
+  "ror_id": "https://ror.org/02en5vm52",
+  "city": "Paris",
+  "state": null,
+  "country": "France",
+  "country_code": "FR",
+  "continent": "Europe",
+  "lat": 48.85341,
+  "lon": 2.3488,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "00f54p054",
+  "canonical_name": "Stanford University",
+  "aliases": [
+   "stanford university"
+  ],
+  "ror_id": "https://ror.org/00f54p054",
+  "city": "Stanford",
+  "state": "California",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 37.42411,
+  "lon": -122.16608,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05qghxh33",
+  "canonical_name": "Stony Brook University",
+  "aliases": [
+   "stony brook university"
+  ],
+  "ror_id": "https://ror.org/05qghxh33",
+  "city": "Stony Brook",
+  "state": "New York",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 40.92565,
+  "lon": -73.14094,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "025r5qe02",
+  "canonical_name": "Syracuse University",
+  "aliases": [
+   "syracuse university"
+  ],
+  "ror_id": "https://ror.org/025r5qe02",
+  "city": "Syracuse",
+  "state": "New York",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 43.04812,
+  "lon": -76.14742,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "04d836q62",
+  "canonical_name": "TU Wien",
+  "aliases": [
+   "tu wien"
+  ],
+  "ror_id": "https://ror.org/04d836q62",
+  "city": "Vienna",
+  "state": null,
+  "country": "Austria",
+  "country_code": "AT",
+  "continent": "Europe",
+  "lat": 48.20849,
+  "lon": 16.37208,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "03ht1xw27",
+  "canonical_name": "Tata Institute of Fundamental Research",
+  "aliases": [
+   "tata institute of fundamental research"
+  ],
+  "ror_id": "https://ror.org/03ht1xw27",
+  "city": "Mumbai",
+  "state": null,
+  "country": "India",
+  "country_code": "IN",
+  "continent": "Asia",
+  "lat": 19.07283,
+  "lon": 72.88261,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "04qtj9h94",
+  "canonical_name": "Technical University of Denmark",
+  "aliases": [
+   "technical university of denmark"
+  ],
+  "ror_id": "https://ror.org/04qtj9h94",
+  "city": "Kongens Lyngby",
+  "state": null,
+  "country": "Denmark",
+  "country_code": "DK",
+  "continent": "Europe",
+  "lat": 55.77044,
+  "lon": 12.50378,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "02kkvpp62",
+  "canonical_name": "Technical University of Munich",
+  "aliases": [
+   "technical university of munich"
+  ],
+  "ror_id": "https://ror.org/02kkvpp62",
+  "city": "Munich",
+  "state": null,
+  "country": "Germany",
+  "country_code": "DE",
+  "continent": "Europe",
+  "lat": 48.13743,
+  "lon": 11.57549,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "03qryx823",
+  "canonical_name": "Technion – Israel Institute of Technology",
+  "aliases": [
+   "technion israel institute of technology"
+  ],
+  "ror_id": "https://ror.org/03qryx823",
+  "city": "Haifa",
+  "state": null,
+  "country": "Israel",
+  "country_code": "IL",
+  "continent": "Asia",
+  "lat": 32.81303,
+  "lon": 34.99928,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05n911h24",
+  "canonical_name": "Technische Universität Darmstadt",
+  "aliases": [
+   "technical university of darmstadt"
+  ],
+  "ror_id": "https://ror.org/05n911h24",
+  "city": "Darmstadt",
+  "state": null,
+  "country": "Germany",
+  "country_code": "DE",
+  "continent": "Europe",
+  "lat": 49.87167,
+  "lon": 8.65027,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "001kv2y39",
+  "canonical_name": "Technology Innovation Institute",
+  "aliases": [
+   "technology innovation institute",
+   "technology innovation institute|abu dhabi united arab emirates"
+  ],
+  "ror_id": "https://ror.org/001kv2y39",
+  "city": "Abu Dhabi",
+  "state": null,
+  "country": "United Arab Emirates",
+  "country_code": "AE",
+  "continent": "Asia",
+  "lat": 24.45118,
+  "lon": 54.39696,
+  "types": [
+   "facility"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "00hhjss72",
+  "canonical_name": "Tencent",
+  "aliases": [
+   "tencent"
+  ],
+  "ror_id": "https://ror.org/00hhjss72",
+  "city": "Shenzhen",
+  "state": null,
+  "country": "China",
+  "country_code": "CN",
+  "continent": "Asia",
+  "lat": 22.54554,
+  "lon": 114.0683,
+  "types": [
+   "company",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "050h0vm43",
+  "canonical_name": "The Hong Kong University of Science and Technology (Guangzhou)",
+  "aliases": [
+   "the hong kong university of science and technology guangzhou|guangzhou china"
+  ],
+  "ror_id": "https://ror.org/050h0vm43",
+  "city": "Guangzhou",
+  "state": null,
+  "country": "China",
+  "country_code": "CN",
+  "continent": "Asia",
+  "lat": 23.11667,
+  "lon": 113.25,
+  "types": [
+   "education"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "035t8zc32",
+  "canonical_name": "The University of Osaka",
+  "aliases": [
+   "the university of osaka"
+  ],
+  "ror_id": "https://ror.org/035t8zc32",
+  "city": "Osaka",
+  "state": null,
+  "country": "Japan",
+  "country_code": "JP",
+  "continent": "Asia",
+  "lat": 34.69379,
+  "lon": 135.50107,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "0384j8v12",
+  "canonical_name": "The University of Sydney",
+  "aliases": [
+   "the university of sydney"
+  ],
+  "ror_id": "https://ror.org/0384j8v12",
+  "city": "Sydney",
+  "state": null,
+  "country": "Australia",
+  "country_code": "AU",
+  "continent": "Oceania",
+  "lat": -33.86785,
+  "lon": 151.20732,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "00hj54h04",
+  "canonical_name": "The University of Texas at Austin",
+  "aliases": [
+   "the university of texas at austin"
+  ],
+  "ror_id": "https://ror.org/00hj54h04",
+  "city": "Austin",
+  "state": "Texas",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 30.26715,
+  "lon": -97.74306,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "049emcs32",
+  "canonical_name": "The University of Texas at Dallas",
+  "aliases": [
+   "the university of texas at dallas"
+  ],
+  "ror_id": "https://ror.org/049emcs32",
+  "city": "Richardson",
+  "state": "Texas",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 32.94818,
+  "lon": -96.72972,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "057zh3y96",
+  "canonical_name": "The University of Tokyo",
+  "aliases": [
+   "the university of tokyo"
+  ],
+  "ror_id": "https://ror.org/057zh3y96",
+  "city": "Tokyo",
+  "state": null,
+  "country": "Japan",
+  "country_code": "JP",
+  "continent": "Asia",
+  "lat": 35.6895,
+  "lon": 139.69171,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "04b8v1s79",
+  "canonical_name": "Tilburg University",
+  "aliases": [
+   "tilburg university"
+  ],
+  "ror_id": "https://ror.org/04b8v1s79",
+  "city": "Tilburg",
+  "state": null,
+  "country": "The Netherlands",
+  "country_code": "NL",
+  "continent": "Europe",
+  "lat": 51.55551,
+  "lon": 5.0913,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "00ff5f522",
+  "canonical_name": "Toulouse School of Economics",
+  "aliases": [
+   "toulouse school of economics"
+  ],
+  "ror_id": "https://ror.org/00ff5f522",
+  "city": "Toulouse",
+  "state": null,
+  "country": "France",
+  "country_code": "FR",
+  "continent": "Europe",
+  "lat": 43.60426,
+  "lon": 1.44367,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "02sn5gb64",
+  "canonical_name": "Toyota Technological Institute at Chicago",
+  "aliases": [
+   "toyota technological institute at chicago"
+  ],
+  "ror_id": "https://ror.org/02sn5gb64",
+  "city": "Chicago",
+  "state": "Illinois",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 41.85003,
+  "lon": -87.65005,
+  "types": [
+   "education"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "03cve4549",
+  "canonical_name": "Tsinghua University",
+  "aliases": [
+   "tsinghua university"
+  ],
+  "ror_id": "https://ror.org/03cve4549",
+  "city": "Beijing",
+  "state": null,
+  "country": "China",
+  "country_code": "CN",
+  "continent": "Asia",
+  "lat": 39.9075,
+  "lon": 116.39723,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "01naq7912",
+  "canonical_name": "Télécom Paris",
+  "aliases": [
+   "telecom paris"
+  ],
+  "ror_id": "https://ror.org/01naq7912",
+  "city": "Palaiseau",
+  "state": null,
+  "country": "France",
+  "country_code": "FR",
+  "continent": "Europe",
+  "lat": 48.71828,
+  "lon": 2.2498,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "02p0gd045",
+  "canonical_name": "Universidad Complutense de Madrid",
+  "aliases": [
+   "universidad complutense de madrid"
+  ],
+  "ror_id": "https://ror.org/02p0gd045",
+  "city": "Madrid",
+  "state": null,
+  "country": "Spain",
+  "country_code": "ES",
+  "continent": "Europe",
+  "lat": 40.4165,
+  "lon": -3.70256,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "04wffgt70",
+  "canonical_name": "Universidade Estadual de Campinas (UNICAMP)",
+  "aliases": [
+   "universidade estadual de campinas"
+  ],
+  "ror_id": "https://ror.org/04wffgt70",
+  "city": "Campinas",
+  "state": null,
+  "country": "Brazil",
+  "country_code": "BR",
+  "continent": "South America",
+  "lat": -22.90556,
+  "lon": -47.06083,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "052g8jq94",
+  "canonical_name": "Universitat Autònoma de Barcelona",
+  "aliases": [
+   "universitat autonoma de barcelona"
+  ],
+  "ror_id": "https://ror.org/052g8jq94",
+  "city": "Cerdanyola del Vallès",
+  "state": null,
+  "country": "Spain",
+  "country_code": "ES",
+  "continent": "Europe",
+  "lat": 41.49109,
+  "lon": 2.14079,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "04dkp9463",
+  "canonical_name": "University of Amsterdam",
+  "aliases": [
+   "university of amsterdam"
+  ],
+  "ror_id": "https://ror.org/04dkp9463",
+  "city": "Amsterdam",
+  "state": null,
+  "country": "The Netherlands",
+  "country_code": "NL",
+  "continent": "Europe",
+  "lat": 52.37403,
+  "lon": 4.88969,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "02s6k3f65",
+  "canonical_name": "University of Basel",
+  "aliases": [
+   "university of basel"
+  ],
+  "ror_id": "https://ror.org/02s6k3f65",
+  "city": "Basel",
+  "state": null,
+  "country": "Switzerland",
+  "country_code": "CH",
+  "continent": "Europe",
+  "lat": 47.55839,
+  "lon": 7.57327,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "0524sp257",
+  "canonical_name": "University of Bristol",
+  "aliases": [
+   "university of bristol"
+  ],
+  "ror_id": "https://ror.org/0524sp257",
+  "city": "Bristol",
+  "state": null,
+  "country": "United Kingdom",
+  "country_code": "GB",
+  "continent": "Europe",
+  "lat": 51.45523,
+  "lon": -2.59665,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "03yjb2x39",
+  "canonical_name": "University of Calgary",
+  "aliases": [
+   "university of calgary"
+  ],
+  "ror_id": "https://ror.org/03yjb2x39",
+  "city": "Calgary",
+  "state": null,
+  "country": "Canada",
+  "country_code": "CA",
+  "continent": "North America",
+  "lat": 51.05011,
+  "lon": -114.08529,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "0168r3w48",
+  "canonical_name": "University of California San Diego",
+  "aliases": [
+   "university of california san diego"
+  ],
+  "ror_id": "https://ror.org/0168r3w48",
+  "city": "San Diego",
+  "state": "California",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 32.71571,
+  "lon": -117.16472,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "01an7q238",
+  "canonical_name": "University of California, Berkeley",
+  "aliases": [
+   "university of california berkeley"
+  ],
+  "ror_id": "https://ror.org/01an7q238",
+  "city": "Berkeley",
+  "state": "California",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 37.87159,
+  "lon": -122.27275,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05rrcem69",
+  "canonical_name": "University of California, Davis",
+  "aliases": [
+   "university of california davis"
+  ],
+  "ror_id": "https://ror.org/05rrcem69",
+  "city": "Davis",
+  "state": "California",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 38.54491,
+  "lon": -121.74052,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "046rm7j60",
+  "canonical_name": "University of California, Los Angeles",
+  "aliases": [
+   "university of california los angeles"
+  ],
+  "ror_id": "https://ror.org/046rm7j60",
+  "city": "Los Angeles",
+  "state": "California",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 34.05223,
+  "lon": -118.24368,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "02t274463",
+  "canonical_name": "University of California, Santa Barbara",
+  "aliases": [
+   "university of california santa barbara"
+  ],
+  "ror_id": "https://ror.org/02t274463",
+  "city": "Santa Barbara",
+  "state": "California",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 34.42083,
+  "lon": -119.69819,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "013meh722",
+  "canonical_name": "University of Cambridge",
+  "aliases": [
+   "university of cambridge"
+  ],
+  "ror_id": "https://ror.org/013meh722",
+  "city": "Cambridge",
+  "state": null,
+  "country": "United Kingdom",
+  "country_code": "GB",
+  "continent": "Europe",
+  "lat": 52.2,
+  "lon": 0.11667,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "024mw5h28",
+  "canonical_name": "University of Chicago",
+  "aliases": [
+   "the university of chicago"
+  ],
+  "ror_id": "https://ror.org/024mw5h28",
+  "city": "Chicago",
+  "state": "Illinois",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 41.85003,
+  "lon": -87.65005,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05qbk4x57",
+  "canonical_name": "University of Chinese Academy of Sciences",
+  "aliases": [
+   "university of chinese academy of sciences"
+  ],
+  "ror_id": "https://ror.org/05qbk4x57",
+  "city": "Beijing",
+  "state": null,
+  "country": "China",
+  "country_code": "CN",
+  "continent": "Asia",
+  "lat": 39.9075,
+  "lon": 116.39723,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "00rcxh774",
+  "canonical_name": "University of Cologne",
+  "aliases": [
+   "university of cologne"
+  ],
+  "ror_id": "https://ror.org/00rcxh774",
+  "city": "Cologne",
+  "state": null,
+  "country": "Germany",
+  "country_code": "DE",
+  "continent": "Europe",
+  "lat": 50.93333,
+  "lon": 6.95,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "02ttsq026",
+  "canonical_name": "University of Colorado Boulder",
+  "aliases": [
+   "university of colorado boulder"
+  ],
+  "ror_id": "https://ror.org/02ttsq026",
+  "city": "Boulder",
+  "state": "Colorado",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 40.01499,
+  "lon": -105.27055,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "035b05819",
+  "canonical_name": "University of Copenhagen",
+  "aliases": [
+   "university of copenhagen"
+  ],
+  "ror_id": "https://ror.org/035b05819",
+  "city": "Copenhagen",
+  "state": null,
+  "country": "Denmark",
+  "country_code": "DK",
+  "continent": "Europe",
+  "lat": 55.67594,
+  "lon": 12.56553,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "01nrxwf90",
+  "canonical_name": "University of Edinburgh",
+  "aliases": [
+   "the university of edinburgh"
+  ],
+  "ror_id": "https://ror.org/01nrxwf90",
+  "city": "Edinburgh",
+  "state": null,
+  "country": "United Kingdom",
+  "country_code": "GB",
+  "continent": "Europe",
+  "lat": 55.95206,
+  "lon": -3.19648,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "011dv8m48",
+  "canonical_name": "University of Gdańsk",
+  "aliases": [
+   "university of gdansk"
+  ],
+  "ror_id": "https://ror.org/011dv8m48",
+  "city": "Gdansk",
+  "state": null,
+  "country": "Poland",
+  "country_code": "PL",
+  "continent": "Europe",
+  "lat": 54.35227,
+  "lon": 18.64912,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "01swzsf04",
+  "canonical_name": "University of Geneva",
+  "aliases": [
+   "university of geneva"
+  ],
+  "ror_id": "https://ror.org/01swzsf04",
+  "city": "Geneva",
+  "state": null,
+  "country": "Switzerland",
+  "country_code": "CH",
+  "continent": "Europe",
+  "lat": 46.20222,
+  "lon": 6.14569,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "040af2s02",
+  "canonical_name": "University of Helsinki",
+  "aliases": [
+   "university of helsinki"
+  ],
+  "ror_id": "https://ror.org/040af2s02",
+  "city": "Helsinki",
+  "state": null,
+  "country": "Finland",
+  "country_code": "FI",
+  "continent": "Europe",
+  "lat": 60.16952,
+  "lon": 24.93545,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "02zhqgq86",
+  "canonical_name": "University of Hong Kong",
+  "aliases": [
+   "the university of hong kong"
+  ],
+  "ror_id": "https://ror.org/02zhqgq86",
+  "city": "Pok Fu Lam",
+  "state": null,
+  "country": "Hong Kong",
+  "country_code": "HK",
+  "continent": "Asia",
+  "lat": 22.26861,
+  "lon": 114.12924,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "0151bmh98",
+  "canonical_name": "University of Hyogo",
+  "aliases": [
+   "university of hyogo"
+  ],
+  "ror_id": "https://ror.org/0151bmh98",
+  "city": "Kobe",
+  "state": null,
+  "country": "Japan",
+  "country_code": "JP",
+  "continent": "Asia",
+  "lat": 34.6913,
+  "lon": 135.183,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "03hbp5t65",
+  "canonical_name": "University of Idaho",
+  "aliases": [
+   "university of idaho"
+  ],
+  "ror_id": "https://ror.org/03hbp5t65",
+  "city": "Moscow",
+  "state": "Idaho",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 46.73239,
+  "lon": -117.00017,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "047426m28",
+  "canonical_name": "University of Illinois Urbana-Champaign",
+  "aliases": [
+   "university of illinois urbana champaign"
+  ],
+  "ror_id": "https://ror.org/047426m28",
+  "city": "Urbana",
+  "state": "Illinois",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 40.11059,
+  "lon": -88.20727,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05g3mes96",
+  "canonical_name": "University of Latvia",
+  "aliases": [
+   "university of latvia"
+  ],
+  "ror_id": "https://ror.org/05g3mes96",
+  "city": "Riga",
+  "state": null,
+  "country": "Latvia",
+  "country_code": "LV",
+  "continent": "Europe",
+  "lat": 56.946,
+  "lon": 24.10589,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05njb9z20",
+  "canonical_name": "University of Ljubljana",
+  "aliases": [
+   "university of ljubljana"
+  ],
+  "ror_id": "https://ror.org/05njb9z20",
+  "city": "Ljubljana",
+  "state": null,
+  "country": "Slovenia",
+  "country_code": "SI",
+  "continent": "Europe",
+  "lat": 46.05108,
+  "lon": 14.50513,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "047s2c258",
+  "canonical_name": "University of Maryland, College Park",
+  "aliases": [
+   "university of maryland college park"
+  ],
+  "ror_id": "https://ror.org/047s2c258",
+  "city": "College Park",
+  "state": "Maryland",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 38.98067,
+  "lon": -76.93692,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "00jmfr291",
+  "canonical_name": "University of Michigan",
+  "aliases": [
+   "university of michigan",
+   "university of michigan|ann arbor usa"
+  ],
+  "ror_id": "https://ror.org/00jmfr291",
+  "city": "Ann Arbor",
+  "state": "Michigan",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 42.27756,
+  "lon": -83.74088,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "017zqws13",
+  "canonical_name": "University of Minnesota",
+  "aliases": [
+   "university of minnesota twin cities"
+  ],
+  "ror_id": "https://ror.org/017zqws13",
+  "city": "Minneapolis",
+  "state": "Minnesota",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 44.97997,
+  "lon": -93.26384,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05fs6jp91",
+  "canonical_name": "University of New Mexico",
+  "aliases": [
+   "university of new mexico"
+  ],
+  "ror_id": "https://ror.org/05fs6jp91",
+  "city": "Albuquerque",
+  "state": "New Mexico",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 35.08449,
+  "lon": -106.65114,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "01ee9ar58",
+  "canonical_name": "University of Nottingham",
+  "aliases": [
+   "university of nottingham"
+  ],
+  "ror_id": "https://ror.org/01ee9ar58",
+  "city": "Nottingham",
+  "state": null,
+  "country": "United Kingdom",
+  "country_code": "GB",
+  "continent": "Europe",
+  "lat": 52.9536,
+  "lon": -1.15047,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "052gg0110",
+  "canonical_name": "University of Oxford",
+  "aliases": [
+   "university of oxford"
+  ],
+  "ror_id": "https://ror.org/052gg0110",
+  "city": "Oxford",
+  "state": null,
+  "country": "United Kingdom",
+  "country_code": "GB",
+  "continent": "Europe",
+  "lat": 51.75222,
+  "lon": -1.25596,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "00s6t1f81",
+  "canonical_name": "University of Pavia",
+  "aliases": [
+   "university of pavia"
+  ],
+  "ror_id": "https://ror.org/00s6t1f81",
+  "city": "Pavia",
+  "state": null,
+  "country": "Italy",
+  "country_code": "IT",
+  "continent": "Europe",
+  "lat": 45.19205,
+  "lon": 9.15917,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "00b30xv10",
+  "canonical_name": "University of Pennsylvania",
+  "aliases": [
+   "university of pennsylvania"
+  ],
+  "ror_id": "https://ror.org/00b30xv10",
+  "city": "Philadelphia",
+  "state": "Pennsylvania",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 39.95238,
+  "lon": -75.16362,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "03jbbze48",
+  "canonical_name": "University of San Diego",
+  "aliases": [
+   "university of san diego"
+  ],
+  "ror_id": "https://ror.org/03jbbze48",
+  "city": "San Diego",
+  "state": "California",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 32.71571,
+  "lon": -117.16472,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "02azyry73",
+  "canonical_name": "University of Siegen",
+  "aliases": [
+   "universitat siegen"
+  ],
+  "ror_id": "https://ror.org/02azyry73",
+  "city": "Siegen",
+  "state": null,
+  "country": "Germany",
+  "country_code": "DE",
+  "continent": "Europe",
+  "lat": 50.87481,
+  "lon": 8.02431,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "03taz7m60",
+  "canonical_name": "University of Southern California",
+  "aliases": [
+   "university of southern california"
+  ],
+  "ror_id": "https://ror.org/03taz7m60",
+  "city": "Los Angeles",
+  "state": "California",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 34.05223,
+  "lon": -118.24368,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "03f0f6041",
+  "canonical_name": "University of Technology Sydney",
+  "aliases": [
+   "university of technology sydney"
+  ],
+  "ror_id": "https://ror.org/03f0f6041",
+  "city": "Sydney",
+  "state": null,
+  "country": "Australia",
+  "country_code": "AU",
+  "continent": "Oceania",
+  "lat": -33.86785,
+  "lon": 151.20732,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "03dbr7087",
+  "canonical_name": "University of Toronto",
+  "aliases": [
+   "university of toronto"
+  ],
+  "ror_id": "https://ror.org/03dbr7087",
+  "city": "Toronto",
+  "state": null,
+  "country": "Canada",
+  "country_code": "CA",
+  "continent": "North America",
+  "lat": 43.70643,
+  "lon": -79.39864,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "03a1kwz48",
+  "canonical_name": "University of Tübingen",
+  "aliases": [
+   "university of tubingen"
+  ],
+  "ror_id": "https://ror.org/03a1kwz48",
+  "city": "Tübingen",
+  "state": null,
+  "country": "Germany",
+  "country_code": "DE",
+  "continent": "Europe",
+  "lat": 48.52266,
+  "lon": 9.05222,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "01a77tt86",
+  "canonical_name": "University of Warwick",
+  "aliases": [
+   "university of warwick"
+  ],
+  "ror_id": "https://ror.org/01a77tt86",
+  "city": "Coventry",
+  "state": null,
+  "country": "United Kingdom",
+  "country_code": "GB",
+  "continent": "Europe",
+  "lat": 52.40656,
+  "lon": -1.51217,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "00cvxb145",
+  "canonical_name": "University of Washington",
+  "aliases": [
+   "university of washington"
+  ],
+  "ror_id": "https://ror.org/00cvxb145",
+  "city": "Seattle",
+  "state": "Washington",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 47.60621,
+  "lon": -122.33207,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "01aff2v68",
+  "canonical_name": "University of Waterloo",
+  "aliases": [
+   "university of waterloo",
+   "university of waterloo|waterloo ontario canada"
+  ],
+  "ror_id": "https://ror.org/01aff2v68",
+  "city": "Waterloo",
+  "state": null,
+  "country": "Canada",
+  "country_code": "CA",
+  "continent": "North America",
+  "lat": 43.4668,
+  "lon": -80.51639,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "00fbnyb24",
+  "canonical_name": "University of Würzburg",
+  "aliases": [
+   "julius maximilians universitat wurzburg"
+  ],
+  "ror_id": "https://ror.org/00fbnyb24",
+  "city": "Würzburg",
+  "state": null,
+  "country": "Germany",
+  "country_code": "DE",
+  "continent": "Europe",
+  "lat": 49.79391,
+  "lon": 9.95121,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "01r9htc13",
+  "canonical_name": "Université Libre de Bruxelles",
+  "aliases": [
+   "universite libre de bruxelles|belgium"
+  ],
+  "ror_id": "https://ror.org/01r9htc13",
+  "city": "Brussels",
+  "state": null,
+  "country": "Belgium",
+  "country_code": "BE",
+  "continent": "Europe",
+  "lat": 50.85045,
+  "lon": 4.34878,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05f82e368",
+  "canonical_name": "Université Paris Cité",
+  "aliases": [
+   "universite paris cite"
+  ],
+  "ror_id": "https://ror.org/05f82e368",
+  "city": "Paris",
+  "state": null,
+  "country": "France",
+  "country_code": "FR",
+  "continent": "Europe",
+  "lat": 48.85341,
+  "lon": 2.3488,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "01ahyrz84",
+  "canonical_name": "Université de Toulouse",
+  "aliases": [
+   "universite de toulouse"
+  ],
+  "ror_id": "https://ror.org/01ahyrz84",
+  "city": "Toulouse",
+  "state": null,
+  "country": "France",
+  "country_code": "FR",
+  "continent": "Europe",
+  "lat": 43.60426,
+  "lon": 1.44367,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "033vjfk17",
+  "canonical_name": "Wuhan University",
+  "aliases": [
+   "wuhan university"
+  ],
+  "ror_id": "https://ror.org/033vjfk17",
+  "city": "Wuhan",
+  "state": null,
+  "country": "China",
+  "country_code": "CN",
+  "continent": "Asia",
+  "lat": 30.58333,
+  "lon": 114.26667,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "m-xanadu",
+  "canonical_name": "Xanadu",
+  "city": "Toronto",
+  "state": null,
+  "country": "Canada",
+  "country_code": "CA",
+  "continent": "North America",
+  "lat": 43.65,
+  "lon": -79.38,
+  "aliases": [
+   "xanadu"
+  ],
+  "ror_id": null,
+  "types": [],
+  "source": "manual"
+ },
+ {
+  "id": "03v76x132",
+  "canonical_name": "Yale University",
+  "aliases": [
+   "yale university"
+  ],
+  "ror_id": "https://ror.org/03v76x132",
+  "city": "New Haven",
+  "state": "Connecticut",
+  "country": "United States",
+  "country_code": "US",
+  "continent": "North America",
+  "lat": 41.30815,
+  "lon": -72.92816,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05a0dhs15",
+  "canonical_name": "École Normale Supérieure - PSL",
+  "aliases": [
+   "ecole normale superieure"
+  ],
+  "ror_id": "https://ror.org/05a0dhs15",
+  "city": "Paris",
+  "state": null,
+  "country": "France",
+  "country_code": "FR",
+  "continent": "Europe",
+  "lat": 48.85341,
+  "lon": 2.3488,
+  "types": [
+   "funder",
+   "other"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "04zmssz18",
+  "canonical_name": "École Normale Supérieure de Lyon",
+  "aliases": [
+   "ecole normale superieure de lyon",
+   "ecole normale superieure de lyon|lyon france"
+  ],
+  "ror_id": "https://ror.org/04zmssz18",
+  "city": "Lyon",
+  "state": null,
+  "country": "France",
+  "country_code": "FR",
+  "continent": "Europe",
+  "lat": 45.74906,
+  "lon": 4.84789,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "05hy3tk52",
+  "canonical_name": "École Polytechnique",
+  "aliases": [
+   "ecole polytechnique"
+  ],
+  "ror_id": "https://ror.org/05hy3tk52",
+  "city": "Palaiseau",
+  "state": null,
+  "country": "France",
+  "country_code": "FR",
+  "continent": "Europe",
+  "lat": 48.71828,
+  "lon": 2.2498,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ },
+ {
+  "id": "02s376052",
+  "canonical_name": "École Polytechnique Fédérale de Lausanne",
+  "aliases": [
+   "ecole polytechnique federale de lausanne"
+  ],
+  "ror_id": "https://ror.org/02s376052",
+  "city": "Lausanne",
+  "state": null,
+  "country": "Switzerland",
+  "country_code": "CH",
+  "continent": "Europe",
+  "lat": 46.516,
+  "lon": 6.63282,
+  "types": [
+   "education",
+   "funder"
+  ],
+  "source": "ror"
+ }
+]

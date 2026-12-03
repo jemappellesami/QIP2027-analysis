@@ -1,0 +1,9 @@
+{
+ "sample": "all 160 QIP 2027 papers first rated above 0, plus the 10 zero-rated papers with any strong AI term in their text",
+ "compared": 167,
+ "exact_agreement": 158,
+ "rate": 0.946,
+ "within_one_level": 165,
+ "not_compared": 3,
+ "notes": "Second rater was blind to the first rating and saw untruncated passages. 3 papers could not be compared because the passage builder found no passage for them. Of the 9 disagreements, 7 were between adjacent levels and were resolved to the lower level; in 2 the second rater's passages missed the statement (the first rater's quote was verified in the paper text) and the first rating stands."
+}

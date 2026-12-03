@@ -1,0 +1,279 @@
+{"raw": "AMSS-CAS", "institutions": [{"name": "Academy of Mathematics and Systems Science, Chinese Academy of Sciences", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "AWS Center for Quantum Computing", "institutions": [{"name": "Amazon", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "Academy of Mathematics and Systems Science, Chinese Academy of Sciences", "institutions": [{"name": "Academy of Mathematics and Systems Science, Chinese Academy of Sciences", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Aix-Marseille University", "institutions": [{"name": "Aix-Marseille Université", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Alfréd Rényi Institute of Mathematics", "institutions": [{"name": "Alfréd Rényi Institute of Mathematics", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Amazon", "institutions": [{"name": "Amazon", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "Amazon, Caltech", "institutions": [{"name": "Amazon", "site": "", "kind": "company"}, {"name": "California Institute of Technology", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Autonomous University of Barcelona", "institutions": [{"name": "Universitat Autònoma de Barcelona", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Beijing International Center for Mathematical Research, Peking University", "institutions": [{"name": "Peking University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Beijing Normal University", "institutions": [{"name": "Beijing Normal University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Berlin Free University", "institutions": [{"name": "Freie Universität Berlin", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Bob) Bao (Centrum Wiskunde \\& Informatica (CWI) and QuSoft", "institutions": [{"name": "Centrum Wiskunde & Informatica (CWI)", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Bocconi University", "institutions": [{"name": "Bocconi University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Boston University", "institutions": [{"name": "Boston University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "CMU", "institutions": [{"name": "Carnegie Mellon University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "CNRS, Université Paris Cité", "institutions": [{"name": "Centre National de la Recherche Scientifique (CNRS)", "site": "", "kind": "institute"}, {"name": "Université Paris Cité", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "CNRS, Université Paris Cité, IRIF", "institutions": [{"name": "Centre National de la Recherche Scientifique (CNRS)", "site": "", "kind": "institute"}, {"name": "Université Paris Cité", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "CPHT, LIX, CNRS, Inria, École polytechnique, Institut Polytechnique de Paris", "institutions": [{"name": "Centre National de la Recherche Scientifique (CNRS)", "site": "", "kind": "institute"}, {"name": "Inria", "site": "", "kind": "institute"}, {"name": "École polytechnique", "site": "", "kind": "university"}, {"name": "Institut Polytechnique de Paris", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "CUNEF Universidad", "institutions": [{"name": "CUNEF Universidad", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "CWI & QuSoft", "institutions": [{"name": "Centrum Wiskunde & Informatica (CWI)", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "California Institute of Technology", "institutions": [{"name": "California Institute of Technology", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "California Institute of Technology, Oratomic", "institutions": [{"name": "California Institute of Technology", "site": "", "kind": "university"}, {"name": "Oratomic", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "California Institute of Technology, Scuola Normale Superiore", "institutions": [{"name": "California Institute of Technology", "site": "", "kind": "university"}, {"name": "Scuola Normale Superiore", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Caltech", "institutions": [{"name": "California Institute of Technology", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Cambridge University", "institutions": [{"name": "University of Cambridge", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Carnegie Mellon University", "institutions": [{"name": "Carnegie Mellon University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Center for Theoretical Physics -- a Leinweber Institute, MIT.", "institutions": [{"name": "Massachusetts Institute of Technology", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Center for Theoretical Physics PAS", "institutions": [{"name": "Center for Theoretical Physics, Polish Academy of Sciences", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Centre for Quantum Technologies, NUS", "institutions": [{"name": "National University of Singapore", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Centre for Quantum Technologies, National University of Singapore", "institutions": [{"name": "National University of Singapore", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Centrum Wiskunde & Informatica (CWI)", "institutions": [{"name": "Centrum Wiskunde & Informatica (CWI)", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Centrum Wiskunde \\& Informatica (CWI) and QuSoft", "institutions": [{"name": "Centrum Wiskunde & Informatica (CWI)", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Chinese University of Hong Kong, Shenzhen/International Quantum Academy/Nagoya University", "institutions": [{"name": "The Chinese University of Hong Kong, Shenzhen", "site": "Shenzhen, China", "kind": "university"}, {"name": "International Quantum Academy", "site": "", "kind": "institute"}, {"name": "Nagoya University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Chungbuk National University", "institutions": [{"name": "Chungbuk National University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Columbia University", "institutions": [{"name": "Columbia University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Columbia University and IBM Research", "institutions": [{"name": "Columbia University", "site": "", "kind": "university"}, {"name": "IBM", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "Concordia University", "institutions": [{"name": "Concordia University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Cornell University", "institutions": [{"name": "Cornell University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Dahlem Center for Complex Quantum Systems, Freie Universität Berlin", "institutions": [{"name": "Freie Universität Berlin", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Department of Physics and Astronomy, Purdue University", "institutions": [{"name": "Purdue University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Department of Physics, University of Toronto", "institutions": [{"name": "University of Toronto", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Duke University", "institutions": [{"name": "Duke University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "ELTE Eötvös Loránd University", "institutions": [{"name": "Eötvös Loránd University (ELTE)", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "ENS Lyon and Inria", "institutions": [{"name": "École normale supérieure de Lyon", "site": "", "kind": "university"}, {"name": "Inria", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "ENS, INRIA", "institutions": [{"name": "École normale supérieure", "site": "", "kind": "university"}, {"name": "Inria", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "EPFL", "institutions": [{"name": "École Polytechnique Fédérale de Lausanne", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "ETH", "institutions": [{"name": "ETH Zurich", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "ETH Zurich", "institutions": [{"name": "ETH Zurich", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "ETH Zurich / IBM Research", "institutions": [{"name": "ETH Zurich", "site": "", "kind": "university"}, {"name": "IBM", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "ETH Zurich, UC Berkeley", "institutions": [{"name": "ETH Zurich", "site": "", "kind": "university"}, {"name": "University of California, Berkeley", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "ETH Zürich", "institutions": [{"name": "ETH Zurich", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "FU Berlin", "institutions": [{"name": "Freie Universität Berlin", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Florida State University", "institutions": [{"name": "Florida State University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Foxconn Research", "institutions": [{"name": "Hon Hai Technology Group (Foxconn)", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "Foxconn) Research Institute", "institutions": [{"name": "Hon Hai Technology Group (Foxconn)", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "Freie Universität Berlin", "institutions": [{"name": "Freie Universität Berlin", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Fudan University", "institutions": [{"name": "Fudan University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Fujitsu Research", "institutions": [{"name": "Fujitsu", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "Google", "institutions": [{"name": "Google", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "Google DeepMind", "institutions": [{"name": "Google", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "Google Quantum AI", "institutions": [{"name": "Google", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "Google Quantum AI, MIT", "institutions": [{"name": "Google", "site": "", "kind": "company"}, {"name": "Massachusetts Institute of Technology", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Google Quantum AI, Stanford University", "institutions": [{"name": "Google", "site": "", "kind": "company"}, {"name": "Stanford University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Graduate School of Mathematics, Nagoya University", "institutions": [{"name": "Nagoya University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Griffith University", "institutions": [{"name": "Griffith University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Harvard University", "institutions": [{"name": "Harvard University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Heinrich Heine University Dusseldorf", "institutions": [{"name": "Heinrich Heine University Düsseldorf", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Hon Hai (Foxconn) Research Institute", "institutions": [{"name": "Hon Hai Technology Group (Foxconn)", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "IBM", "institutions": [{"name": "IBM", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "IBM Quantum", "institutions": [{"name": "IBM", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "IBM Research", "institutions": [{"name": "IBM", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "IBM Research and Columbia University", "institutions": [{"name": "IBM", "site": "", "kind": "company"}, {"name": "Columbia University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "IBM T.J. Watson Research Center", "institutions": [{"name": "IBM", "site": "Yorktown Heights, USA", "kind": "company"}], "unclear": false}
+{"raw": "ICFO - The Institute of Photonic Sciences, Barcelona, Spain", "institutions": [{"name": "ICFO - The Institute of Photonic Sciences", "site": "Barcelona, Spain", "kind": "institute"}], "unclear": false}
+{"raw": "IIT Bombay", "institutions": [{"name": "Indian Institute of Technology Bombay", "site": "Mumbai, India", "kind": "university"}], "unclear": false}
+{"raw": "IPM, Tehran", "institutions": [{"name": "Institute for Research in Fundamental Sciences (IPM)", "site": "Tehran, Iran", "kind": "institute"}], "unclear": false}
+{"raw": "IQOQI - Vienna, Austrian Academy of Sciences", "institutions": [{"name": "Institute for Quantum Optics and Quantum Information (IQOQI) Vienna", "site": "Vienna, Austria", "kind": "institute"}], "unclear": false}
+{"raw": "Indian Statistical Institute, Bangalore", "institutions": [{"name": "Indian Statistical Institute", "site": "Bangalore, India", "kind": "institute"}], "unclear": false}
+{"raw": "Inria", "institutions": [{"name": "Inria", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Inria Saclay", "institutions": [{"name": "Inria", "site": "Saclay, France", "kind": "institute"}], "unclear": false}
+{"raw": "Inria and Télécom Paris", "institutions": [{"name": "Inria", "site": "", "kind": "institute"}, {"name": "Télécom Paris", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Inria and École Polytechnique", "institutions": [{"name": "Inria", "site": "", "kind": "institute"}, {"name": "École polytechnique", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Inria, ENS Lyon", "institutions": [{"name": "Inria", "site": "", "kind": "institute"}, {"name": "École normale supérieure de Lyon", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Inria, IPP", "institutions": [{"name": "Inria", "site": "", "kind": "institute"}, {"name": "Institut Polytechnique de Paris", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Institute for Research in Fundamental Sciences (IPM)", "institutions": [{"name": "Institute for Research in Fundamental Sciences (IPM)", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Institute for Theoretical Physics, University of Cologne", "institutions": [{"name": "University of Cologne", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Institute of Quantum Optics and Quantum Information (IQOQI) Vienna", "institutions": [{"name": "Institute for Quantum Optics and Quantum Information (IQOQI) Vienna", "site": "Vienna, Austria", "kind": "institute"}], "unclear": false}
+{"raw": "Institute of Science Tokyo", "institutions": [{"name": "Institute of Science Tokyo", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Instituto de Matemática, Estatística e Computação Científica, Universidade Estadual de Campinas", "institutions": [{"name": "Universidade Estadual de Campinas", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "IonQ", "institutions": [{"name": "IonQ", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "JPMorganChase", "institutions": [{"name": "JPMorgan Chase", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "Joint Quantum Institute and Joint Center for Quantum Information and Computer Science, NIST/University of Maryland", "institutions": [{"name": "National Institute of Standards and Technology", "site": "", "kind": "government"}, {"name": "University of Maryland, College Park", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "KAIST", "institutions": [{"name": "Korea Advanced Institute of Science and Technology", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Korea Advanced Institute of Science and Technology", "institutions": [{"name": "Korea Advanced Institute of Science and Technology", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Kyushu University", "institutions": [{"name": "Kyushu University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "LMU Munich", "institutions": [{"name": "Ludwig-Maximilians-Universität München", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Leibniz Universität Hannover, Germany", "institutions": [{"name": "Leibniz Universität Hannover", "site": "Germany", "kind": "university"}], "unclear": false}
+{"raw": "Leiden University", "institutions": [{"name": "Leiden University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Ludwig-Maximilians-Universität München", "institutions": [{"name": "Ludwig-Maximilians-Universität München", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "MIT", "institutions": [{"name": "Massachusetts Institute of Technology", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "MIT, IBM", "institutions": [{"name": "Massachusetts Institute of Technology", "site": "", "kind": "university"}, {"name": "IBM", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "MIT, UC Berkeley Simons Institute", "institutions": [{"name": "Massachusetts Institute of Technology", "site": "", "kind": "university"}, {"name": "University of California, Berkeley", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Macquarie University", "institutions": [{"name": "Macquarie University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Massachusetts Institute of Technology", "institutions": [{"name": "Massachusetts Institute of Technology", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Mathematical Institute, Slovak Academy of Sciences", "institutions": [{"name": "Mathematical Institute, Slovak Academy of Sciences", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Max Planck Institute of Quantum Optics", "institutions": [{"name": "Max Planck Institute of Quantum Optics", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Microsoft Quantum", "institutions": [{"name": "Microsoft", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "NIST/University of Maryland", "institutions": [{"name": "National Institute of Standards and Technology", "site": "", "kind": "government"}, {"name": "University of Maryland, College Park", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "NTT", "institutions": [{"name": "NTT", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "NTT Research", "institutions": [{"name": "NTT", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "NUS", "institutions": [{"name": "National University of Singapore", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "NVIDIA", "institutions": [{"name": "NVIDIA", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "NYU", "institutions": [{"name": "New York University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "NYU Abu Dhabi", "institutions": [{"name": "New York University Abu Dhabi", "site": "Abu Dhabi, United Arab Emirates", "kind": "university"}], "unclear": false}
+{"raw": "Nagoya University", "institutions": [{"name": "Nagoya University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Nanjing University", "institutions": [{"name": "Nanjing University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "National Institute of Informatics", "institutions": [{"name": "National Institute of Informatics", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "National Institute of Standards and Technology (NIST) and University of Maryland, College Park", "institutions": [{"name": "National Institute of Standards and Technology", "site": "", "kind": "government"}, {"name": "University of Maryland, College Park", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "National Taiwan University", "institutions": [{"name": "National Taiwan University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "National University of Singapore", "institutions": [{"name": "National University of Singapore", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "New York University", "institutions": [{"name": "New York University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Northern Arizona University", "institutions": [{"name": "Northern Arizona University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Nvidia", "institutions": [{"name": "NVIDIA", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "OpenAI", "institutions": [{"name": "OpenAI", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "OptQC Corp.", "institutions": [{"name": "OptQC Corp.", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "Oratomic", "institutions": [{"name": "Oratomic", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "Oratomic, California Institute of Technology", "institutions": [{"name": "Oratomic", "site": "", "kind": "company"}, {"name": "California Institute of Technology", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Paderborn University", "institutions": [{"name": "Paderborn University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Peking University", "institutions": [{"name": "Peking University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Penn State University", "institutions": [{"name": "The Pennsylvania State University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Perimeter Institute for Theoretical Physics", "institutions": [{"name": "Perimeter Institute for Theoretical Physics", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Perimeter Institute for Theoretical Physics, Waterloo, Ontario, Canada and Institute for Quantum Computing, Waterloo, Ontario, Canada", "institutions": [{"name": "Perimeter Institute for Theoretical Physics", "site": "Waterloo, Ontario, Canada", "kind": "institute"}, {"name": "University of Waterloo", "site": "Waterloo, Ontario, Canada", "kind": "university"}], "unclear": false}
+{"raw": "Perimeter Institute for theoretical physics", "institutions": [{"name": "Perimeter Institute for Theoretical Physics", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Perimeter Institute for theoretical physics, Institute for Quantum Computing", "institutions": [{"name": "Perimeter Institute for Theoretical Physics", "site": "", "kind": "institute"}, {"name": "University of Waterloo", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Polish Academy of Sciences, Warsaw, Poland", "institutions": [{"name": "Polish Academy of Sciences", "site": "Warsaw, Poland", "kind": "institute"}], "unclear": false}
+{"raw": "Princeton", "institutions": [{"name": "Princeton University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Princeton University", "institutions": [{"name": "Princeton University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Purdue University", "institutions": [{"name": "Purdue University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "QMATH, University of Copenhagen", "institutions": [{"name": "University of Copenhagen", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "QuEra Computing", "institutions": [{"name": "QuEra Computing", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "QuEra Computing Inc., University of Maryland, College Park", "institutions": [{"name": "QuEra Computing", "site": "", "kind": "company"}, {"name": "University of Maryland, College Park", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "QuEra, NIST", "institutions": [{"name": "QuEra Computing", "site": "", "kind": "company"}, {"name": "National Institute of Standards and Technology", "site": "", "kind": "government"}], "unclear": false}
+{"raw": "QuICS", "institutions": [{"name": "University of Maryland, College Park", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "QuSoft & CWI", "institutions": [{"name": "Centrum Wiskunde & Informatica (CWI)", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "QuSoft and University of Amsterdam", "institutions": [{"name": "University of Amsterdam", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "QuSoft, CWI and Télécom Paris, Institut Polytechnique de Paris", "institutions": [{"name": "Centrum Wiskunde & Informatica (CWI)", "site": "", "kind": "institute"}, {"name": "Télécom Paris", "site": "", "kind": "university"}, {"name": "Institut Polytechnique de Paris", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "QuSoft, CWI and University of Amsterdam", "institutions": [{"name": "Centrum Wiskunde & Informatica (CWI)", "site": "", "kind": "institute"}, {"name": "University of Amsterdam", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "QuSoft, Leiden University", "institutions": [{"name": "Leiden University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "QuSoft, University of Amsterdam", "institutions": [{"name": "University of Amsterdam", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Quantinuum", "institutions": [{"name": "Quantinuum", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "Quantum Science Center of Guangdong-Hong Kong-Macao Greater Bay Area", "institutions": [{"name": "Quantum Science Center of Guangdong-Hong Kong-Macao Greater Bay Area", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "QudeLeap Research", "institutions": [], "unclear": true}
+{"raw": "Quobly", "institutions": [{"name": "Quobly", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "RIKEN", "institutions": [{"name": "RIKEN", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "RIMS, Kyoto University", "institutions": [{"name": "Kyoto University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Rice University and The University of Texas at Dallas", "institutions": [{"name": "Rice University", "site": "", "kind": "university"}, {"name": "The University of Texas at Dallas", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Riverlane", "institutions": [{"name": "Riverlane", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "Riverlane, Astex Pharmaceuticals", "institutions": [{"name": "Riverlane", "site": "", "kind": "company"}, {"name": "Astex Pharmaceuticals", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "Ruhr-University Bochum", "institutions": [{"name": "Ruhr-Universität Bochum", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Ruhr-Universität Bochum", "institutions": [{"name": "Ruhr-Universität Bochum", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Rényi Institute", "institutions": [{"name": "Alfréd Rényi Institute of Mathematics", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Rényi Institute of Mathematics", "institutions": [{"name": "Alfréd Rényi Institute of Mathematics", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Sandia National Laboratories", "institutions": [{"name": "Sandia National Laboratories", "site": "", "kind": "government"}], "unclear": false}
+{"raw": "School of Artificial Intelligence, Wuhan University", "institutions": [{"name": "Wuhan University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "School of Mathematical Sciences, Peking University", "institutions": [{"name": "Peking University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "School of Mathematics and Statistics, Wuhan University", "institutions": [{"name": "Wuhan University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Scuola Normale Superiore", "institutions": [{"name": "Scuola Normale Superiore", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Shanghai Institute for Mathematics and Interdisciplinary Science", "institutions": [{"name": "Shanghai Institute for Mathematics and Interdisciplinary Sciences", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Simons Institute & UC Berkeley", "institutions": [{"name": "University of California, Berkeley", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Simons Institute and UC Berkeley", "institutions": [{"name": "University of California, Berkeley", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Simons Institute for the Theory of Computing, University of California, Berkeley", "institutions": [{"name": "University of California, Berkeley", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Sorbonne Université, CNRS, LIP6, Instituto de Matemática, Estatística e Computação Científica, Universidade Estadual de Campinas", "institutions": [{"name": "Sorbonne Université", "site": "", "kind": "university"}, {"name": "Centre National de la Recherche Scientifique (CNRS)", "site": "", "kind": "institute"}, {"name": "Universidade Estadual de Campinas", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Sorbonne university", "institutions": [{"name": "Sorbonne Université", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Stanford", "institutions": [{"name": "Stanford University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Stanford University", "institutions": [{"name": "Stanford University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "State Key Laboratory of Novel Software Technology, Nanjing University, Nanjing 210023, China", "institutions": [{"name": "Nanjing University", "site": "Nanjing, China", "kind": "university"}], "unclear": false}
+{"raw": "State Key Laboratory of Novel Software Technology, Nanjing University, Nanjing 210023, China Hefei National Laboratory, Hefei 230088, China", "institutions": [{"name": "Nanjing University", "site": "Nanjing, China", "kind": "university"}, {"name": "Hefei National Laboratory", "site": "Hefei, China", "kind": "government"}], "unclear": false}
+{"raw": "Stony Brook University", "institutions": [{"name": "Stony Brook University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Syracuse University", "institutions": [{"name": "Syracuse University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "TII Abu Dhabi", "institutions": [{"name": "Technology Innovation Institute", "site": "Abu Dhabi, United Arab Emirates", "kind": "institute"}], "unclear": false}
+{"raw": "Tata Institute of Fundamental Research", "institutions": [{"name": "Tata Institute of Fundamental Research", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Technical University of Darmstadt", "institutions": [{"name": "Technical University of Darmstadt", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Technical University of Denmark", "institutions": [{"name": "Technical University of Denmark", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Technical University of Munich", "institutions": [{"name": "Technical University of Munich", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Technical University of Vienna", "institutions": [{"name": "TU Wien", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Technion - Israel Institute of Technology", "institutions": [{"name": "Technion - Israel Institute of Technology", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Technology Innovation Institute", "institutions": [{"name": "Technology Innovation Institute", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Tencent", "institutions": [{"name": "Tencent", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "The Hong Kong University of Science and Technology (Guangzhou)", "institutions": [{"name": "The Hong Kong University of Science and Technology (Guangzhou)", "site": "Guangzhou, China", "kind": "university"}], "unclear": false}
+{"raw": "The University of Chicago", "institutions": [{"name": "The University of Chicago", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "The University of Hong Kong", "institutions": [{"name": "The University of Hong Kong", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "The University of Osaka", "institutions": [{"name": "The University of Osaka", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "The University of Sydney", "institutions": [{"name": "The University of Sydney", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "The University of Tokyo", "institutions": [{"name": "The University of Tokyo", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Tilburg University", "institutions": [{"name": "Tilburg University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Toulouse School of Economics", "institutions": [{"name": "Toulouse School of Economics", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Toyota Technological Institute at Chicago", "institutions": [{"name": "Toyota Technological Institute at Chicago", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Tsinghua University", "institutions": [{"name": "Tsinghua University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Télécom Paris, Institut Polytechnique de Paris", "institutions": [{"name": "Télécom Paris", "site": "", "kind": "university"}, {"name": "Institut Polytechnique de Paris", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "UC Berkeley", "institutions": [{"name": "University of California, Berkeley", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "UC Berkeley and MIT", "institutions": [{"name": "University of California, Berkeley", "site": "", "kind": "university"}, {"name": "Massachusetts Institute of Technology", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "UC Berkeley, Google Quantum AI", "institutions": [{"name": "University of California, Berkeley", "site": "", "kind": "university"}, {"name": "Google", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "UC Berkerly", "institutions": [{"name": "University of California, Berkeley", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "UC Davis", "institutions": [{"name": "University of California, Davis", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "UCLA", "institutions": [{"name": "University of California, Los Angeles", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "UCSB", "institutions": [{"name": "University of California, Santa Barbara", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "UCSD", "institutions": [{"name": "University of California, San Diego", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "UIUC", "institutions": [{"name": "University of Illinois Urbana-Champaign", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "UIUC and NTT Research", "institutions": [{"name": "University of Illinois Urbana-Champaign", "site": "", "kind": "university"}, {"name": "NTT", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "USC", "institutions": [{"name": "University of Southern California", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "UT Austin", "institutions": [{"name": "The University of Texas at Austin", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "UT Austin, IBM Research, QuICS UMD", "institutions": [{"name": "The University of Texas at Austin", "site": "", "kind": "university"}, {"name": "IBM", "site": "", "kind": "company"}, {"name": "University of Maryland, College Park", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Unaffiliated", "institutions": [], "unclear": true}
+{"raw": "Unité de Mathématiques Pures et Appliquées, CNRS - ENS Lyon, Lyon, France", "institutions": [{"name": "Centre National de la Recherche Scientifique (CNRS)", "site": "Lyon, France", "kind": "institute"}, {"name": "École normale supérieure de Lyon", "site": "Lyon, France", "kind": "university"}], "unclear": false}
+{"raw": "Universidad Complutense de Madrid and ICMAT", "institutions": [{"name": "Universidad Complutense de Madrid", "site": "", "kind": "university"}, {"name": "Instituto de Ciencias Matemáticas (ICMAT)", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "University Mohammed VI Polytechnic", "institutions": [{"name": "Mohammed VI Polytechnic University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Basel", "institutions": [{"name": "University of Basel", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Bristol", "institutions": [{"name": "University of Bristol", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Calgary", "institutions": [{"name": "University of Calgary", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of California Berkeley", "institutions": [{"name": "University of California, Berkeley", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of California San Diego", "institutions": [{"name": "University of California, San Diego", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of California, Berkeley", "institutions": [{"name": "University of California, Berkeley", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of California, San Diego", "institutions": [{"name": "University of California, San Diego", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of California, Santa Barbara", "institutions": [{"name": "University of California, Santa Barbara", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Cambridge", "institutions": [{"name": "University of Cambridge", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Chicago", "institutions": [{"name": "The University of Chicago", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Colorado Boulder", "institutions": [{"name": "University of Colorado Boulder", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Copenhagen", "institutions": [{"name": "University of Copenhagen", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Edinburgh", "institutions": [{"name": "The University of Edinburgh", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Gdansk", "institutions": [{"name": "University of Gdańsk", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Geneva", "institutions": [{"name": "University of Geneva", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Geneva & Constructor University", "institutions": [{"name": "University of Geneva", "site": "", "kind": "university"}, {"name": "Constructor University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Helsinki", "institutions": [{"name": "University of Helsinki", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Hyogo", "institutions": [{"name": "University of Hyogo", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Idaho", "institutions": [{"name": "University of Idaho", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Illinois Urbana-Champaign", "institutions": [{"name": "University of Illinois Urbana-Champaign", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Illinois Urbana-Champaign and NTT Research", "institutions": [{"name": "University of Illinois Urbana-Champaign", "site": "", "kind": "university"}, {"name": "NTT", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "University of Illinois Urbana-Champaign, NTT Research", "institutions": [{"name": "University of Illinois Urbana-Champaign", "site": "", "kind": "university"}, {"name": "NTT", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "University of Latvia", "institutions": [{"name": "University of Latvia", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Ljubljana", "institutions": [{"name": "University of Ljubljana", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Maryland", "institutions": [{"name": "University of Maryland, College Park", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Maryland, College Park", "institutions": [{"name": "University of Maryland, College Park", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Maryland, College Park. QuEra Computing Inc.", "institutions": [{"name": "University of Maryland, College Park", "site": "", "kind": "university"}, {"name": "QuEra Computing", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "University of Michigan", "institutions": [{"name": "University of Michigan", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Michigan, Ann Arbor", "institutions": [{"name": "University of Michigan", "site": "Ann Arbor, USA", "kind": "university"}], "unclear": false}
+{"raw": "University of Minnesota Twin Cities", "institutions": [{"name": "University of Minnesota Twin Cities", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of New Mexico", "institutions": [{"name": "University of New Mexico", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Nottingham", "institutions": [{"name": "University of Nottingham", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Oxford", "institutions": [{"name": "University of Oxford", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Pavia", "institutions": [{"name": "University of Pavia", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Pennsylvania", "institutions": [{"name": "University of Pennsylvania", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of San Diego", "institutions": [{"name": "University of San Diego", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Sydney", "institutions": [{"name": "The University of Sydney", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Technology Sydney", "institutions": [{"name": "University of Technology Sydney", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Texas at Austin", "institutions": [{"name": "The University of Texas at Austin", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Tokyo", "institutions": [{"name": "The University of Tokyo", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Tokyo, RIKEN", "institutions": [{"name": "The University of Tokyo", "site": "", "kind": "university"}, {"name": "RIKEN", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "University of Toronto", "institutions": [{"name": "University of Toronto", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Tübingen", "institutions": [{"name": "University of Tübingen", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Warwick", "institutions": [{"name": "University of Warwick", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Washington", "institutions": [{"name": "University of Washington", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Waterloo", "institutions": [{"name": "University of Waterloo", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Waterloo, IQC", "institutions": [{"name": "University of Waterloo", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Waterloo, Perimeter Institute for Theoretical Physics", "institutions": [{"name": "University of Waterloo", "site": "", "kind": "university"}, {"name": "Perimeter Institute for Theoretical Physics", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Universit´e de Toulouse, CNRS", "institutions": [{"name": "Université de Toulouse", "site": "", "kind": "university"}, {"name": "Centre National de la Recherche Scientifique (CNRS)", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Universität Siegen", "institutions": [{"name": "Universität Siegen", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Universität Würzburg", "institutions": [{"name": "Julius-Maximilians-Universität Würzburg", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Université Paris Cité, CNRS, IRIF", "institutions": [{"name": "Université Paris Cité", "site": "", "kind": "university"}, {"name": "Centre National de la Recherche Scientifique (CNRS)", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Université de Toulouse", "institutions": [{"name": "Université de Toulouse", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Université libre de Bruxelles, Belgium", "institutions": [{"name": "Université libre de Bruxelles", "site": "Belgium", "kind": "university"}], "unclear": false}
+{"raw": "Wigner Institute of Physics", "institutions": [{"name": "Wigner Research Centre for Physics", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Wigner Reseach Centre for Physics", "institutions": [{"name": "Wigner Research Centre for Physics", "site": "", "kind": "institute"}], "unclear": false}
+{"raw": "Wuhan University", "institutions": [{"name": "Wuhan University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Xanadu", "institutions": [{"name": "Xanadu", "site": "", "kind": "company"}], "unclear": false}
+{"raw": "Yale", "institutions": [{"name": "Yale University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Yale University", "institutions": [{"name": "Yale University", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "École Polytechnique Fédérale de Lausanne", "institutions": [{"name": "École Polytechnique Fédérale de Lausanne", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "University of Chinese Academy of Sciences", "institutions": [{"name": "University of Chinese Academy of Sciences", "site": "", "kind": "university"}], "unclear": false}
+{"raw": "Institute of Software, Chinese Academy of Sciences", "institutions": [{"name": "Institute of Software, Chinese Academy of Sciences", "site": "", "kind": "institute"}], "unclear": false}

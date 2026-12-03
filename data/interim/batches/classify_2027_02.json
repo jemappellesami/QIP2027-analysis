@@ -1,0 +1,396 @@
+[
+ {
+  "id": "2027-0486",
+  "title": "Fault-tolerant interfaces for quantum LDPC codes",
+  "abstract": "The preparation of a quantum state using a noisy quantum computer (gate noise strength $\\delta$), will necessarily affect an O($\\delta$)-fraction of the qubits, no matter which protocol is used. Here, we show that fault-tolerant quantum state preparation can be achieved with constant qubit overhead improving on previous constructions requiring polylogarithmic overhead. To achieve this, we add to the toolbox of fault-tolerant schemes for circuits with quantum input and output. More specifically, we construct fault-tolerant interfaces that decrease the level of protection for quantum low-density parity-check (LDPC) codes. When information is encoded in multiple code blocks, our interfaces have constant qubit overhead. In our decoder construction that changes the level of protection by an arbitrary amount, we circumvent bottlenecks to error pileup and overhead by gradual lowering of the level of encoding at the same time as we increase the number of blocks on which decoding is carried out simultaneously.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0487",
+  "title": "Many-body chirality of topological stabilizer states",
+  "abstract": "A defining feature of chirality is the distinction between a system and its mirror image. Despite extensive experimental observations of chiral phases and theoretical advances, a quantum-information-theoretic characterization of chirality based solely on the entanglement structure of many-body quantum states remains elusive. Here, we introduce the notion of many-body chirality by formulating it as an obstruction to transforming a quantum state into its complex conjugate through finite-depth local operations. We rigorously establish many-body chirality for stabilizer realizations of Z^(k)_d anyon theories, proving that complex conjugation can be implemented by local quantum channels if and only if the underlying anyon data are mirror invariant. This reveals forms of chirality that evade conventional diagnostics, including examples with vanishing modular commutator, vanishing chiral central charge, and commuting-projector realizations. We further show that, for the mixed-state realizations, this obstruction is intrinsically four-partite, while invisible to tripartite entanglement structure. Finally, we prove that Z^(k)_d states with d > 2 possess intrinsic many-body imaginarity: their complex phase structure cannot be removed by finite-depth local unitaries. Remarkably, this includes states that are not many-body chiral.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cond-mat.str-el",
+   "hep-th"
+  ]
+ },
+ {
+  "id": "2027-0490",
+  "title": "Fast Quantum Algorithms for Learning Linear Threshold Functions",
+  "abstract": "Linear threshold functions are $f_{w,\\theta}(x)=\\sgn(\\inner{w}{x}-\\theta)$, where the weight vector $w\\in\\mathbb{R}^n$ is a unit vector, $\\theta\\in\\mathbb R$ is a threshold, and typically $x\\in\\mathbb{R}^n$ or $x\\in\\{-1,1\\}^n$. When $\\theta=0$, the LTF is called homogeneous, and we write $f_w:=f_{w,0}$. Such functions are among the most important objects in machine learning, since they serve to linearly discriminate positive and negative examples. We give three positive results about learning LTFs: 1. Suppose we can make real-domain queries, meaning we can compute $f_{w,\\theta}(x)$ at any $x\\in\\mathbb{R}^n$ of our choice. We give a quantum algorithm that outputs a hypothesis with classification error at most $\\epsilon$ under the standard Gaussian distribution, using $O(\\log(n/\\epsilon))$ membership queries and $\\widetilde{O}(n)$ other gates. Then we have also learned $f_{w,\\theta}$ up to error $O(\\epsilon)$ when $x$ is Gaussian. Classical algorithms need $\\Omega(n\\log(1/\\epsilon))$ queries. 2. A homogeneous LTF $f_w$ on domain $\\{-1,1\\}^n$ where $w$ has only $k$ positive nonzero entries of the same value, is the Majority function on the support of $w$. Belovs gave a bounded-error quantum algorithm that identifies the hidden support exactly (and hence learns $f_w$) using $O(k^{1/4})$ queries. We give an exponential improvement, using $O(\\log k)$ queries. 3. Suppose we have a unitary $U$ that can produce (discretized) quantum examples under Gaussian measure, corresponding to $\\int_x \\sqrt{\\gamma_n(x)}\\ket{x}\\ket{f_w(x)}dx$. This is a weaker access model than membership queries. We give a quantum algorithm based on the efficient Hermite transform of Jain et al. to learn homogeneous LTFs $f_w$ with error $\\epsilon$ under the Gaussian distribution, using $O(n^{1/4}/\\sqrt{\\epsilon})$ applications of $U$ and $U^\\dagger$ and $\\widetilde O\\!\\left(\\frac{n^{5/4}}{\\sqrt{\\epsilon}}+\\frac{n}{\\epsilon^2}\\right)$ other gates.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0517",
+  "title": "Optimal copy complexity of quantum state cloning",
+  "abstract": "Quantum state cloning is the task of approximately producing additional copies of an unknown quantum state from a finite number of input copies. The optimal cloning fidelity is known exactly for pure states, but no comparable characterization is known for general mixed states. We determine the optimal asymptotic copy complexity for $d$-dimensional states of rank at most $r$: producing $M$ additional copies with worst-case fidelity at least $1-\\varepsilon$ requires and is achievable with $N=\\Theta(Mrd/\\varepsilon)$ input copies. Remarkably, the lower bound already holds for a family of states with a fixed flat spectrum, while the matching upper bound is achieved by random purification followed by optimal pure-state cloning. For $M=1$, we further show that high-fidelity tomography can be coherently converted into cloning with comparable error, revealing an operational origin of the matching cloning and tomography complexities.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0662",
+  "title": "Optimal cloning of mixed states",
+  "abstract": "We consider the problem of approximate cloning of quantum states: given $n$ copies of an unknown state $\\rho \\in \\C^{d \\times d}$, prepare an $(n+k)$-copy state with high fidelity to $\\rho^{\\otimes (n+k)}$. Werner's pure state cloner is the optimal channel for the pure state case, and shows that $n = \\Theta(kd/\\eps)$ copies are necessary and sufficient to clone $k$ additional copies of an unknown pure state to fidelity $1-\\eps$. The random purification channel gives a straightforward extension of Werner's cloner to mixed state inputs: given $n$ copies of a mixed state, randomly purify your input, apply Werner's channel in the larger Hilbert space, and then trace out the auxiliary registers. This gives a mixed state cloner using $n = O(krd/\\eps)$ copies to clone rank-$r$ states. Can one do any better? We show that the answer is no: one must use $n = \\Omega(krd/\\eps)$ copies. We prove our lower bound by studying the special case of projector cloning, in which the input state $\\rho$ is promised to be of the form $P/r$, where $P$ is a rank-$r$ orthogonal projector. As a further application of our techniques, we consider the closely related problem of approximate transposition of quantum states, where one seeks to convert $\\rho^{\\otimes n}$ to a $k$-copy state with high fidelity to $(\\rho^T)^{\\otimes k}$. Here, we again show $n = \\Theta(krd/\\eps)$ copies are necessary and sufficient for this task.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0530",
+  "title": "Explicit constructions to superadditivity of classical communication over quantum channels",
+  "abstract": "A seminal result of Hastings showed that entangled inputs can increase the rate of classical communication through independent uses of a quantum channel beyond what product-state inputs can achieve. While his probabilistic proof established the existence of this advantage, constructing explicit examples has remained a major challenge. In this talk, we present several advances toward explicit realizations of nonadditivity. First, we give a deterministic algorithmic construction of permutation unitary families, using spectral estimates to guarantee the required output-entropy bound. Second, we introduce a measurement and classical feedforward process that establishes the required entropy bounds from finite-moment estimates, without requiring strong convergence of the underlying unitary family. This weaker requirement enables a broader class of explicit constructions based on group-theoretic methods. We also establish arbitrarily large violations of additivity of one-shot Holevo information and obtain nonadditivity of minimum output p-Rényi entropy for all p, resolving a previously unknown gap (0.11,1).",
+  "arxiv_categories": [
+   "quant-ph",
+   "math-ph",
+   "math.PR"
+  ]
+ },
+ {
+  "id": "2027-0581",
+  "title": "All-Order Rényi Nonadditivity from Direct Products of Free Groups: Almost-One-Bit Gaps and Closed-Form Counterexamples Above Any Positive Order",
+  "abstract": "We develop a unified mechanism for nonadditivity of minimum-output Rényi entropy across the entire range p ∈ [0, ∞], based on direct products of free groups. Tensorized Haagerup estimates control the one-copy outputs, while exact commutation between distinct factors produces a positive density of Bell-branch collisions at two copies. As the number of factors grows, this yields, for every ε ∈ (0, log 2), a finite-dimensional quantum channel admitting a real Stinespring realization for which the same maximally entangled input witnesses a tensor-square entropy gap of at least log 2 − ε simultaneously for all p ∈ [0, ∞], with output dimension O(ε⁻³) as ε ↓ 0. Building on the same mechanism, we further obtain closed-form finite-dimensional counterexamples with real algebraic entries: for every p₀ > 0 and g > 0, one channel and one Bell input exhibit an additivity gap greater than g simultaneously for all p ∈ [p₀, ∞].",
+  "arxiv_categories": [
+   "quant-ph",
+   "math.OA"
+  ]
+ },
+ {
+  "id": "2027-0819",
+  "title": "A constructive violation of additivity of minimum output von Neumann entropy",
+  "abstract": "We give an explicit non-random example of nonadditivity of minimum output von Neumann entropy. The proof uses a finite-dimensional construction which imitates free Haar unitary behavior. The same channel gives a violation of additivity for the minimum output Rényi-$p$ entropy for any $p\\in[1,\\infty]$. Additionally, given any $p_0>0$ and $\\mathfrak{g}>0$, we extend the construction to obtain an explicit non-random channel which has entropy gap $\\ge\\mathfrak{g}$ uniformly over $p\\in[p_0,\\infty]$.",
+  "arxiv_categories": [
+   "quant-ph",
+   "math-ph"
+  ]
+ },
+ {
+  "id": "2027-0532",
+  "title": "On the geometry, detection, and typicality of quantum magic",
+  "abstract": "Magic states are quantum states that cannot be expressed as probabilistic mixtures of pure stabilizer states. As a central resource for quantum computational advantage and universal fault-tolerant quantum computation, magic makes understanding the geometry of the stabilizer polytope a fundamental problem. We characterize the local, global, and combinatorial properties of this polytope, obtaining precise bounds on its inradius, volume radius, and number of facets. These geometric results establish the typicality of magic in random induced states and demonstrate greater robustness of magic than bipartite entanglement under mixing. They also reveal fundamental obstacles to detecting magic in mixed states. Within this geometry, we identify a distinguished family of facets with a simple mathematical structure and a direct operational interpretation. These facets give rise to the Triangle Criterion, a mixed-state magic criterion that is necessary and sufficient for single-qubit mixed states and pure states of any number of qubits. We establish its connections to magic distillation, the inradius of the stabilizer polytope, and absolute stabilizer states. In particular, the criterion characterizes exactly when stabilizer operations can extract single-qubit magic from one copy of a multiqubit state. Using this connection, we provide the first rigorous demonstration that genuinely multiqubit magic distillation protocols are strictly more powerful than all single-qubit schemes.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0541",
+  "title": "Quantum Speedups Require Structure or Depth",
+  "abstract": "One of the most basic conjectures in quantum complexity theory states that every t-query quantum algorithm can be simulated on most inputs by a poly(t)-query classical algorithm. If true, this would provide broad justification for the need for structure in quantum speedups. We settle this conjecture for parallel quantum algorithms, showing that every t-query d-round quantum algorithm can be simulated on most inputs with t^(O(d^2)) classical queries. This suggests that for unstructured problems, superpolynomial speedups would require quantum circuits of superconstant depth, and exponential speedups would further require polynomial depth. In contrast, most known speedups for structured problems are achieved by highly parallel, low-depth algorithms. Our techniques also carry new implications for the status of BPP vs BQP relative to a random oracle, a similarly longstanding problem.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CC"
+  ]
+ },
+ {
+  "id": "2027-0544",
+  "title": "A Separation Between Types of Quantum Oracle Separations",
+  "abstract": "Recent works have demonstrated that quantum oracles have subtle behavior, as access to inverse, conjugate or controlled queries can exponentially change the query complexity of certain tasks. Inspired by these works, we introduce the notion of meta-complexity of quantum relativization. We ask: for any two quantum complexity classes, under which “types” of quantum oracles are they equal or separated? Different pantheons of oracles (or quantum oracle types, e.g. unitary vs state, poly-vs superpoly-dimensional, closed under inverse or not) form a partially ordered set based on their power in separating complexity classes. Moreover, two oracle pantheons A and B are separated if there exists a pair of complexity classes that are separated under an oracle from pantheon A but yet the complexity classes are equivalent under all oracles from pantheon B. We show that this meta-complexity can be nontrivial, by providing a complete characterization of the oracle pantheons that separate the complexity classes PostBQP and PreciseBQP, i.e. the exponentially precise variant of BQP. Both complexity classes are equal to PP in the non-relativized world (the empty pantheon). Interestingly we show these classes are equal with respect to all types of quantum oracles, except for complex, superpoly dimensional unitary oracles without inverse access, under we give a quantum oracle separation. In doing so, we separate the pantheon of inverse-less diagonal unitaries from the pantheon of classical oracles. Our separation is inspired by the recent construction of low-depth multiplicative unitary designs – which also only exist in precisely these settings – though for the separation we use a forrelation-like problem with complex variables, which may be of independent interest. We view this as a test case for the meta-complexity of oracles which underscores the subtlety inherent to the relativization of quantum complexity classes.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CC"
+  ]
+ },
+ {
+  "id": "2027-0560",
+  "title": "Solving Sparse SDPs in Sublinear Time: A Classical Algorithm Inspired by the Quantum OR Lemma",
+  "abstract": "We give the first sublinear-time classical solvers for sparse semidefinite programs in the bounded-radius regime, without low-rank assumptions or dependence on the Frobenius norms of the constraint matrices. For constant precision and bounded primal and dual radii, the prior quantum algorithms of Brandão et al. (2019) and van Apeldoorn and Gilyén (2019) achieved $\\widetilde O(\\sqrt n+\\sqrt m)$ dependence on the matrix dimension $n$ and number of constraints $m$. Compared with the $\\widetilde O(mn)$ runtime of existing classical methods, this suggests a quartic quantum speedup when $m \\approx n$. Beyond the usual Grover speedup, this separation relies on the Quantum OR lemma, whose sample-reuse mechanism decouples the cost of Gibbs-state preparation from the search over constraints. We show that this reuse mechanism can be realized classically, in the structured setting of sparse SDP solving. Our main technical contribution is a classical procedure for simultaneously estimating many expectation values with respect to the Gibbs state of a sparse Hamiltonian. This combines randomized Lanczos filtering with an efficient sampling-based estimator. We further introduce a fully stochastic online-learning framework for SDP solving, which substantially improves the dependence on the accuracy parameter over the standard oracle-based MMWU approach. Let $\\gamma:=R r/\\eps$ capture the dependence on the primal $(R)$ and dual $(r)$ radii and the target accuracy $(\\eps)$. In the regime $\\gamma^2\\leq\\min\\{m,n/s\\}$, our resulting end-to-end solver runs in time $\\widetilde O\\left(ns\\gamma^{4.5}+ms\\gamma^2\\right)$. For constant $\\gamma$, this becomes $\\widetilde O\\left((n+m)s\\right)$, which is sublinear in the $O(mns)$ input size, and matches known lower bounds, with respect to $m$ and $n$ up to logarithmic factors. Thus, the only remaining dimension-dependent quantum advantage is the usual quadratic Grover speedup.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.DS"
+  ]
+ },
+ {
+  "id": "2027-0562",
+  "title": "Universality Sacrifices Reliability in Classical-Quantum Channel Coding",
+  "abstract": "Universal channel coding enables communication without a complete description of the channel. For classical channels, universal codes can attain both capacity and the optimal high-rate reliability. We show that this compatibility fails for classical-quantum channels in general; that is, the optimal reliability in the channel-aware scenario is not always achievable with universal coding due to the ignorance of the unitary rotation of the output system. We exhibit a family of classical-quantum channels for which one cannot achieve the channel-aware optimal reliability by a fixed coding scheme. We further derive a converse bound on the reliability for unitary-invariant decoders, a natural assumption for the universal coding scheme, that can be strictly smaller than the optimal channel-aware error exponent. Conversely, we construct a channel-independent encoder-decoder pair and establish a universally achievable bound on the reliability that matches this converse bound in the high-rate regime, thereby characterizing the optimal universal reliability. Specifically, the channel-aware and universal exponents are governed by the Petz and sandwiched Rényi divergences, respectively. These divergences coincide for commuting outputs but differ for noncommuting ones, explaining why universality preserves optimal reliability classically but can reduce it quantumly. Our results show that, unlike in the classical case, optimal reliability and universality are not compatible in classical-quantum channel coding.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.IT"
+  ]
+ },
+ {
+  "id": "2027-0565",
+  "title": "Rethinking quantum smooth entropies: Tight one-shot analysis of quantum privacy amplification",
+  "abstract": "We introduce an improved one-shot characterisation of randomness extraction against quantum side information (privacy amplification), strengthening known one-shot bounds, providing a unified derivation of the tightest known asymptotic constraints, and yielding state-of-the-art bounds on key rates achievable in practical quantum key distribution protocols. Our main tool is a new class of smooth conditional entropies defined by lifting classical smooth divergences through measurements. A key role is played by the measured smooth Rényi relative entropy of order 2, which we show to admit an equivalent variational form: it can be understood as allowing for smoothing over not only states, but also non-positive Hermitian operators. Building on this, we establish a tightened leftover hash lemma, significantly improving over all known smooth min-entropy bounds on extractable randomness and recovering the sharpest classical achievability results. We extend these methods to decoupling, the coherent analogue of privacy amplification, obtaining a corresponding improved one-shot bound. Relaxing our smooth entropy bounds leads to one-shot achievability results in terms of measured Rényi divergences, tightening the bounds of [Dupuis, arXiv:2105.05342] and recovering tight asymptotic i.i.d. error exponents. We show an approximate optimality of our results by giving a matching one-shot converse bound up to additive logarithmic terms, which yields an optimal second-order asymptotic expansion of privacy amplification under trace distance. The tighter estimates find immediate practical applications: we incorporate the new bounds into the security analysis of quantum key distribution, establishing bounds on key rates in finite-block regimes that improve on prior approaches and certify more secret key from the same experimental data.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.IT",
+   "math-ph"
+  ]
+ },
+ {
+  "id": "2027-0573",
+  "title": "A Fourier-Label Information-Loss Barrier for Dihedral Coset Algorithms",
+  "abstract": "We establish a no-go theorem for a broad class of quantum algorithms for the dihedral coset problem (DCP). We consider the Fourier-sampling and subset-sum-measurement template proposed by Regev (SIAM Journal on Computing, 2004), which is one of the main approaches to solving DCP. Suppose that, after measuring the lower n-1 bits of the subset sum, the algorithm discards any omega(log n) bits from each of the Fourier labels. Then we prove that the algorithm cannot succeed in solving DCP. This shows that any algorithm following this template must make extensive use of the Fourier labels, and thus serves as a useful guide for developing algorithms for DCP. As a main application, we show that the recent algorithm by Simon (IACR ePrint:2026/1591, August 11 2026) does not solve DCP. We show that after the subset-sum measurement, this algorithm can be implemented (up to exponentially-small error) using only the most-significant third of the Fourier labels, and is therefore subject to our general no-go theorem. To help with verifiability, we release Lean 4 code for our results.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2027-0574",
+  "title": "Improved Quantum Algorithms for Black-Box Abelian Group Decomposition",
+  "abstract": "We design a quantum algorithm for decomposing finite Abelian black-box groups by adapting the quantum sampling and classical lattice-reduction method of Regev's factoring algorithm. In this setting, we prove that the integer relation lattice giving a presentation of the subgroup being decomposed admits, with high probability, a short integral basis satisfying the bound required in Regev's algorithm. We also keep the dimension of the relation lattice at \\(O(\\sqrt n)\\) throughout the decomposition, preserving the complexity advantage of Regev's algorithm even when the group may require \\(\\Theta(n)\\) generators. For a group \\(G\\) of order at most \\(2^n\\) and reversible group-operation cost \\(T_{\\mathrm{op}}=\\Omega(\\sqrt n)\\), our algorithm uses \\(O(\\sqrt n)\\) distinct quantum circuits, each with \\( \\widetilde O(nT_{\\mathrm{op}})\\) gates and executed \\(O(n)\\) times. It improves on the Cheung–Mosca algorithm and the extended Cheung–Mosca algorithm of Bermejo-Vega, Lin, and Van den Nest by reducing the total gate count of the circuits from \\( \\widetilde O(n^2T_{\\mathrm{op}})\\) to \\( \\widetilde O(n^{3/2}T_{\\mathrm{op}})\\). Under the same resource accounting, it also reduces the quantum time complexity from \\( \\widetilde O(n^3T_{\\mathrm{op}})\\) to \\( \\widetilde O(n^{5/2}T_{\\mathrm{op}})\\) and the quantum space from \\(O(n^2)\\) to \\(O(n)\\) qubits.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0589",
+  "title": "Improved Quantum Random Self-Reduction for Linear Problems",
+  "abstract": "We study quantum random self-reductions for linear problems over finite fields. Let $M\\in\\mathbb{F}^{n\\times n}$ be an arbitrary matrix, and let $\\mathcal{O}$ be a deterministic oracle that agrees with the linear map $x\\mapsto Mx$ on an $\\varepsilon$-fraction of inputs $x\\sim\\mathbb{F}^n$. Given coherent access to $\\mathcal{O}$ and coherent entry access to $M$, we give a uniform quantum reduction that computes $Mx$ on any prescribed input $x$ with probability at least $2/3$ in time $\\widetilde{O}(nT^{1/3})$, for $n\\le T\\le n^{3/2}$ and constant field size and $\\varepsilon$, where $T$ is the cost of one coherent query to $\\mathcal{O}$. In particular, when $T=\\widetilde{O}(n)$, the reduction runs in time $\\widetilde{O}(n^{4/3})$, improving the $\\widetilde{O}(n^{3/2}+T)$ reduction of Asadi, Golovnev, Gur, Shinkar, and Subramanian (SODA 2024). Our reduction uses the Bogolyubov–Ruzsa subspace guaranteed by additive combinatorics, but it avoids learning this subspace explicitly, which was computationally expensive for the previous reduction; in particular, it does not recover a basis for its orthogonal complement. The main technical step is to decompose the inputs into sparse pieces and find a vector that lies outside the Bogolyubov–Ruzsa subspace via a quantum search based on amplitude amplification. This yields a tunable tradeoff between the cost of querying the average-case oracle and the cost of verifying matrix-vector products.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CC"
+  ]
+ },
+ {
+  "id": "2027-0591",
+  "title": "Unclonable encryption from BB84 states: a simultaneous Goldreich-Levin reduction",
+  "abstract": "Goldreich-Levin reductions are ubiquitous in cryptography: they convert an algorithm capable of guessing <r, m> (mod 2) for a hidden string m and a random challenge r, to one that is capable of extracting the entirety of m. Here, we describe a \"simultaneous\" Goldreich-Levin reduction for two entangled parties who are capable of guessing <r, m> given uniformly random identical challenges r. This allows to upgrade any unclonable encryption scheme satisfying \"search\" security to one satisfying the gold standard of unclonable \"indistinguishability\". As a corollary, we show that the simplest candidate unclonable encryption scheme from BB84 states satisfies unclonable indistinguishability. This result was discovered by GPT-5.6 Ultra after a few interactions. Our prompts included recent results on unclonable encryption by Ananth and Sahai and Ragavan.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2027-1140",
+  "title": "Decisional Monogamy-of-Entanglement for Coset States and Applications to Unclonable Cryptography with Correlated Challenges",
+  "abstract": "One of the main applications of quantum information in cryptography is copy-protection, where we encode a functionality (such as a decryption key or software) into a reusable quantum state so that it cannot be split into two adversaries (called freeloaders) that both remain useful. Previous works have only been able to show security with respect to independently sampled challenges for the two adversaries. However, a competing natural security notion is identical-challenge security where the adversaries receive the same challenge. This security notion has many real-life applications, and also has connections to other fundamental primitives such as unclonable bits (i.e. unclonable encryption) and unclonable lockboxes (i.e. copy-protection of point functions). Despite its importance and numerous attempts, the question of achieving identical-challenge security in the plain model has remained open. In this work, first we make progress on the definitional foundations of copy-protection by introducing natural copy-protection security definitions that imply the previous ones (including identical-challenge security) and better capture the security intuitions and real-life use cases; and we also characterize the relationship between the previous definitions. Then, we show how to achieve in the plain model our new stronger definitions for copy-protection of general classes of functionalities. In particular, we resolve the long-standing open questions of copy-protection of point functions, copy-protection of compute-and-compare programs, and identical-challenge secure copy-protection of decryption keys and all puncturable functionalities. The technical core of our results is a new decisional monogamy-of-entanglement result for coset states, which both allows us to achieve our new results, and also significantly simplifies and unifies unclonable cryptography proofs. We believe this will have further applications and may be of independent interest.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2027-0600",
+  "title": "All pure entangled states can lead to fully nonlocal correlations",
+  "abstract": "It is a well-established fact that some quantum correlations can be nonlocal, meaning that they cannot be described by a local hidden variable model. Certain quantum correlations have a form of nonlocality so strong that they cannot be reproduced even by models having an arbitrarily small local hidden variable component. These correlations are called fully nonlocal and lead to Bell inequalities in which the maximum quantum value saturates the non-signaling bound. A well-known example of this effect, which is also referred to as quantum pseudo-telepathy or all-versus-nothing proofs of nonlocality, is the quantum distribution fulfilling the Peres-Mermin square, in which the underlying state is a 4×4 dimensional maximally entangled state. Other examples of full nonlocality are known but, so far, all of them are for maximally entangled states and it is an open question whether maximal entanglement is necessary for full nonlocality. In this work, we first establish a link between full nonlocality and the concept of antidistinguishability of quantum states. We use this connection to show that in every bipartite d×d Hilbert space, with d≥3, there are non-maximally entangled states that are fully nonlocal. In fact, we derive simple sufficient conditions for full nonlocality that are only based on the smallest and largest Schmidt coefficients. We also show that in every dimension there exist pure entangled states that do not exhibit full nonlocality. Finally, we show that all pure entangled states can be activated to show full nonlocality in the many-copy scenario.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0606",
+  "title": "Information Potential: A Variational Approach to Quantum Information Complexity",
+  "abstract": "We introduce a new variational framework, based on an information potential, for analyzing quantum information complexity (QIC) and proving quantum communication lower bounds. The framework relates the information cost of individual messages to quadratic forms, allowing us to bound the cumulative positive increments of the potential throughout an interactive quantum protocol by its QIC. Lower bounds on the growth of the potential therefore translate into lower bounds on both QIC and quantum communication complexity. As an application, we give a direct proof of the optimal $\\Omega(1/r)$ lower bound on the QIC of the two-bit $\\mathsf{AND}$ function, where $r$ denotes the number of rounds. This removes the polylogarithmic loss in the $\\widetilde{\\Omega}(1/r)$ bound in [BGKMT15]. Consequently, we obtain the optimal $\\Omega(n/r)$ lower bound on the quantum communication complexity of $r$-round Set Disjointness on an $n$-element universe, together with a corresponding direct-sum theorem. We further establish a nearly tight tradeoff for the asymmetric quantum communication complexity of Set Disjointness: $(q_A+1)(q_B+1)=\\Omega(n)$, where $q_A$ and $q_B$ denote the total numbers of qubits sent by Alice and Bob, respectively.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CC"
+  ]
+ },
+ {
+  "id": "2027-0609",
+  "title": "On the Need for (Quantum) Memory with Short Outputs",
+  "abstract": "In this work, we establish the first separation between computation with bounded and unbounded space, for problems with short outputs (i.e., working memory can be exponentially larger than output size), both in the classical and the quantum setting. Towards that, we introduce a problem called nested collision finding, and show that optimal query complexity cannot be achieved without exponential memory. Our result is based on a novel “two-oracle recording” technique, where one oracle “records” the computation's long outputs under the other oracle, effectively reducing the time-space trade-off for short-output problems to that of long-output problems. We believe this technique will be of independent interest for establishing time-space tradeoffs in other short-output settings.",
+  "arxiv_categories": [
+   "cs.CC"
+  ]
+ },
+ {
+  "id": "2027-0614",
+  "title": "Impossibility of One-Way One-Round Quantum 4-Coloring via Matrix-Space Stability",
+  "abstract": "We show that one-way one-round quantum-LOCAL algorithms cannot 4-color directed cycles with high probability. This is the first lower bound in the high-probability quantum LOCAL setting that goes beyond the non-signaling and bounded-dependence models, exploiting the structure of distributed quantum algorithms. Our proof establishes a bidirectional connection between distributed quantum computing and extremal combinatorics. We obtain our lower bound by proving a Mantel-type stability theorem for weighted matrix spaces.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.DC"
+  ]
+ },
+ {
+  "id": "2027-0616",
+  "title": "Real Quantum theory cannot be experimentally falsified",
+  "abstract": "Standard quantum theory (QT) is formulated over complex Hilbert spaces. Its conventional real counterpart, real quantum theory (RQT), restricts states and measurements to real symmetric operators while retaining the standard Kronecker-product rule for combining systems. This raises a fundamental question: is RQT genuinely a different, experimentally falsifiable physical theory, or can every nonrelativistic quantum experiment be described within it? We prove the latter: RQT cannot be experimentally distinguished from QT in any quantum-network scenario and, more generally, in any finite nonrelativistic quantum experiment. Our result can then be adapted to show that fermionic information theory admits a real representation reproducing all its experimental predictions. We also place RQT on firmer structural foundations by establishing a finite-dimensional real analogue of Tsirelson’s conjecture: real commuting operators and real tensor-factor models generate the same bipartite correlations. Our indistinguishability result directly contradicts a previous short plenary talk at QIP 2022 by Renou et al., where it was claimed that an entanglement-swapping network can experimentally falsify RQT. A specialization of our general construction applies directly to their proposed protocol. We show that the claimed separation relies on assuming that the prepared sources have product-state form. While this is a valid theoretical definition of the term “independent sources”, establishing this product-state property in RQT relies on an experimentally untestable premise. Once this uncertifiable restriction is removed, the proposed separation disappears, and the experimental unfalsifiability of RQT is restored. This conclusion does not privilege an alternative definition of independence nor of the composition rule. Rather, it concerns the distinct question of whether the particular experimental premises required by the protocol could themselves be established by the experiment. This submission brings together several papers by the authors on RQT, but it does not cover an earlier arXiv paper concerning a different real variant of quantum theory.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0617",
+  "title": "Collectivity limits quantum entanglement",
+  "abstract": "Understanding what limits many-body quantum entanglement is a central problem in physics. Spatial locality has long provided a fundamental mechanism: correlations between a region and its complement must be mediated through a small spatial interface, thereby constraining their entanglement. Here we show that universal constraints on entanglement can persist even when interactions are strongly nonlocal, through collectivity: many weak interactions suppress collective quantum fluctuations while retaining a finite overall interaction scale. We establish this mechanism rigorously for generic gapped Hamiltonians with Kac-normalized power-law interactions $r^{-\\alpha}$ on a $D$-dimensional lattice. For arbitrary bipartitions, we prove that the ground-state entanglement scales at most logarithmically with system size for $\\alpha<D/2$ and subextensively for $D/2<\\alpha<D$, due to suppressed collective fluctuations around individual sites. For spatially regular bipartitions with codimension-one boundaries, we show that collective suppression can be propagated to successively larger length scales through a renormalization-group construction. As a result, we prove that the entanglement bound improves to polylogarithmic scaling for $D/2<\\alpha<(D+1)/2$, and remains parametrically stronger than the arbitrary-bipartition bound for $(D+1)/2<\\alpha<D$. Together, these results reveal collectivity as a fundamental mechanism for constraining many-body entanglement alongside spatial locality.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cond-mat.dis-nn",
+   "cond-mat.stat-mech",
+   "math-ph"
+  ]
+ },
+ {
+  "id": "2027-0620",
+  "title": "No low-degree tests for quantum states",
+  "abstract": "We study the problem of testing low-degree phase states, namely $m$-qudit quantum states of the form $q^{-m/2}\\sum_{x \\in \\F_q^m} \\omega^{f(x)} \\ket{x}$, where $f$ is a degree-$d$ polynomial. In contrast to the classical setting, where low-degree polynomials admit highly efficient classical testers, it is not known whether analogous quantum tests exist. We show that no such quantum low-degree test exists: any tester requires $\\Omega(\\binom{\\lfloor m/2\\rfloor}{\\lfloor (d-1)/2 \\rfloor})$ copies to determine whether a given state is a degree-$d$ phase state or is far from every such state. Our results follow from a general framework that relates quantum testing of codeword phase states to classical decoding properties of the dual code, which allows us to leverage known bounds on the tolerance of high-rate Reed–Muller codes to random errors.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CC"
+  ]
+ },
+ {
+  "id": "2027-0623",
+  "title": "Optimal T Counts under Sparsity: from QROM to State Preparation and Block Encoding",
+  "abstract": "Many quantum algorithms require coherent access to classical data, often modeled by quantum read-only memory (QROM). We initiate the study of the $\\mathrm{T}$ count of sparse QROM, in which only $s$ of the $2^n$ addresses store nonzero data. We prove that the optimal $\\mathrm{T}$ count is $\\Theta\\left(n+\\min\\left\\{s,\\sqrt{s\\left(m+\\log(2^{n+1}/s)\\right)}\\right\\}\\right)$. Our upper bounds use a multilevel hashing scheme, while our lower bounds reduce sparse QROM to state preparation and use counting arguments for adaptive Clifford+$\\mathrm{T}$ circuits. The lower bounds thus hold even when mid-circuit measurements and classically controlled operations are allowed. As applications, we obtain matching $\\mathrm{T}$-count bounds $\\Theta\\left(\\min\\left\\{s,\\sqrt{s\\log(2^{n+1}/s)}\\right\\} +\\sqrt{s\\log(1/\\varepsilon)}+\\log(1/\\varepsilon)\\right)$ for $s$-sparse state preparation and $\\Theta\\left(\\sqrt{2^n s\\left(n+\\log(1/\\varepsilon_{\\rm BE})\\right)} +\\log(1/\\varepsilon_{\\rm BE})\\right)$ for block encoding of $s$-sparse matrices, where $\\varepsilon$ and $\\varepsilon_{\\rm BE}$ are the precision of state preparation and block encoding, respectively.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CC",
+   "cs.DS"
+  ]
+ },
+ {
+  "id": "2027-0625",
+  "title": "A classical oracle separation between QMA and QMA(2)",
+  "abstract": "We exhibit a classical oracle relative to which QMA $\\neq$ QMA(2). Our separation is based on a separable Hamiltonian problem defined by signed edge constraints on a graph. The YES instances have zero-energy product states, while the NO instances, constructed using the antisymmetric subspace, have entangled zero-energy states but no low-energy product states. For the QMA lower bound, we use compressed-oracle techniques to track the information learned by a quantum computation making few queries to a YES instance. The key step is to map the resulting superpositions of partial oracle records to the NO family without significantly changing the verifier's behavior.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1155",
+  "title": "A quantum oracle separation between QMA(2) and QMA",
+  "abstract": "We find a quantum oracle relative to which $\\mathsf{QMA} \\neq \\mathsf{QMA(2)}$. As a consequence, we resolve the no-disentanglers conjecture of Watrous: for every $\\epsilon+\\delta<1$, any $(\\epsilon,\\delta)$-disentangler requires input size exponential in the number of output qubits. Our proof combines the unitarily invariant polynomial method of She and Yuen (ITCS '23) with a new construction based on the symmetric and antisymmetric subspace projectors, reducing the $\\mathsf{QMA}$ lower bound to the approximate degree of $\\mathrm{OR}$.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0626",
+  "title": "How to Build Pseudorandom Unitaries in Microcrypt",
+  "abstract": "We provide the first evidence relative to a classical oracle that pseudorandom unitaries (PRUs) can exist without quantum-computable one-way functions. To obtain this result, we first prove that five independent random diagonal phase layers interleaved with Hadamard transforms U=F_5HF_4HF_3HF_2HF_1 form a strong PRU with security under adaptive, controlled access to the unitary, its inverse, transpose, and complex conjugate. Our main result is that, when the phase layers are implemented using a classical random oracle \\(O\\), the construction remains secure against uniform $\\mathrm{BQP}$ adversaries with coherent access to suitable Boolean completions of classical-input \\(\\mathrm{QMA}^{\\mathrm{PH}^{O}}\\) decision problems. Such an adversary can invert (even quantum-computable) one-way functions and efficiently-verifiable one-way puzzles defined relative to \\(O\\). This result therefore provides classical-oracle evidence that PRUs do not imply quantum-computable one-way functions, in the form of a fully black-box separation. Our work makes progress on an open problem of Kretschmer, Qian, and Tal (STOC 2025) by obtaining PRUs secure against these \\(\\mathsf{QMA}\\)-aided adversaries. Our construction also consists of a simple, efficient circuit that queries a random function, suggesting a route to concrete instantiation via the random-oracle heuristic.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0781",
+  "title": "How Not to Build Microcrypt",
+  "abstract": "A key challenge in quantum cryptography is to build quantum one-wayness and pseudorandomness without the use of (quantum computable) one-way functions. So far, this has turned out to be a difficult task, with only a few proposed candidates that are not directly built from one-way functions. Even within these few proposed candidates, we have lacked the techniques to analyze when proposed constructions may inadvertently yield one-way functions. In this work, we introduce efficient NP-aided learning of quantum states. We prove that collections of computable pure states can be learned by efficient NP-aided quantum algorithms, where we say that a state is computable if the amplitude and phase on any computational basis term can be classically efficiently computed given the description of an efficient preparation circuit for the state. We also give new algorithms for NP-aided distinguishing of pseudorandom unitaries given polynomially many queries to the unitary. By building on this, we show that many existing architectures for PRS and PRU — including some that were explicitly introduced for the purposes of avoiding one-way functions (e.g., Hamiltonian Phase States, Bostanci et. al., TQC 2025)—are secure only if NP$\\not\\subseteq$ BQP, and in some cases their security also implies the existence of quantum-secure classical one-way functions. We hope that these no-go results will inform future investigations into building PRS and PRUs from assumptions that are plausibly outside the complexity class NP.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0638",
+  "title": "Convergence of the Cumulant Expansion and Polynomial-Time Algorithm for Weakly Interacting Fermions",
+  "abstract": "We propose a randomized algorithm for computing the log-partition function of weakly interacting fermionic systems with runtime polynomial in both the system size and the desired precision. While substantial algorithmic progress has been made for weakly interacting fermions, including the development of diagrammatic quantum Monte Carlo methods, a mathematically rigorous polynomial-time algorithm for computing log-partition functions has remained unavailable. In this work, we establish such an algorithm. Our approach begins with a convergence analysis of the cumulant expansion. A central ingredient is a tree-determinant expansion, which reorganizes the sum of connected Feynman diagrams and exposes an underlying tree structure. This structure leads to a randomized importance-sampling algorithm augmented by belief propagation for estimating the log-partition function. Unlike diagrammatic quantum Monte Carlo methods based on Markov chain Monte Carlo, whose efficiency depends on generally unknown mixing times, our method admits a provable polynomial runtime guarantee.",
+  "arxiv_categories": [
+   "quant-ph",
+   "math-ph",
+   "math.NA",
+   "physics.comp-ph"
+  ]
+ },
+ {
+  "id": "2027-0660",
+  "title": "One-dimensional quantum Gibbs states in constant circuit depth",
+  "abstract": "We prove that the Gibbs state of any spin chain can be exactly decomposed into a mixture of product states over contiguous blocks of qubits with bounded length, at any constant temperature. As a consequence, any such Gibbs state can be prepared by local quantum circuits of constant depth, with efficient classical preprocessing. We place strong limits on the spatial structure of thermal entanglement: the Schmidt number (the most stringent measure of bipartite entanglement), the entanglement depth and entanglement width (measures of multiparticle entanglement) are all bounded by a constant, while the localizable entanglement (the bipartite entanglement that can be generated with the aid of local measurements and classical communication) vanishes exactly beyond a constant threshold distance. Our result also has implications for quantum thermalization: for any translation-invariant spin-chain Hamiltonian with nondegenerate spectral gaps, typical low-complexity pure states drawn from a maximally entropic ensemble with well-defined effective temperature become locally indistinguishable from the Gibbs state upon unitary evolution. Additionally, we obtain an analogous decomposition for fermionic systems: the Gibbs state of any 1D local fermionic Hamiltonian is exactly a mixture of constant-depth local fermionic circuits acting on Gaussian states.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cond-mat.stat-mech",
+   "math-ph"
+  ]
+ },
+ {
+  "id": "2027-0665",
+  "title": "QAC0 Contains TC0 (with Many Copies of the Input)",
+  "abstract": "𝖰𝖠𝖢0 is the class of constant-depth polynomial-size quantum circuits constructed from arbitrary single-qubit gates and generalized Toffoli gates. It is arguably the smallest natural class of constant-depth quantum computation which has not been shown useful for computing any non-trivial Boolean function. Despite this, many attempts to port classical 𝖠𝖢0 lower bounds to 𝖰𝖠𝖢0 have failed. We give one possible explanation of this: 𝖰𝖠𝖢0 circuits are significantly more powerful than their classical counterparts. We show the unconditional separation 𝖰𝖠𝖢0⊄𝖠𝖢0[p] for decision problems, which also resolves for the first time whether 𝖠𝖢0 could be more powerful than 𝖰𝖠𝖢0. Moreover, we prove that 𝖰𝖠𝖢0 circuits can compute a wide range of Boolean functions if given multiple copies of the input: 𝖳𝖢0⊆𝖰𝖠𝖢0∘𝖭𝖢0. Along the way, we introduce an amplitude amplification technique which allows for these results and prior constant-depth constructions to be made errorless. Finally, we prove that our construction (and in fact every QAC0 circuit) can be implemented to inverse-polynomial error by a constant-depth, polynomial-size circuit consisting only of Hadamard, phase, and generalized Toffoli gates.",
+  "arxiv_categories": [
+   "cs.CC",
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0672",
+  "title": "Nearly Time-Optimal Pure State Tomography with Pauli Measurements",
+  "abstract": "We give an algorithm for pure state tomography with near-optimal copy and time complexity using only single-qubit measurements. Specifically, given $\\widetilde{O}(2^n/\\epsilon)$ copies of an unknown $n$-qubit pure state $\\ket\\psi$, the algorithm performs only nonadaptive Pauli measurements, runs in time $\\widetilde{O}(2^n/\\epsilon)$, and outputs $\\ket{\\hat{\\psi}}$ with fidelity at least $1-\\epsilon$ with $\\ket{\\psi}$ with high probability. This is the first algorithm for pure state tomography that achieves near-optimal running time.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0676",
+  "title": "Ordering-Aware Theory of Trotter Error",
+  "abstract": "Product formulas are a basic tool for simulating quantum many-body dynamics, but a fundamental degree of freedom in their application—the ordering of Hamiltonian terms—has remained largely unexplored. Here we systematically study such ordering effects, quantifying their impact on simulation accuracy and exploiting them to design more accurate product-formula simulations. We develop an efficiently computable, ordering-sensitive bound on the finite-step-size Trotter error for geometrically local Hamiltonians for arbitrarily high-order product formulas. For translation-invariant one-dimensional chains, our bounds are close to exact second-, fourth-, and sixth-order Trotter errors in small-system tests, while on large-scale systems they improve on previous higher-order analytical bounds by orders of magnitude. We further use the local structure of the error bounds and estimates to optimize ordering efficiently, reducing the long-chain problem to a minimum-mean-weight-cycle problem on a weighted de Bruijn graph. For random translation-invariant chains, sequential (staircase-like) orderings consistently outperform standard brickwall circuits; when circuit depth is restricted, the optimizer instead favors wave-like parallel-sequential orderings, which preserve much of the accuracy advantage over brickwall circuits. These results establish ordering as a useful degree of freedom for both understanding and improving product-formula simulation.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0680",
+  "title": "Random Quantum LDPC Codes Approaching the Gilbert–Varshamov Bound",
+  "abstract": "We show that for any $R,\\epsilon >0$, and any prime $p \\geq 2$, there exists an infinite family of $p$-ary quantum low-density parity-check (QLDPC) codes with rate $R$, checks of weight $O_\\epsilon(1)$, and normalized distance at least $\\delta_{\\mathrm{gv}}(p,R)-\\epsilon$. Here, $\\delta_{\\mathrm{gv}}(p,R)$ denotes the quantum Gilbert–Varshamov (GV) bound for $p$-ary stabilizer codes. In fact, we construct an ensemble of such QLDPC codes, such that a random code from this ensemble is close to the GV bound with high probability. Moreover, this ensemble matches the performance of random stabilizer codes on several quantum channels. Specifically, it approaches the quantum capacity of the erasure channel and the hashing bound for memoryless Pauli channels, including the depolarizing channel. A significant challenge in working with QLDPC codes is that they are necessarily degenerate, i.e., contain many low-weight stabilizers. A key contribution of our work is a construction of QLDPC codes with quantitative control on their degeneracy. These codes are obtained by combining known constructions of asymptotically good QLDPC codes with the expander-based distance amplification procedure of Alon, Edmonds, and Luby [FOCS'95]. Our random ensemble is constructed by starting with these low-degeneracy QLDPC codes near the quantum Singleton bound and concatenating each coordinate with a random inner code. This can be viewed as a quantum analogue of Thommesen's construction, and as an LDPC version of a result of Ouyang, with an appropriately designed outer code.",
+  "arxiv_categories": [
+   "cs.IT",
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0686",
+  "title": "Oracle Distillation",
+  "abstract": "Learning and sensing are among the most promising applications of quantum technology, often with provable quantum advantages. In any realistic experiment, however, noise threatens to erase these advantages as the problem size grows. We introduce oracle distillation, a procedure that distills many queries to a noisy oracle into a single high-fidelity oracle. Here the oracle, an unknown unitary from a known family, models the interface through which a quantum device learns about an unknown system. We construct an explicit protocol that distills any Boolean oracle, both under adversarial noise that corrupts a constant fraction of the input qubits and under i.i.d. depolarizing noise at a constant rate on every qubit. At the heart of the protocol is the weak query, in which the device deliberately queries the oracle only weakly, trading response strength for the ability to correct errors. Our protocol is near-optimal among all protocols that distill the oracle while keeping its errors correctable, revealing a fundamental tension between these two requirements. An important implication of the protocol is a threshold theorem: every Boolean oracle problem whose quantum advantage is polynomial in the domain size, including Grover search, $k$-forrelation, and Simon's problem, retains a quantum advantage whenever the per-qubit depolarizing rate is below a constant threshold. In particular, the quadratic quantum advantage of Grover search, long believed fragile under noise, survives nearly intact at low error rates even when almost every query involves errors on one or more qubits. We further extend the protocol to fractional and continuous-time Boolean oracles. Quantum error correction can thus protect not only prescribed operations but also unknown dynamics. Our results make a large family of quantum advantages in learning robust against noise and open a path toward robust computational sensing.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0694",
+  "title": "An Operator-Norm Approach to Security with Quantum Advice: Tight(er) Bounds for Decision Games and Salting",
+  "abstract": "Non-uniform security allows an adversary to receive bounded advice about an oracle before attempting a fresh challenge. This captures the most realistic attacks and has already been studied extensively in prior work. In this work, we introduce an operator-norm approach for the non-uniform security in the quantum random oracle and random permutation models. This new approach yields a unified reduction for both search success probability and distinguishing advantage. Previously, the reduction only worked with success probability even in the decision games, yielding a worse bound. Our framework enables tight bounds for Yao's box, both with and without salting, and improved bounds for pseudorandom generators. We also prove a optimal generic salting theorem for decision games. By defining a property of a game, which separates the contributions of the existing queries in the offline stage and subsequent online queries, we obtain stronger bounds for specific salted constructions. These include salted permutation inversion, tight up to logarithmic factors, and salted random-function inversion, tight up to logarithmic factors and the gap already present in classical function inversion.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2027-0700",
+  "title": "Coherent error threshold for quantum LDPC codes",
+  "abstract": "A key appeal of quantum low-density parity check (qLDPC) codes is their ability to suppress stochastic Pauli noise below nonzero thresholds. Coherent errors are fundamentally different: they produce superpositions of error patterns whose amplitudes can interfere even after syndrome measurement. Rigorous understanding of coherent errors remains limited. Here we show that general qLDPC codes admit a nonzero code capacity threshold against local coherent noise and more generally local channel noise. For any family of qLDPC codes with distance d = Ω(log n), we show that there is a constant noise strength below which the logical recovery error in diamond distance decays exponentially with the code distance. The result is established for optimal recovery as well as the minimum-weight decoder. The key technical ingredient is what we call a cluster resummation: rather than bounding superposed error configurations one by one, we isolate a large connected error cluster in the channel expansion and exactly resum all errors disconnected from it before taking norms. Standard cluster counting then yields exponential suppression. This work resolves a longstanding challenge in fault tolerance theory, providing general robustness guarantees for qLDPC codes against coherent noise and laying a rigorous foundation for future studies of fault-tolerant quantum technologies.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0722",
+  "title": "Proof of a positive coherent-error threshold for topological quantum codes",
+  "abstract": "Threshold analyses of quantum error-correcting codes are well established for stochastic error models, in which errors occur randomly with given probabilities. However, errors in actual devices can also be coherent, such as unwanted $Z$ rotations due to imperfect control, which are not captured by stochastic error models. For the surface code, numerical studies have indicated threshold behavior even under coherent errors, but a rigorous proof of threshold existence is lacking. Here we prove that a positive threshold for coherent $Z$-rotation errors exists for quantum low-density parity-check codes with a bounded number of logical qubits, including the surface code and other topological codes. Specifically, we show that the maximum-likelihood Pauli recovery suppresses the entanglement infidelity exponentially in the code distance up to a prefactor linear in the number of physical qubits whenever the rotation angles lie below a constant that is independent of the code size. The proof combines Fourier analysis to retain the interference among the amplitudes of coherent errors with the cluster expansion of abstract polymer models. Our results expand the theoretical foundation of quantum error correction and offer a statistical-mechanical description of quantum error correction beyond stochastic errors.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0702",
+  "title": "Query-Optimal and Gate-Efficient Time-Dependent Hamiltonian Simulation",
+  "abstract": "We give a query-optimal and gate-efficient algorithm for simulating a general time-dependent Hamiltonian $H(t)$ on $[0,T]$. Assuming that $H$ is Lipschitz continuous, $\\|H(t)\\|\\leq\\alpha$, and its Lipschitz constant is at most $\\beta$, our algorithm approximates the time-ordered propagator $U_H(T)$ to error $\\varepsilon$ using $O(\\alpha T+\\frac{\\log(1/\\varepsilon)}{\\log(e+\\log(1/\\varepsilon)/(\\alpha T))})$ queries to the standard HAM-T oracle. This matches the known lower bound for time-independent Hamiltonian simulation, showing that general time dependence incurs no asymptotic query overhead. The number of additional one- and two-qubit gates scales linearly with the query complexity, up to logarithmic factors and the block-encoding ancilla cost. Our method constructs a one-query transducer that, given an auxiliary state, approximates $U_H(T)$ while returning the auxiliary state unchanged. Combining circuits with different transducer reuse lengths makes the error from omitting this state decay factorially, yielding the optimal precision dependence. An exact dyadic factorization of the ordered update product further reduces the gate overhead to logarithmic dependence on the time discretization without increasing the query complexity.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.DS"
+  ]
+ },
+ {
+  "id": "2027-0708",
+  "title": "Query-Optimal and Gate-Efficient Quantum Simulation of Lindblad Evolution",
+  "abstract": "We present two independently developed quantum algorithms for simulating general Lindblad evolution with optimal query complexity and nearly optimal gate complexity in evolution time and precision. The algorithms match the query lower bound inherited from Hamiltonian simulation, establishing the optimal dependence on evolution time and precision for general Lindbladian simulation. Both constructions use the transducer framework to implement a composition of short-time approximations. For gate efficiency, the two constructions exploit compressed representations of jump histories and time segmentation, while using different implementations of the query-free rotations, based respectively on linear combinations of unitaries and rotation factorization over dyadic time intervals.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.DS"
+  ]
+ },
+ {
+  "id": "2027-0712",
+  "title": "Bipartite Bound Information Exists",
+  "abstract": "There exist bipartite quantum states that cost entanglement to create, yet from which no singlet can be distilled. This extreme irreversibility is known as bound entanglement. A quarter-century ago, Gisin and Wolf asked whether classical information theory admits the same phenomenon. Are there correlations, shared by two parties and an eavesdropper, that cost secret bits to create, yet from which none can be distilled? This question is part of a broader program exploring the relation between quantum and classical information theory. We answer it in the affirmative, providing a simple example, a distribution of two bits and a trit. Bound entanglement thus has a classical counterpart, bound information. An even more direct correspondence was originally conjectured, namely that measuring purifications of bound-entangled states yields distributions with bound information. The very states that motivated the conjecture, however, yield no bound information when measured in the standard basis, whereas suitable measurements of purifications of separable states do. The analogy between bound entanglement and bound information thus lies in the accounting of resources, not in a correspondence between individual quantum states and the classical probability distributions induced by measuring them.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-0778",
+  "title": "An exponential separation between entanglement-assisted and unassisted one-way quantum communication",
+  "abstract": "A longstanding question in quantum communication complexity is whether some task can be accomplished with a small amount of communication in the presence of entanglement, yet require much more quantum communication in the absence of entanglement. Separations of this nature were previously known for relational problems and, in the simultaneous message passing model, for partial functions. But it has remained unresolved whether any such separation exists for a total Boolean function. We resolve this question with an exponential separation in the one-way setting: we exhibit a family of total Boolean functions f_n : 0, 1^n × 0, 1^n -> 0, 1 that can be computed with O(log n) bits of one-way classical communication given prior entanglement, but that require Ω(n^1/3) qubits of one-way quantum communication without entanglement. Our function is a special case of the subgroup membership problem, first studied in the communication setting by Aaronson, Le Gall, Russell, and Tani.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ }
+]

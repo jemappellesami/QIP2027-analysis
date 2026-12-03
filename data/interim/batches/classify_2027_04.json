@@ -1,0 +1,389 @@
+[
+ {
+  "id": "2027-1182",
+  "title": "Optimal entanglement criteria from trace invariants",
+  "abstract": "Randomized measurement protocols give experimental access to low-degree polynomial invariants of a quantum state rather than to the state itself, which raises the question of what the best entanglement criterion is that can be built from finitely many such invariants. In this work we answer this question through convex duality. For each degree we introduce the cone of local unitary trace inequalities that are valid for separable bipartite states in all local dimensions, together with its one-matrix counterparts for Hermitian and positive semidefinite matrices. Each cone is the polar dual of a moment cone; we also determine the minimal combinatorial parametrization of the separable cone. The framework organizes the known moment criteria: the PPT criterion using the first three moments of the partial transposition is the image under an embedding of a Hankel determinant from the positive semidefinite cone to the bipartite cone, which we show to be an extremal ray, and we determine the first nontrivial separable cone completely, finding exactly four extremal rays. The framework allows us to analyze the realignment criterion and its centered (or enhanced) variant. We prove that the even singular value moments of the (centered) realignment matrix are trace invariants, associated with explicit fixed-point-free involutions. Extracting the optimal trace-norm bound from m such moments thus becomes a dimension-free truncated moment problem, which we solve in closed form for m=2 and relax to a semidefinite program of size O(m) for arbitrary m. The dual solutions are polynomial minorants of $\\sqrt{x}$ on [0,1], and two explicit families, binomial and L1-weighted, yield hierarchies of separability inequalities. Finally, we compare the criteria against one another and on PPT entangled states.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1189",
+  "title": "Coupled-layer codes: a physical framework for quantum product codes and beyond",
+  "abstract": "Quantum product constructions are a powerful route to quantum low-density parity-check (qLDPC) codes, but their usual chain-complex formulation obscures the physical mechanism by which constituent codes are combined. We develop a coupled-layer perspective that realizes tensor and balanced product codes by stacking copies of one code and condensing correlated excitations according to the checks of another. This recasts products as local code-switching or gauging procedures, clarifies their relation to concatenated codes, and explains how high-weight logical constraints can be replaced by local gauge constraints. The framework reproduces familiar coupled-layer phases, including three- and four-dimensional toric codes, and identifies the essential role of metachecks in matching algebraic products to physical condensation. We then generalize this construction beyond standard products by allowing arbitrary excitation algebras and algebra-preserving maps, yielding CSS coupled-layer codes described by mapping cones. This construction captures fracton models such as X-cube and its three-fold-product generalizations, where partial gauging naturally produces restricted excitation mobility. Finally, we extend the framework beyond CSS codes and conventional group quotients: allowing a group action to include onsite Clifford transformations produces non-CSS coupled-layer codes, including the Chamon model and the three-dimensional fermionic toric code. Together, these results unify product codes, code concatenation, partial gauging, anyon condensation, mapping cones, and symmetry quotients into a common physical design principle for topological, fracton, and qLDPC codes.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cond-mat.str-el"
+  ]
+ },
+ {
+  "id": "2027-1214",
+  "title": "A depolarizing choir sings in Gaussian harmony",
+  "abstract": "This paper is concerned with the noise threshold for positive quantum capacity for the qubit depolarizing channel. We explore analytically the action of the qubit depolarizing channel on the symmetric subspaces of the input qubits, in the limit of asymptotically many uses of the channel. We observe the emergence of a bosonic Gaussian channel. Furthermore, the codes previously developed for the depolarizing channel can be translated to codes for the emergent Gaussian channel, and it is easier to further optimize these codes for the simpler emergent Gaussian channel. Translating these codes back to the depolarizing channel leads to extremely good input states for the coherent information of the depolarizing channel producing new lower bounds on the noise threshold for positive capacity. In addition to improved lower bounds on the threshold, this newly found link between depolarizing noise and Gaussian channels offers a novel perspective contributing to our understanding of these symmetric codes.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.IT"
+  ]
+ },
+ {
+  "id": "2027-1229",
+  "title": "Near-optimal quantum simulation of lattice Lindbladian dynamics",
+  "abstract": "We consider the problem of simulating dynamics under geometrically local Lindbladians acting on a lattice of qudits. We present an algorithm to approximate the time evolution under these Lindbladians for evolution time t and on N qudits to diamond norm error ε using geometrically local circuits of depth O(t polylog(N t/ε)). Our results thus achieve a performance comparable to that of the Haah-Hastings-Kothari-Low (HHKL) algorithm for lattice Hamiltonian simulation.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1598",
+  "title": "Shallow Quantum Circuits for Geometrically Local Lindblad Dynamics",
+  "abstract": "Open-system dynamics govern decoherence, transport, and engineered dissipation in quantum many-body systems, making their faithful simulation a basic task for quantum computation. We propose a quantum algorithm for simulating time-independent, finite-range Lindblad dynamics with bounded local interaction strength on a constant-dimensional lattice of $n$ sites, allowing noncommuting jump operators. For evolution time $T\\ge1$ and diamond-norm error at most $\\epsilon$, the algorithm has circuit depth $O(T\\operatorname{polylog}(nT/\\epsilon))$ and gate count $O(nT\\operatorname{polylog}(nT/\\epsilon))$. These results extend the spatial decomposition of Ref. to open-system dynamics. The main obstacle is that the reversible overlap corrections used in spatial decompositions of unitary dynamics have no direct analogue for dissipative channels. We overcome this by retaining the environment in a shared unitary dilation, so that information lost from the system remains coherently available and the required spatial corrections become reversible. We prove exponential occupation bounds for the environmental states generated by the decomposition, allowing these states to be represented compactly and the local factors to be simulated coherently on the inputs that actually arise. The resulting construction reduces each short-time evolution to a constant number of parallel layers of operations on regions of logarithmic diameter, using nearest-neighbour gates and only polylogarithmic auxiliary density. We also prove unconditional worst-case lower bounds using time-independent, purely dissipative processes that transport quantum information. For circuits with local quantum and classical communication, the lower bounds are $\\Omega(nT)$ for the expected gate count and $\\Omega(T)$ for the circuit depth on time scales up to the lattice diameter. They match the leading time and volume dependence of the upper bounds up to polylogarithmic factors. At fixed time and sufficiently small fixed error, we further prove a depth lower bound of $\\Omega(\\log n/\\log\\log n)$, showing that global accuracy can require increasing circuit depth as the lattice grows.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1234",
+  "title": "When quantum thermal states look classical",
+  "abstract": "At high temperature, quantum Gibbs states retain several classical features of the maximally mixed state: the absence of entanglement, the absence of magic, analyticity of the partition function, correlation decay, and algorithmic tractability. We prove new and sharp bounds showing that these features persist down to finite temperatures independent of system size, but fail at distinct inverse-temperature scales, forming a hierarchy of classical-to-quantum transitions. Our results hold for long-range Pauli interactions with bounded strength at every site. Despite such all-to-all interactions, we show that the death of entanglement occurs at constant temperature, resolving an open question of Rouze, Franca and Alhambra (STOC'25). We give a polynomial-time classical algorithm that prepares Gibbs states up to the death of entanglement transition. Notably, this is asymptotically colder than temperatures at which quantum Gibbs samplers are known to mix quickly, as well as the original separability temperature of Bakshi et al. (FOCS'24), which we improve to be tight up to constants. At asymptotically even colder temperatures, we show that the Gibbs state remains in the thermodynamic infinite-temperature phase. We give polynomial-time classical algorithms for estimating thermal expectations up to the phase transition (despite both entanglement and magic) and resolve a correlation decay conjecture of Harrow, Mehraban and Soleimanifar (STOC'20).",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1247",
+  "title": "Recent Theoretical Advances in Dynamical Decoupling",
+  "abstract": "Dynamical decoupling (DD) is one of the oldest and most widely used methods for suppressing errors caused by system-bath interactions, and remains a key tool in modern quantum hardware. Despite its long history, constructing arbitrarily high-order DD sequences for any given system-bath couplings has remained an open problem. In our first work [PRL 137, 120801 (2026)], we solve this open problem in the weak-coupling regime by explicitly constructing arbitrarily high-order DD sequences for general system–bath couplings. Our approach maps DD design to the necklace-splitting problem, a combinatorial problem formulated in the 1980s. The resulting sequences outperform several state-of-the-art alternatives across various noise models in this regime. In our second work [PRL 136, 010601 (2026)], we introduce a randomized construction that quadratically improves the performance of any given DD sequence and can therefore be applied to the sequences developed in the first work.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1266",
+  "title": "Binary code rate bounds via classical-quantum channels",
+  "abstract": "We derive the four principal asymptotic rate-distance tradeoffs for binary codes—Plotkin, Elias–Bassalygo, and the two McEliece–Rodemich–Rumsey–Welch (MRRW) bounds—from one theorem, the “pretty good criterion.” If the bit error rate under the pretty good measurement (PGM)—the quantum analog of posterior sampling—of a binary-input output-symmetric classical–quantum (cq) channel lies below delta, then every length-n binary code, linear or nonlinear, of relative distance delta has rate at most the channel's capacity, up to an O(n^-1/2) correction. Rate–distance bounds thereby reduce to a channel design problem, wherein the task is to minimize channel capacity subject to the posterior bit error rate constraint. Via the pretty good criterion, the binary erasure channel (BEC) yields Plotkin, the binary symmetric channel (BSC) yields Elias–Bassalygo, the pure-state channel (PSC) yields the first MRRW bound, and a masked PSC yields the second MRRW bound exactly. This framework is then instantiated with new channels to improve upon the MRRW bounds. Specifically, the mixed-qubit channel (MQC), a mixed-state version of PSC, strictly improves the first MRRW bound at every 0 < delta < 1/2, while the masked mixed-qubit channel (2MQC) strictly improves the second MRRW bound throughout the same interval.",
+  "arxiv_categories": [
+   "cs.IT",
+   "math.CO",
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1271",
+  "title": "Unconditional Certified Randomness without Structure",
+  "abstract": "We obtain a certified randomness protocol in the quantum random oracle model. The protocol is non-interactive and publicly verifiable with a classical verifier, and is based on Yamakawa and Zhandry's proof of quantumness [JACM'24]. We prove unconditional security of this protocol against adversaries making subexponentially many adaptive quantum queries to the random oracle. Prior work on certified randomness relative to a random oracle additionally assumed the Aaronson-Ambainis conjecture or proved security only against low query-depth adversaries.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2027-1284",
+  "title": "Optimal Practical Algorithms, Fundamental Limits, and Quantum-to-Classical Transition for Gaussian State Learning",
+  "abstract": "Bosonic Gaussian states play a crucial role in quantum sensing applications such as gravitational-wave detection and dark-matter search. In this work, we study the optimal sample complexity to learn an unknown Gaussian state to fixed trace-distance accurarcy, which measurement resources are needed for optimal learning, and what are the connection to learning classical Gaussian distributions. First, we present a Gaussian state tomography algorithm that achieves cubic dependence mode number (n) dependence and doubly-logarithmic energy dependence, improving upon polynomial energy dependence of all existing algorithms. The algorithm uses single-copy Gaussian measurements that are practical in lab. Next, we prove the n^3 dependence is unavoidable for any protocol that uses either only Gaussian or only few-copy measurements, establishing optimality of the proposed algorithm within these classes. For the subfamily of passive Gaussian states, we show a collective non-Gaussian protocol can achieve n^2 scaling, yielding a provable advantage over either restricted class. Finally, we prove that when imposing a minimal temperature constraint, the optimal single-copy sample complexity smoothly transits from n^3 to n^2, the latter being the complexity for learning classical Gaussians. This result provides a learning-theoretical interpretation on the emergent classicality from quantum systems.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1287",
+  "title": "An Optimal Quantum Linear Systems Algorithm",
+  "abstract": "In the quantum linear systems problem (QLSP), we are given query access to a $d$-sparse $N\\times N$ matrix $A$ with condition number $\\kappa$, and the ability to prepare a quantum state proportional to a vector $\\vec b$. The goal is to output an $\\epsilon$-approximation to the quantum state proportional to the solution $\\vec x$ of $A\\vec{x}=\\vec{b}$. Following a long line of work, the best previously known quantum algorithms for the QLSP had query complexities $O(\\kappa d\\log(1/\\epsilon))$ and $\\kappa\\sqrt d(\\kappa d/\\epsilon)^{o(1)}$, while the best known lower bounds were $\\Omega(\\kappa\\log(1/\\epsilon))$ and $\\Omega(\\kappa\\sqrt d)$. We improve these bounds and show that the complexity of the QLSP is $\\Theta(\\kappa\\sqrt d\\log(1/\\epsilon))$. We also resolve an open problem of Berry and Childs by showing that any $N\\times N$ unitary can be implemented with bounded error using $O(\\sqrt N)$ queries to its matrix entries.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1316",
+  "title": "Faster quantum linear system solver beyond the condition number",
+  "abstract": "The spectral condition number is a widely adopted measure of worst-case cost for quantum linear system solvers. Yet it can significantly overestimate the actual runtime for a typical problem instance. We present two quantum algorithms that produce the normalized solution $|x\\rangle$ of linear system $Ax=| b \\rangle$ to accuracy $\\epsilon$ with complexity independent of the condition number $\\kappa=\\lVert A^{-1}\\rVert$. We focus on the standard input model where $A$ is accessed through a block encoding and $| b \\rangle$ is prepared by a unitary. But we also introduce an affine dilation model that encodes $A$ and $| b \\rangle$ jointly, allowing further refinements of the query complexity. Our truncation-based solver makes an optimal number of queries to $| b \\rangle$ and $\\operatorname{\\mathbf{O}}\\left(\\kappa_{\\mathrm{eff}}\\operatorname{polylog}\\left(\\frac{\\kappa_{\\mathrm{eff}}}{\\epsilon}\\right)\\right)$ queries to $A$. We prove a family of upper bounds on the effective condition number, including $\\kappa_{\\mathrm{eff}}\\leq\\frac{\\lVert(A^\\dagger A)^{-t/2}|x\\rangle\\rVert^{1/t}}{\\epsilon^{1/t}}$ for positive even integer $t$ and $\\kappa_{\\mathrm{eff}}\\leq\\frac{\\lVert A^{-1\\dagger}(A^\\dagger A)^{-(t-1)/2}|x\\rangle\\rVert^{1/t}}{\\epsilon^{1/t}}$ for positive odd $t$, overcoming the $\\kappa$-barrier. Our filtering-based solver is extremely simple with a favorable runtime prefactor. In particular, when the solution norm is known, the solver has query complexity scaling linearly in $\\frac{\\lVert A^{-1\\dagger}|x\\rangle\\rVert}{\\epsilon}$, with a small explicit constant prefactor. We then present a similarly simple solution norm estimator with the same asymptotic cost up to logarithmic factors. Our quantum linear system solvers thus substantially improve a recent algorithm of Li, enabling faster quantum linear system solving beyond the condition number.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.DS",
+   "math.NA"
+  ]
+ },
+ {
+  "id": "2027-1317",
+  "title": "Quantum oblique eigenprojection",
+  "abstract": "Every square matrix decomposes its underlying Hilbert space into generalized eigensubspaces. These subspaces are typically nonorthogonal, and performing their projections amounts to applying a discontinuous, and hence nonanalytic, function of a complex variable to the input matrix. We show that a quantum computer can perform such an oblique eigenprojection $\\Pi$ given block encoding access to the input matrix. Our approach has a query complexity nearly linear in the inverse gap and a normalization factor close to $\\lVert\\Pi\\rVert$ under a spectral-set condition on the input, satisfied in particular under common assumptions on its numerical range or diagonalizability. Our main technical contribution is a two-sided block preconditioning that utilizes a discrete Fourier transform of the matrix resolvent. This achieves the desired normalization factor while maintaining the same query complexity as the standard block encoding approach based on resolvent integration, matching known results for the orthogonal case. We describe applications to: (i) preparing eigenstates of matrices with complex eigenvalues, extending the quantum eigenvalue transformation algorithm of Low and Su beyond real spectra; (ii) solving continuous-time algebraic Riccati equations, cubically speeding up a prior solver of Rodenas-Ruiz, Zhao, and Lee; and (iii) solving ordinary Sylvester equations, quadratically improving a direct augmented method of Wang and Liu. Our result suggests a promising route to applying nonanalytic matrix functions on quantum computers.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.DS",
+   "physics.chem-ph"
+  ]
+ },
+ {
+  "id": "2027-1319",
+  "title": "Boson Sampling Beyond the Dilute Regime: Second Moments and Anti-concentration",
+  "abstract": "Boson sampling is a leading candidate for demonstrating quantum advantage in photonic systems. Despite significant experimental and theoretical progress, a characterization of its output statistics remains incomplete. This is especially true beyond the dilute regime, where photon collisions and bunching become significant. The associated saturated regime, characterized by mode number growing linearly with photon number, or more generally sub-quadratically, is precisely the regime of greatest experimental interest. As a consequence, anti-concentration of the output distribution–a key ingredient in hardness arguments–remains poorly understood in boson sampling. In this work, we leverage representation-theoretic tools to address this gap, obtaining closed-form expressions for second moments of generic particle-number-preserving bosonic observables. We express these quantities in terms of Hilbert–Schmidt norms of projections onto irreducible components of the operator space and show that these projection norms admit compact analytical expressions by exploiting the underlying symmetry structure. Focusing on Fock state output probabilities, we further establish anti-concentration beyond the dilute regime. Together with recent complexity-theoretic results, our findings strengthen hardness guarantees for boson sampling in experimentally interesting settings.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1530",
+  "title": "General framework for anticoncentration and linear cross-entropy benchmarking in photonic quantum advantage experiments",
+  "abstract": "Photonic architectures are one of the leading platforms for demonstrating quantum computational advantage, with Boson Sampling and Gaussian Boson Sampling as the primary schemes. Yet, we lack for these photonic primitives a systematic theoretical understanding of linear cross-entropy benchmarking (LXEB), which is a central tool for testing quantum advantage proposals. In this work, we develop a representation-theoretic framework for the classical computation of average LXEB scores and second moments of output probability distributions, covering a range of quantum advantage experiments based on scattering n-photon states through m-mode Haar-random interferometers. Our methods apply in any regime, including the saturated regime, where the (expected) number of photons is comparable to the number of optical modes. The same second-moment techniques also allow us to prove anticoncentration for traditional Fock-state Boson Sampling in the saturated regime. Interestingly, for Gaussian Boson Sampling second moments are not sufficient to establish a meaningful anticoncentration statement. The technical core of our approach rests on decomposing two copies of the n-particle bosonic space into irreducible representations of U(m). This reduces two-copy Haar averages to computing purities of initial states after partial traces over particles, highlighting the role that particle entanglement plays for LXEB and anticoncentration.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1340",
+  "title": "Approximate QCAs in one dimension using approximate algebras",
+  "abstract": "Quantum cellular automata (QCAs) are automorphisms of tensor product algebras that preserve locality, with local quantum circuits as a simple example. We study approximate QCAs, where the locality condition is only satisfied up to a small error, as occurs for local quantum dynamics on the lattice. A priori, approximate QCAs could exhibit genuinely new behavior, failing to be well-approximated by any exact QCA. We show this does not occur in one dimension: every approximate QCA on a finite circle can be rounded to a strict QCA with approximately the same action on local operators, so these systems are classified by the same index as in the exact case. Previous work considered the case of the infinite line, by using global methods not amenable to finite systems. Our new approach proceeds locally and now applies to finite systems, including circles or homomorphisms from sub-intervals. We extract exact local boundary algebras from the approximate QCA restricted to local patches, then glue these to form a strict QCA. The key technical ingredient is a robust notion of the intersection of two subalgebras: when the projections onto two subalgebras approximately commute, we construct an exact subalgebra that serves as a stable proxy for their intersection. This construction uses a recent theorem of Kitaev on the rigidity of approximate C*-algebras.",
+  "arxiv_categories": [
+   "quant-ph",
+   "math-ph"
+  ]
+ },
+ {
+  "id": "2027-1341",
+  "title": "Quantum–Classical Equivalence for AND-Functions",
+  "abstract": "A major research theme in communication complexity has been understanding when can quantum protocols be exponentially more efficient than classical protocols; a prominent conjecture asserted that they cannot be so for computing total Boolean functions. In a seminal work, Razborov (2002) resolved this question for AND-functions of the form F(x, y) = f(x_1 AND y_1, ..., x_n AND y_n), when the outer function f is symmetric, by proving that their bounded-error quantum and classical communication complexities are polynomially related. Since then, extending this result to all AND-functions has remained open and has been posed by several authors. In this work, we settle this problem in a strong way. We show that for every Boolean function f, the bounded-error quantum and classical deterministic communication complexities of f composed with AND_2 are polynomially related, up to polylogarithmic factors in n. We prove this by showing that both are characterized, up to polynomial loss, by the logarithm of the De Morgan sparsity of f. Our results build on the recent work of Chattopadhyay, Dahiya, and Lovett on structural characterizations of non-sparse Boolean functions, which we extend to resolve this question for general AND-functions.",
+  "arxiv_categories": [
+   "cs.CC",
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1342",
+  "title": "Scalable Passive QRAM",
+  "abstract": "We present a blueprint for implementing the physical QRAM operation in a scalable, passive manner, proving its feasibility in principle. Our construction is passive because for an n-qubit address over N = 2^n memory bits the energy cost per QRAM query is $O(\\log N)$, and to our knowledge it is the first construction to use polylog(N) energy. The runtime for each query is $O(\\log^2 N)$. It is achieved by evolving a pre-manufactured time-independent 4-local Hamiltonian with $O(N)$ terms where every qubit participates in at most 4 terms.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1349",
+  "title": "Fast mixing of the SYK model at high temperatures",
+  "abstract": "The Sachdev–Ye–Kitaev (SYK) model is a paradigmatic framework for studying interacting fermions and quantum chaos. We prove that, with high probability over the disorder, the SYK model admits a quantum Gibbs sampler with a system-size-independent spectral gap at sufficiently high temperatures. This yields polynomial-time preparation of SYK Gibbs states on a quantum computer. Our result establishes a rigorous foundation for efficient quantum simulation of thermal states in an all-to-all strongly interacting fermionic system.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cond-mat.dis-nn",
+   "cs.DS",
+   "math-ph"
+  ]
+ },
+ {
+  "id": "2027-1353",
+  "title": "Robustness of quantum spectrum estimation: weak Schur sampling under noisy inputs",
+  "abstract": "We initiate the study of weak Schur sampling (WSS) under noisy inputs. Many optimal quantum learning algorithms rely on this measurement, for instance in quantum spectrum estimation (QSE) and quantum state tomography (QST). The standard analysis of WSS, QSE and QST assumes that the $n$ input copies of the target state $\\rho$ are identical, i.e. $\\rho^{\\otimes n}$. We study what happens when they are not, a more realistic noisy scenario that breaks the very permutation symmetry on which WSS is built. In the simplest model the input is a noisy product state: the copies are independent but not necessarily identical and each is $\\epsilon$-close in trace distance to the $d$-dimensional target state $\\rho$. A naive argument via the data-processing inequality allows the per-copy errors to accumulate to $n\\epsilon$ on the measurement outcome. We show that for QSE via WSS this does not happen: the expected estimation error in total variation is at most $\\epsilon+\\eta(n,d)$, where $\\eta(n,d)=O(d/\\sqrt n)$ is the noiseless error, and the additive noise term $\\epsilon$ is optimal. The output error does not grow with $n$ even though the input error does; in this sense WSS is robust. Beyond noisy product states, for arbitrary input $\\omega$ we show that the error is at most $\\eta(n,d)+\\frac{1}{n}\\|\\omega-\\rho^{\\otimes n}\\|_{W_1}$, where $W_1$ is the quantum Wasserstein distance of De Palma et al. In particular, our results imply, for the first time, noise-robustness of Keyl and Werner's seminal algorithm for QSE, more than two decades after its introduction. Finally, we show that the noise cannot be too bad: within our model of robustness the promise on the input cannot be weakened to closeness of single-copy marginals or to a global trace-distance budget alone, as in both cases some inputs defeat every measurement and estimator.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.IT",
+   "math.RT"
+  ]
+ },
+ {
+  "id": "2027-1354",
+  "title": "Adiabatic Quantum Phase Estimation",
+  "abstract": "Quantum phase estimation (QPE) is a central algorithmic primitive that estimates eigenvalues of a Hamiltonian up to precision ϵ in Heisenberg-limited time T=Θ(1/ϵ). Standard gate-based implementations of QPE require deep controlled time-evolution circuits and are not native to analog hardware. Here, we present a simple adiabatic protocol for QPE that achieves (up to logarithmic factors) the optimal Heisenberg-limited scaling T=O(1/ϵ log(1/delta)) in both the precision ϵ and failure probability δ. By encoding eigenvalues in populations of computational basis states rather than complex phases, our approach is naturally robust against certain dephasing errors. The adiabatic protocol only requires the ability to couple a single ancilla qubit to the system Hamiltonian as well as pairwise couplings within the ancilla register.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1357",
+  "title": "Sharp transitions for subsystem complexity",
+  "abstract": "The circuit complexity of time-evolved pure quantum states grows linearly in time for an exponentially long time. This behavior, the Brown-Susskind conjecture, has been proven in certain random quantum circuit models, is conjectured to hold for generic quantum many-body systems, and is believed to be dual to the long-time growth of black hole interiors in AdS/CFT. In this work, we establish Brown-Susskind type conjectures for subsystems of time-evolved pure quantum states. We use holographic duality to chart out phases of subsystem complexity as functions of subsystem size, topology and time. Then, we rigorously prove a sharp transition between two such phases for quantum state complexity of subsystems of random quantum circuits. We find that for greater-than-half contiguous subsystems, the complexity grows linearly in time for an exponentially long time, similar to that of the full state. However, for less-than-half contiguous subsystems, the complexity rises and then falls, returning to low complexity as the subsystem equilibrates. Notably, the transition between these two regimes occurs sharply at half system size. If a subsystem's complexity equilibrates at an early time, then fragmenting it into $m$ disjoint components can further reduce this timescale by a factor of $m$. Using holography, we predict features of complexity growth at finite temperature that lie beyond the reach of techniques based on random quantum circuits. In particular, at finite temperature, we argue for an additional sharp transition at a critical less-than-half subsystem size. Below this critical value, the subsystem complexity saturates nearly instantaneously rather than exhibiting a rise and fall. More counterintuitively, we find that at finite temperature, a disjoint subsystem occupying less than half of the total system can carry high complexity at late times, even as the complexity of its larger complement remains low. As a striking example, an extremely small subsystem obtained by recursively removing parts of the total system can carry high complexity. This inversion of the usual hierarchy is intrinsically thermal: it vanishes in the infinite-temperature limit, which is the regime modeled by random quantum circuits. Our results not only sharpen the correspondence between geometric and computational notions of complexity, but also motivate the search for novel complexity phenomena in many-body quantum dynamics.",
+  "arxiv_categories": [
+   "hep-th",
+   "cond-mat.str-el",
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1360",
+  "title": "Low-Overhead Quantum Error Correction with Boundary-Connected Planar Modules",
+  "abstract": "Realizing practical quantum computers requires quantum error correction, but the most widely implemented approach, the planar surface code, demands a substantial physical qubit overhead. Here, we demonstrate that partitioning quantum processors into manageable, flat modules with non-local inter-module connections provides a natural solution. By wiring sparse, static boundary connections between Euclidean planar modules, we construct modular hyperbolic surface and color codes, based on new families of semi-hyperbolic codes. Using modular syndrome extraction circuits and efficient neural network and matching decoders, our circuit-level simulations show that this modular memory design can reduce the physical qubit overhead by tenfold or more compared to the surface code, even under elevated inter-module seam error rates. Projecting to larger system sizes, we find modular codes with encoding rate $k/n=1/16$ and distance $d\\geq 22$, exceeding both the rate and distance of the $[[288,12,18]]$ two-gross bivariate bicycle code while using mostly nearest-neighbor gates within planar modules, and implying an over $30\\times$ overhead reduction relative to surface codes. We develop fault-tolerant walking circuits for implementing logic via code automorphisms, which we co-design with low-weight, highly symmetrical logical bases and a modular extractor system that is $\\approx 4.5\\times$ smaller than the code itself. Combining these methods, our modular memory can be used as dense storage in a universal fault-tolerant architecture, unlocking the efficiency of high-rate codes without sacrificing the fabrication advantages of planar modules.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1384",
+  "title": "Efficiently estimating quantum thermal properties from exponentially fewer samples",
+  "abstract": "We present an efficient protocol for estimating $M$ observables to precision $\\epsilon$ from only $O(\\log(M)/\\epsilon^2)$ copies of a Gibbs state $\\rho\\propto\\exp(-\\beta H)$, given access to its Hamiltonian $H$. The protocol uses single-copy, nonadaptive measurements and a total Hamiltonian simulation time of $\\tilde{O}(\\beta M/\\epsilon^2)$; we show that the sample complexity is optimal in a black-box setting. The key idea of our protocol is a new interpretation of quantum Gibbs samplers as detailed-balanced measurement channels: measurements that preserve the Gibbs state when outcomes are marginalized, and thus enable Gibbs samples to be reused for measuring subsequent observables. Consequently, shadow tomography of thermal states admits a general efficient algorithm when controlled Hamiltonian simulation is available, substantially boosting the data acquisition rate in quantum thermal simulation workflows.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1400",
+  "title": "Online Shadow Tomography Matching the Classical Bounds",
+  "abstract": "In *Online Shadow Tomography*, we are given copies of an unknown $d$-dimensional quantum state $\\rho$, an adversary (adaptively) proposes a sequence of bounded observables $A^{(1)},\\ldots,A^{(m)}$, and after each $A^{(t)}$ is given we must estimate $\\mathrm{Tr}(A^{(t)}\\rho)$ to within $\\pm \\epsilon$. This is the direct quantum generalization of the classical problem of *Adaptive Data Analysis*. Prior results for online Shadow Tomography were suboptimal in all three parameters $m, d, \\epsilon$, lagging behind the best known and classical rates due to Bassiley et al., for which there is some evidence of optimality by Nissim et al. and Lyu and Talwar. In this work, we finally close this gap, giving a pair of algorithms achieving sample complexities of $$ \\mathcal{O}\\left(\\frac{\\log(m) \\sqrt{\\log d}}{\\epsilon^3}\\right)\\quad \\text{and} \\quad \\mathcal{O}\\left(\\frac{\\sqrt{m}}{\\epsilon^2}\\right)\\,, $$ matching the classical rates. The bound on the left is the first to achieve $o(\\log^2 m)$-dependence together with $\\mathrm{poly}(\\log(d)/\\epsilon)$; moreover, it improves all three exponents even in the *Offline* Shadow Tomography setting. The bound on the right is known to be optimal among bounds independent of $d$, and improves the best prior result by a $\\sqrt{m} \\log m$ factor. The key to our proof is a new framework for quantifying post-measurement damage, based on the quantum Efron-Stein decomposition.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.DS"
+  ]
+ },
+ {
+  "id": "2027-1403",
+  "title": "Polynomial-time classical algorithms for mean-field models up to the glass transition",
+  "abstract": "The Sachdev-Ye-Kitaev model is a strongly interacting fermionic system that has been well-studied in condensed matter and high energy physics. It is highly quantum: Gaussian states are far from the thermal state (Hastings and O'Donnell, STOC'22) and representing the thermal state requires large polynomial-size quantum circuits (Anschuetz et al., QIP'25). Very recently, it was nonetheless proven that classical algorithms can estimate local thermal expectations at sufficiently high temperature in quasipolynomial time (Zlokapa, FOCS'26). We show that classical algorithms can in fact estimate local observables at all constant temperatures in polynomial time. Our techniques also extend straightforwardly to classical systems: we resolve an open question about computing thermal expectations of a classical spin glass up to its phase transition (Bencs et al., STOC'26). Our proof develops a fully rigorous quantum cavity method. Due to the success of the classical cavity method in optimization, sampling, inference and learning, we expect the quantum cavity method to find further applications of independent interest. As an example, we give a quantum algorithm that learns SYK Hamiltonians from the Gibbs state at any constant temperature with polynomial time and sample complexity.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cond-mat.dis-nn",
+   "cs.DS",
+   "math-ph"
+  ]
+ },
+ {
+  "id": "2027-1416",
+  "title": "Quantum Time-Lock Puzzles in the Quantum Random Oracle Model",
+  "abstract": "A time-lock puzzle allows a sender to hide a message in a puzzle such that recovering the message requires substantially more sequential computation than the time required to generate the puzzle, even when parallel computation is allowed. Applications of time-lock puzzles include timed-release encryption, sealed-bid auctions, electronic voting, fair contract signing, coin flipping, and Byzantine consensus. However, time-lock puzzles are known to be impossible in the classical random oracle model. To overcome the classical barrier, in this work we consider quantum time-lock puzzles, in which the puzzle itself is a quantum state. Our construction in the quantum random oracle model achieves generation in one oracle round, solving in at most $T$ oracle rounds, and security against polynomial-width quantum adversaries of depth $o(T)$ for every polynomially bounded delay $T=T(\\secp)$, resolving an open problem posed by Mahmoody, Moran, and Vadhan (2011).",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2027-1420",
+  "title": "Obfuscation of Arbitrary Quantum Circuits (via Subspace-Preserving Pseudorandom Unitary)",
+  "abstract": "Program obfuscation aims to conceal a computer program's internal structure while preserving its functionality. A central open problem is whether an obfuscation scheme for arbitrary quantum circuits exists. Despite several efforts toward this goal, prior works have succeeded only in obfuscating quantum circuits that implement either pseudo-deterministic functions or unitary transformations. Although unitary transformations already include a broad class of quantum computations, many important quantum tasks, such as state preparation, quantum sampling, and quantum error correction, go beyond unitaries and are described by general completely positive trace-preserving (CPTP) maps. In this work, we construct the first quantum ideal obfuscation scheme for arbitrary quantum circuits that support quantum inputs and outputs in the classical oracle model assuming post-quantum one-way functions, thereby resolving an open problem raised in Bartusek et al. (STOC 2023), Bartusek, Brakerski, and Vaikuntanathan (STOC 2024), and Huang and Tang (FOCS 2025). At the core of our construction lies a novel primitive that we introduce, called the subspace-preserving strong pseudorandom unitary (spsPRU). An spsPRU is a family of efficient unitaries that fix every vector in a given linear subspace, while acting as a Haar random unitary on its orthogonal complement under both forward and inverse oracle queries. Furthermore, by instantiating the classical oracle model with the ideal obfuscation scheme for classical circuits proposed by Jain et al. (CRYPTO 2023) and later enhanced by Bartusek et al. (CRYPTO 2026), our obfuscation scheme can also be realized in the quantumly accessible pseudorandom oracle model.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2027-1423",
+  "title": "Improved bounds on stabilizer extent and Clifford rank",
+  "abstract": "We prove that every pure state of stabilizer rank at most $k$ has stabilizer extent at most $2^{O(\\sqrt{k\\log(k+1)})}$, and establish the analogous bound for the squared Clifford coefficient norm of Clifford-rank-$k$ operators. This implies stabilizer fidelity at least $2^{-O(\\sqrt{k\\log(k+1)})}$, resolving the quantitative conjecture of (Mehraban-Tamasbi, STOC, 2025), and proves an $\\Omega(n^2/\\log n)$ lower bound for the approximate stabilizer rank of tensor powers of magic states. The latter result generalizes the best-known lower bound for tensor powers of T-states to arbitrary magic states (Mehraban-Tamasbi, STOC, 2024). As a consequence of the Clifford rank–norm inequality, we obtain an $\\Omega(n^2/\\log n)$ lower bound for exact representations of $n$-bit AND function by quadratic phases, improving the previous best-known linear bound. Further consequences rule out pseudorandom state and unitary ensembles with approximate stabilizer and Clifford rank $O((\\log n)^2/\\log\\log n)$, respectively, a $\\log n$ improvement over prior work of (Kalra-Sinha, Quantum 2026). We also obtain tomography algorithms for states of stabilizer rank at most $k$, with $n^{O(1)}2^{O(sqrt{k\\log(k)})}$ time and copy complexity, a square-root improvement in the exponent over previous algorithms.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1436",
+  "title": "Fault Tolerant Quantum Phases of Matter",
+  "abstract": "We introduce a classification of quantum phases of mixed states based on the ability to preserve and fault tolerantly transfer information. We formulate phase equivalence between sets of states that encode logical quantum information and are connected by shallow local channel circuits assisted by local measurements and global classical communication of measurement outcomes, where all quantum operations, including measurements, must be robust to noise. We show that the existence of a recovery threshold for local noise is a property of an entire phase. We prove that any two sets of states with nonzero thresholds that are related by finite-depth local channel circuits belong to the same fault tolerant phase. Our approach leads to a classification of subsystem codes without favoring any state of the gauge subsystem, and we demonstrate phase equivalence between 2D and 3D color codes using dimensional jumps within the 3D gauge color code. Lastly, we study how syndrome structure affects fault tolerance in circuits with measurements. We show that qudit stabilizer codes with extended syndromes permit single-shot state preparation, whereas a broad class of shallow circuits measuring point-like syndromes, including state preparation for 2D topological codes and non-Abelian topological orders with solvable anyon theories, is not fault tolerant.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cond-mat.stat-mech",
+   "cond-mat.str-el"
+  ]
+ },
+ {
+  "id": "2027-1444",
+  "title": "Qubit codes with a universal set of transversal gates",
+  "abstract": "The Eastin-Knill theorem rules out a universal set of transversal logical gates on any code that detects single-qubit errors. The theorem constrains one partition of the qubits at a time. We show that depth-one layers of few-qubit gates, each respecting its own partition, can together generate a universal logical gate set on an error-correcting code. Each logical gate generator is then a single depth-one layer followed by error correction of the same stabilizer code, with no magic-state distillation, code switching, gauge fixing, lattice surgery, or other gadgets. We show that such codes can be found by applying an entangling circuit to a lower-distance \"seed\" code admitting a depth-one non-Clifford gate and an appropriate \"kernel\" code. We construct 47 codes with depth-one generating sets that tolerate at least one faulty gate per layer, including a [[37,1,7]] and a [[59,1,9]] code, both of check weight at most eight.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1459",
+  "title": "Finding Gaussian Structure in Bosonic States",
+  "abstract": "We study agnostic tomography of pure bosonic Gaussian states: given copies of an arbitrary $n$-mode bosonic state $\\rho$, the goal is to output a pure Gaussian state whose infidelity with $\\rho$ is at most $\\opt + \\eps$, where $\\opt$ is the minimum infidelity achievable by any pure Gaussian state. We give efficient protocols achieving this in both the high and low fidelity regimes. When $\\mathrm{opt}$ is below some universal constant, our protocol has runtime and copy complexity which is strongly polynomial in $n, 1/\\eps$ and $\\log \\log E$, where $E$ is the energy of the closest pure Gaussian state. For arbitrary $\\opt$, our protocol uses $(n+1)^{\\mathrm{poly}(1/\\epsilon)} \\mathrm{poly}\\left(1+\\log\\log(E)\\right)$ copies and runtime. As a corollary, we obtain the first truly tolerant Gaussianity testing protocol for distinguishing whether $\\opt > c + \\epsilon$ or $\\opt < c - \\epsilon$, for any threshold $c\\in(0,1)$. We also prove $\\mathrm{poly}(n,1/\\epsilon)$ runtime is impossible, unless $\\mathrm{NP}\\subseteq\\mathrm{BQP}$. Our protocols follow a shared paradigm: first, we iteratively use general Gaussian measurements combined with techniques from classical robust statistics to obtain a good warm start estimate, then we leverage non-Gaussian measurements to refine this warm start using convex and non-convex optimization methods. Interestingly, we prove that non-Gaussian measurements are necessary to match the strong agnostic guarantees we obtain, and in fact these guarantees are provably superior to what is possible for robustly estimating classical Gaussians.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.DS",
+   "cs.LG",
+   "math-ph"
+  ]
+ },
+ {
+  "id": "2027-1490",
+  "title": "Transducer-based linear combination of unitaries: theory and applications",
+  "abstract": "Linear combination of unitaries (LCU) is a fundamental primitive in quantum algorithms, whose cost is typically governed by the most expensive unitary appearing in the combination. We develop a transducer-based LCU framework that reduces this worst-case dependence to a weighted average query complexity, when the constituent unitaries share access to a common set of primitive oracles. Consider $A=\\sum_j c_j U_j$, where $c_j>0$ and each unitary $U_j$ can be implemented using $C_j$ primitive queries. Given an upper bound $a\\geq \\|A\\|$, our algorithm implements a block-encoding of $A/\\alpha$ with rescaling factor $\\alpha=\\mathcal{O}(a)$, using $\\widetilde{\\mathcal{O}} (C_{\\max}+\\overline{C} {\\lambda}/{a} )$ primitive queries, where $\\lambda=\\sum_j c_j$, $C_{\\max}=\\max_j C_j$, and $\\overline{C}= {\\sum_j c_j C_j}/{\\lambda}$. By comparison, the standard LCU construction requires $\\widetilde{\\mathcal{O}} (C_{\\max} {\\lambda}/{a} )$ primitive queries. The improvement can therefore be substantial when costly unitaries have small weights and $\\lambda/a$ is large. As applications, we obtain improved block-encodings of sparse matrices, leading to quantum algorithms for sparse Hamiltonian simulation and quantum linear systems with near-optimal query complexity up to polylogarithmic factors in all relevant parameters. Our main technique is the transducer framework developed by Belovs, Jeffery, and Yolcu [Quantum, 8:1444 (2024)]. Here we develop a complementary operator-level theory tailored to block-encodings. We identify the resolvent norm $K$ as a key complexity measure for transducer implementation besides the existing catalyst complexity. We show that the transducer action can be converted into an $\\epsilon$-approximate block-encoding using only $\\mathcal{O}\\left(K \\log(1/\\epsilon)\\right)$ queries to the transducer, improving the precision dependence from polynomial to logarithmic.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1492",
+  "title": "On The Complexity of Redundancy-Free Quantum Hamiltonians",
+  "abstract": "We consider a class of redudancy-free Hamiltonians, which are those where the trace vanishes for any product of Hamiltonian terms in which at least one term appears an odd number of times. This includes Hamiltonians which are sums of products of Paulis with no relations between them. These Hamiltonians arise naturally in Hamiltonian Decoded Quantum Interferometry, which separates the hardness of preparing quantum states into two steps: a classical decoding step, and a step preparing the thermofield double state of such a redundancy-free Hamiltonian. We focus on the hardness of these Hamiltonians, both for intrinsic interest and to understand the complexity of the state preparation step in Hamiltonian DQI. We present several results showing that the problem becomes easy at quadratically lower temperature than for a general Hamiltonian, with the complexity at given inverse temperature $\\beta$ depending on $\\beta^2 d$, where $d$ is the degree of the anticommutation graph. We give an efficient classical algorithm for small $\\beta^2 d$ to approximate the partition function, while for large $\\beta^2 d$ we show that approximating the partition function is NP-hard. To this end, we introduce what we call an anticommutation glass, where frustration arises purely from anticommutation relations. We give a subexponential time quantum algorithm to prepare the thermofield state for small $\\beta^2 d$, and present some results toward a polynomial time algorithm based on the Feiguin-Klich Hamiltonian. As a result of possible independent interest, we show that this Hamiltonian leads to a polynomial time algorithm for preparing thermofield double states of general Hamiltonians on an interaction graph of degree $d$ for $\\beta\\lesssim 1/d$. Finally, we show that anticommutation alone suffices to mimic the hardness of general quantum Hamiltonians: estimating the ground state energy of redundancy-free Hamiltonians is QMA-complete.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1518",
+  "title": "Quantum Mixing Rates and the Operator Layer Cake Theorem",
+  "abstract": "At what rate does the Neumann entropy of an ensemble of quantum states change under Hamiltonian evolution of its constituents? Bravyi proposed the small incremental mixing conjecture controlling the mixing rate of a binary ensemble $\\{(1-p,\\rho_1),(p,\\rho_2)\\}$ by $c\\|H\\| h_{2}(p)$ ($h_{2}$ is the binary entropy). The proof of Bravyi's conjecture was subsequently reduced to the matrix inequality $\\|[A,\\log B]\\| \\leq c h_{2}(p)$ for positive trace-class operators $A\\leq B$ with $\\textup{Tr}(A)=p$ and $\\textup{Tr}(B)=1$ on separable Hilbert spaces by Mariën, Audenaert, Van Acoleyen, and Verstraete, and they conjectured the optimal constant to be $c=1$. Here, I provide a particularly simply proof of the latter conjecture using an exact integral representation of the commutator $[A,\\log B]$ obtained from the operator layer cake theorem due to Cheng and Liu or, equivalently, Frenkel's integral formula for the relative entropy. It follows that mixing rates satisfy small incremental mixing with the optimal constant, and entangling rates of bipartite Hamiltonians are bounded by $(2\\log d+1)\\|H\\|$.",
+  "arxiv_categories": [
+   "quant-ph",
+   "math-ph",
+   "math.OA"
+  ]
+ },
+ {
+  "id": "2027-1556",
+  "title": "Near-optimal quantum query lower bounds on bipartiteness and expansion testing in the bounded-degree graph model",
+  "abstract": "In this work, we study bipartiteness and expansion testing, two canonical problems in graph property testing in the bounded-degree model through the lens of quantum query complexity. In the classical setting, it is known that $\\widetilde{\\Theta}(\\sqrt{N})$ queries are necessary and sufficient for both these testing problems (Goldreich and Ron, 1999, 2000 & 2002), where $N$ denotes the number of vertices of the input graph. Due to their significance, (Ambainis, Childs, and Liu, 2011) initiated the study of these problems in the quantum setting and designed quantum algorithms for bipartiteness and expansion testing that perform $\\widetilde{O}(N^{1/3})$ queries, showing a polynomial speedup. They also proved that $\\widetilde{\\Omega}(N^{1/4})$ queries are necessary for expansion testing, but the possibility of an exponential quantum advantage for bipartiteness testing remained open. Despite significant effort, there has been no improvement in these results in the last decade and a half. In this work, we prove essentially tight $\\widetilde{\\Omega}(N^{1/3})$ quantum query lower bounds for both bipartiteness and expansion testing, thereby completely characterizing the quantum query complexity of these problems up to polylogarithmic factors. While our proofs use the polynomial method similarly to Ambainis, Childs, and Liu, we use intermediate problems that we relate to the main problems via reductions, and perform a more precise analysis of the resulting polynomials, leading to the near-optimal lower bounds.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.DS"
+  ]
+ },
+ {
+  "id": "2027-1559",
+  "title": "Quantum Behaviors Are Not Semialgebraic",
+  "abstract": "The conditional probabilities achievable by local measurements on a shared quantum state in a Bell scenario form the set of quantum behaviors, whose structure was studied by Tsirelson. In 1993, Tsirelson asked whether this set is semialgebraic, that is, describable by finite Boolean combinations of polynomial equations and inequalities. This question has remained open. We answer it in the negative: with four binary measurements per party, the set of finite-dimensional quantum behaviors, its closure, and the commuting-operator set are all nonsemialgebraic. More strongly, none admits a finite real-analytic description even locally near a particular classical behavior. These results rule out exact finite semidefinite representations and show that no finite level of the Navascués–Pironio–Acín hierarchy characterizes these sets exactly.",
+  "arxiv_categories": [
+   "quant-ph",
+   "math-ph"
+  ]
+ },
+ {
+  "id": "2027-1597",
+  "title": "Classical Simulation of Lossy Gaussian Boson Sampling beyond Square-Root Regime",
+  "abstract": "Photon loss makes Gaussian boson sampling easier to simulate classically. A standard approach replaces the lossy input by classical light, and it stays accurate while the mean number of surviving photons grows no faster than the square root of the number $N$ of squeezed inputs at fixed squeezing and accuracy. We prove that this scale is a limit of replacement by classical light. For explicit interferometers, no state with a nonnegative Glauber–Sudarshan $P$ representation, Gaussian or not and however correlated, keeps the error in the photon count distribution small beyond this scale. We then surpass this limit by approximating the detection instead of the input. The sampler evolves the state exactly between detections and, after each detection, replaces the conditional state by a Gaussian with the same covariance. For every interferometer its total variation error is $O(N\\eta^3)$ at polynomial expected cost, where $\\eta$ is the photon survival probability. The mean surviving photon number can therefore grow as $N^{2/3}$ at fixed accuracy. A separate pair construction reaches $N^{3/4}$ when every input mode is equally squeezed.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1602",
+  "title": "An operational characterization of finite-dimensional quantum theory",
+  "abstract": "A key goal in the foundations of quantum mechanics is to identify operational constraints characterizing physical theories. Bell inequalities do so for classical probability theory, while Tsirelson's bound provides a first step for quantum mechanics. Here, we address the dual question: Can one certify that all correlations predicted by quantum theory are actually realizable? In this work, we construct a finite number of two-body correlations such that the only probabilistic theory that (1) realizes them, and (2) does so in a way that is stable under iterated teleportation, is quantum theory. For $n$ quantum systems of dimension $d$ each, Condition (1) can be verified using poly(d,n) measurement settings. Condition (2) may be understood as a hierarchy of tests, one for each number N of teleportation steps. There is thus a sense in which finite-dimensional quantum theory can be self-tested. In particular, one can certify the existence of Bell inequality violations larger than any that have been directly observed.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1615",
+  "title": "Automated logical Clifford gadgets for heterogeneous architectures via chain maps",
+  "abstract": "Transversal CNOTs are ubiquitous for entangling logical qubits of identical CSS codes pairwise. For distinct codes, the options are much more limited, and are typically known only for structurally related code families. We introduce an automated framework for synthesising inter-code logical CNOT circuits between arbitrary CSS codes using chain maps. Given a prescribed bipartite logical CNOT network between these codes, our method constructs the affine space of chain maps realising the desired logical action, and then searches this space for shallow and sparse physical circuit candidates. We benchmark this method on a range of heterogeneous CSS code pairs, recovering known transversal constructions, and finding new low-depth solutions, including distance-preserving and partially distance-preserving examples, which we demonstrate can be promoted to the full code distance using additional flag measurements. We discuss applications to code switching, magic-state injection, Pauli product measurements, and operations on concatenated codes, where bespoke chain maps offer favourable spacetime tradeoffs for logical interfaces tailored to heterogeneous architectures. Finally, we show how our framework straightforwardly extends to targeted logical CZ gates. Additionally, we develop this framework to discover chain maps for lifted surgery from an auxiliary complex to a code complex, to enable Pauli based measurements on qLDPC codes.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1616",
+  "title": "Tight quantum lower bound for k-distinctness",
+  "abstract": "In this paper, we introduce a new quantum query lower bound framework. It is inspired by Zhandry’s compressed oracle technique, but it also subsumes the polynomial method as a special case. Compared to Zhandry’s technique, our approach has two key differences. First, we do not use any oracles (except for the standard input oracle), and define “knowledge” directly through the expansion of the state of the algorithm in the Fourier basis. Second, we allow arbitrary probability distributions of inputs. We show how this framework behaves on the problem of finding equal elements in the input string. In particular, we demonstrate its power by proving a first tight quantum query lower bound for the k-Distinctness problem, matching the known upper bound.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1625",
+  "title": "Parallelizable and addressable transversal non-Clifford gates on good qLDPC codes and qLTCs",
+  "abstract": "We achieve linearly many parallelizable and addressable transversal logical multi-controlled-Z gates with asymptotically optimal parameters simultaneously on good quantum low-density parity check codes and quantum locally testable codes, by applying the gate framework of [arXiv:2604.01874] to good qLTC constructions. To establish the nontriviality of the logical operation, we express the cup product pairing as a coefficient in a product of Moore determinants and prove that this coefficient is nonzero. Moreover, we use the symmetries of the covering spaces to construct large spaces of cocycles. By multiplying the initial cocycles by suitable elements of these spaces, we obtain linearly many independent pairings, each selected by a corresponding cycle constructed using Poincaré duality. This yields linearly many parallelizable and addressable multi-controlled-Z gates and enables asymptotically constant-overhead magic state distillation with good qLDPC codes.",
+  "arxiv_categories": [
+   "quant-ph",
+   "cs.IT",
+   "math-ph"
+  ]
+ },
+ {
+  "id": "2027-1627",
+  "title": "NLTM Hamiltonians from gauged sheaf quantum locally testable codes",
+  "abstract": "Understanding the complexity of low-energy quantum states is a central problem in quantum complexity theory and many-body physics. Here we prove the no low-energy trivial magic (NLTM) conjecture, constructing a family of local Hamiltonians for which every state within a positive energy density window requires circuit depth $\\Omega(\\log n)$ to prepare from arbitrary stabilizer state that may themselves be highly entangled. Notably, our result is intrinsic in the sense that the same Hamiltonian family and energy density threshold apply to arbitrary qudit stabilizer inputs with any bounded local dimensions. Our construction builds on non-Abelian gauged sheaf codes obtained using the cup product structure on good quantum locally testable codes. We establish constant operator soundness for the associated Hamiltonians, enabling their protected logical structure to constrain all states at sufficiently low energy density. By excluding shallow stabilizer-based classical witnesses, our result substantially strengthens NLTS and advances our understanding of low-energy complexity relevant to quantum PCP.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2027-1628",
+  "title": "The complete phase diagram of detailed-balanced Gibbs samplers for the mean-field Heisenberg model",
+  "abstract": "We study the spectral gap of recently discovered families of KMS-detailed-balanced Gibbs-sampler Lindbladians for the mean-field Heisenberg model on $n$ spins. We show that the spectral gaps of these natural families of Lindbladians admit the same phase diagram: the gap is constant above the critical temperature (i.e., in the disordered phase), scales as $1/\\sqrt{n}$ at the critical temperature, and as $1/n$ below the critical temperature (i.e., in the ordered phase). Our result builds on and extends the recent work of Basso et al. (2026) which characterized this phase diagram for the Davies generator, but only partially resolved the gap scaling at the critical temperature.",
+  "arxiv_categories": [
+   "quant-ph"
+  ]
+ }
+]

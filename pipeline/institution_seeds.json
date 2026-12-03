@@ -1,0 +1,261 @@
+[
+ {
+  "names": [
+   "Academy of Mathematics and Systems Science, Chinese Academy of Sciences",
+   "Institute of Software, Chinese Academy of Sciences"
+  ],
+  "ror": "034t30j35"
+ },
+ {
+  "names": [
+   "Center for Theoretical Physics, Polish Academy of Sciences"
+  ],
+  "ror": "01dr6c206"
+ },
+ {
+  "names": [
+   "Mathematical Institute, Slovak Academy of Sciences"
+  ],
+  "ror": "03h7qq074"
+ },
+ {
+  "names": [
+   "The Pennsylvania State University",
+   "Pennsylvania State University"
+  ],
+  "ror": "04p491231"
+ },
+ {
+  "names": [
+   "The University of Hong Kong",
+   "University of Hong Kong"
+  ],
+  "ror": "02zhqgq86"
+ },
+ {
+  "names": [
+   "Purdue University"
+  ],
+  "ror": "02dqehb95"
+ },
+ {
+  "names": [
+   "Hefei National Laboratory"
+  ],
+  "manual": {
+   "id": "m-hefei-national-lab",
+   "canonical_name": "Hefei National Laboratory",
+   "city": "Hefei",
+   "state": null,
+   "country": "China",
+   "country_code": "CN",
+   "continent": "Asia",
+   "lat": 31.82,
+   "lon": 117.23
+  }
+ },
+ {
+  "names": [
+   "Hon Hai Technology Group (Foxconn)",
+   "Hon Hai Research Institute",
+   "Foxconn"
+  ],
+  "manual": {
+   "id": "m-hon-hai",
+   "canonical_name": "Hon Hai (Foxconn) Research Institute",
+   "city": "Taipei",
+   "state": null,
+   "country": "Taiwan",
+   "country_code": "TW",
+   "continent": "Asia",
+   "lat": 25.08,
+   "lon": 121.56
+  }
+ },
+ {
+  "names": [
+   "Institute for Quantum Optics and Quantum Information (IQOQI) Vienna",
+   "IQOQI Vienna"
+  ],
+  "manual": {
+   "id": "m-iqoqi-vienna",
+   "canonical_name": "IQOQI Vienna (Austrian Academy of Sciences)",
+   "city": "Vienna",
+   "state": null,
+   "country": "Austria",
+   "country_code": "AT",
+   "continent": "Europe",
+   "lat": 48.221,
+   "lon": 16.356
+  }
+ },
+ {
+  "names": [
+   "International Quantum Academy"
+  ],
+  "manual": {
+   "id": "m-iqa-shenzhen",
+   "canonical_name": "International Quantum Academy",
+   "city": "Shenzhen",
+   "state": null,
+   "country": "China",
+   "country_code": "CN",
+   "continent": "Asia",
+   "lat": 22.54,
+   "lon": 114.06
+  }
+ },
+ {
+  "names": [
+   "JPMorgan Chase",
+   "JPMorganChase",
+   "JPMorgan Chase & Co."
+  ],
+  "manual": {
+   "id": "m-jpmorgan",
+   "canonical_name": "JPMorgan Chase",
+   "city": "New York",
+   "state": "New York",
+   "country": "United States",
+   "country_code": "US",
+   "continent": "North America",
+   "lat": 40.756,
+   "lon": -73.975
+  }
+ },
+ {
+  "names": [
+   "Mohammed VI Polytechnic University"
+  ],
+  "manual": {
+   "id": "m-um6p",
+   "canonical_name": "Mohammed VI Polytechnic University",
+   "city": "Ben Guerir",
+   "state": null,
+   "country": "Morocco",
+   "country_code": "MA",
+   "continent": "Africa",
+   "lat": 32.22,
+   "lon": -7.94
+  }
+ },
+ {
+  "names": [
+   "OptQC Corp.",
+   "OptQC"
+  ],
+  "manual": {
+   "id": "m-optqc",
+   "canonical_name": "OptQC",
+   "city": "Tokyo",
+   "state": null,
+   "country": "Japan",
+   "country_code": "JP",
+   "continent": "Asia",
+   "lat": 35.68,
+   "lon": 139.76
+  }
+ },
+ {
+  "names": [
+   "Oratomic"
+  ],
+  "manual": {
+   "id": "m-oratomic",
+   "canonical_name": "Oratomic",
+   "city": "Pasadena",
+   "state": "California",
+   "country": "United States",
+   "country_code": "US",
+   "continent": "North America",
+   "lat": 34.147,
+   "lon": -118.144
+  }
+ },
+ {
+  "names": [
+   "Quobly"
+  ],
+  "manual": {
+   "id": "m-quobly",
+   "canonical_name": "Quobly",
+   "city": "Grenoble",
+   "state": null,
+   "country": "France",
+   "country_code": "FR",
+   "continent": "Europe",
+   "lat": 45.19,
+   "lon": 5.72
+  }
+ },
+ {
+  "names": [
+   "Xanadu",
+   "Xanadu Quantum Technologies"
+  ],
+  "manual": {
+   "id": "m-xanadu",
+   "canonical_name": "Xanadu",
+   "city": "Toronto",
+   "state": null,
+   "country": "Canada",
+   "country_code": "CA",
+   "continent": "North America",
+   "lat": 43.65,
+   "lon": -79.38
+  }
+ },
+ {
+  "names": [
+   "IBM",
+   "IBM Quantum",
+   "IBM Research"
+  ],
+  "manual": {
+   "id": "m-ibm",
+   "canonical_name": "IBM",
+   "city": "Yorktown Heights",
+   "state": "New York",
+   "country": "United States",
+   "country_code": "US",
+   "continent": "North America",
+   "lat": 41.21,
+   "lon": -73.8
+  }
+ },
+ {
+  "names": [
+   "Microsoft",
+   "Microsoft Quantum",
+   "Microsoft Research"
+  ],
+  "manual": {
+   "id": "m-microsoft",
+   "canonical_name": "Microsoft",
+   "city": "Redmond",
+   "state": "Washington",
+   "country": "United States",
+   "country_code": "US",
+   "continent": "North America",
+   "lat": 47.64,
+   "lon": -122.13
+  }
+ },
+ {
+  "names": [
+   "ICFO - The Institute of Photonic Sciences",
+   "ICFO"
+  ],
+  "ror": "03g5ew477"
+ },
+ {
+  "names": [
+   "École normale supérieure",
+   "École normale supérieure (Paris)",
+   "Ecole normale superieure",
+   "ENS Paris",
+   "École Normale Supérieure - PSL"
+  ],
+  "ror": "05a0dhs15"
+ }
+]
